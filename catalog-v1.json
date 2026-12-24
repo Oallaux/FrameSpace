@@ -1,0 +1,546 @@
+{
+  "catalog": {
+    "format": "framespace.library.1",
+    "edition": 1,
+    "studies": [
+      {
+        "id": "lantern-drift",
+        "name": "Lantern Drift",
+        "look": "gpt-atelier",
+        "base": "lumen-vector",
+        "speed": 36,
+        "tags": [
+          "physics",
+          "smoke",
+          "particles",
+          "glass",
+          "collision",
+          "gold",
+          "dusk",
+          "quiet"
+        ],
+        "colors": [
+          "#0c102c",
+          "#205c84",
+          "#46dbbb",
+          "#ffba5a",
+          "#fff3d8"
+        ],
+        "about": "Soft membranes turn among glass beads. Each touch stirs a little gold into the rising smoke.",
+        "controls": {
+          "seed": 121,
+          "bodyMode": 3,
+          "bodyCount": 9,
+          "bodySize": 1.37,
+          "softness": 0.85,
+          "bounce": 0.82,
+          "gravity": 0.08,
+          "emitter": 6,
+          "fieldMode": 0,
+          "linePull": 0.78,
+          "colorDrive": 1.07,
+          "particles": 1.27,
+          "trails": 0.73,
+          "fluid": 0.58,
+          "smoke": 1.13,
+          "buoyancy": 0.46,
+          "surface": 1,
+          "paper": 0.08
+        }
+      },
+      {
+        "id": "estuary",
+        "name": "Estuary at Night",
+        "look": "gpt-atelier",
+        "base": "score",
+        "speed": 40,
+        "tags": [
+          "fluid",
+          "tide",
+          "surf",
+          "particles",
+          "silk",
+          "teal",
+          "evening"
+        ],
+        "colors": [
+          "#0b0a2d",
+          "#135681",
+          "#30ceba",
+          "#f69e76",
+          "#fff1bf"
+        ],
+        "about": "Silky streams gather along the crests of a wandering tide. Fine points drift off the surface like plankton.",
+        "controls": {
+          "seed": 236,
+          "bodyMode": 0,
+          "emitter": 7,
+          "fieldMode": 2,
+          "turbulence": 1.28,
+          "wind": -0.17,
+          "fluid": 1.2,
+          "smoke": 0.23,
+          "colorDrive": 1.36,
+          "particles": 1.58,
+          "trails": 0.79,
+          "surface": 3,
+          "lighting": 1.13,
+          "under.op2": 5,
+          "under.motion2": -0.53,
+          "under.op3": 10,
+          "under.tracing": 0.42
+        }
+      },
+      {
+        "id": "willow",
+        "name": "Winter Willow",
+        "look": "gpt-atelier",
+        "base": "still",
+        "speed": 46,
+        "tags": [
+          "rain",
+          "waterfall",
+          "gravity",
+          "trails",
+          "forest",
+          "wind"
+        ],
+        "colors": [
+          "#0a1435",
+          "#245685",
+          "#7fb8ba",
+          "#efcf96",
+          "#fff2d9"
+        ],
+        "about": "Rain slips around glass spheres. The fine trails bend towards the lines in the painting.",
+        "controls": {
+          "seed": 315,
+          "emitter": 2,
+          "bodyMode": 1,
+          "bodyCount": 7,
+          "bodySize": 1.03,
+          "gravity": 0.34,
+          "bounce": 0.73,
+          "fieldMode": 3,
+          "wind": 0.17,
+          "linePull": 1.38,
+          "particles": 1.75,
+          "trails": 0.86,
+          "fluid": 0.43,
+          "smoke": 0.11,
+          "surface": 2,
+          "grainSize": 0.73,
+          "paper": 0.14
+        }
+      },
+      {
+        "id": "pollen",
+        "name": "Pollen Atlas",
+        "look": "gpt-phosphor",
+        "base": "raking",
+        "speed": 48,
+        "tags": [
+          "particles",
+          "orbit",
+          "rings",
+          "contour",
+          "svg",
+          "lines",
+          "sparks"
+        ],
+        "colors": [
+          "#1c0a41",
+          "#8a356c",
+          "#ff8855",
+          "#ffe396",
+          "#fff6e2"
+        ],
+        "about": "Warm rings of particles follow the drawing, then stretch into bent filaments as the current turns.",
+        "controls": {
+          "formation": 5,
+          "density": 4.45,
+          "ringMix": 0.91,
+          "rainMix": 0.04,
+          "flowBend": 1.63,
+          "echoMix": 0.51,
+          "linePull": 1.54,
+          "scatter": 0.26,
+          "flare": 1.11,
+          "sizePx": 0.84,
+          "filament": 1.29
+        }
+      },
+      {
+        "id": "borrowed-sun",
+        "name": "Borrowed Sun",
+        "look": "gpt-atrium-water-caustics",
+        "base": "still",
+        "speed": 33,
+        "tags": [
+          "water",
+          "caustics",
+          "pool",
+          "refraction",
+          "sun",
+          "quiet"
+        ],
+        "colors": [
+          "#164257",
+          "#3a9c97",
+          "#ffdb89",
+          "#fff3cc"
+        ],
+        "about": "A narrow shaft of sunlight slips over a cool pool. Small ripples briefly split the beam.",
+        "controls": {
+          "lightPath": 6,
+          "rayFocus": 1.27,
+          "lightSpeed": 0.74,
+          "rainInterval": 9,
+          "refraction": 0.58,
+          "lampPower": 1.17,
+          "vectorDepth": 0.67,
+          "cooling": 0.48,
+          "sunFocus": 0.32
+        }
+      },
+      {
+        "id": "mineral-bloom",
+        "name": "Mineral Bloom",
+        "look": "gpt-atrium-undulate",
+        "base": "still",
+        "speed": 44,
+        "tags": [
+          "paint",
+          "marble",
+          "fluid",
+          "stone",
+          "silver",
+          "spiral"
+        ],
+        "colors": [
+          "#10193a",
+          "#3e3978",
+          "#489fbe",
+          "#f89078",
+          "#fff0d0"
+        ],
+        "about": "Two currents pull mineral pigment across marble, with a line of silver travelling through the surface.",
+        "controls": {
+          "currentMode": 5,
+          "materialMode": 1,
+          "flowSpeed": 0.83,
+          "surge": 1.01,
+          "showers": 9,
+          "dyeAmount": 1.09,
+          "wavePower": 0.82,
+          "diffusion": 2.11,
+          "persistence": 74,
+          "paintHeight": 1.48,
+          "lineFinish": 4,
+          "lineFlow": 0.74
+        }
+      },
+      {
+        "id": "embers",
+        "name": "Embers Below",
+        "look": "gpt-atrium-undertow",
+        "base": "still",
+        "speed": 54,
+        "tags": [
+          "particles",
+          "currents",
+          "pulse",
+          "fire",
+          "eddies",
+          "party"
+        ],
+        "colors": [
+          "#252254",
+          "#e74357",
+          "#ffd184"
+        ],
+        "about": "A pulse opens in the particle bed, leaving copper eddies behind it as the surface closes.",
+        "controls": {
+          "flowMode": 3,
+          "pulseMode": 2,
+          "pulseForce": 0.83,
+          "pulseGap": 8.5,
+          "eddies": 1.43,
+          "inletFlow": 1.28,
+          "layerDepth": 1.22,
+          "terrainLift": 1.3,
+          "bleed": 1.04,
+          "inkA": 1.36,
+          "inkB": 0.84,
+          "inkC": 0.64
+        }
+      },
+      {
+        "id": "linen",
+        "name": "Linen Observatory",
+        "look": "gpt-atrium-selvedge",
+        "base": "still",
+        "speed": 29,
+        "tags": [
+          "fabric",
+          "cloth",
+          "ribbons",
+          "soft",
+          "shadows",
+          "weave",
+          "evening"
+        ],
+        "colors": [
+          "#141032",
+          "#263b70",
+          "#3a969b",
+          "#ee9669",
+          "#ffe6be"
+        ],
+        "about": "Painted ribbons lean into a slow crosswind. Their woven shadows move over the relief.",
+        "controls": {
+          "design": 5,
+          "weaveMode": 6,
+          "breeze": -0.73,
+          "turnAmount": 0.91,
+          "swell": 1.24,
+          "castShadow": 0.86,
+          "vectorDepth": 0.94,
+          "bloomAmount": 0.18,
+          "strokeLight": 0.09
+        }
+      },
+      {
+        "id": "paper-moons",
+        "name": "Paper Moons",
+        "look": "gpt-atrium-folia",
+        "base": "still",
+        "speed": 35,
+        "tags": [
+          "folding",
+          "paper",
+          "arcs",
+          "lantern",
+          "silk",
+          "glowing"
+        ],
+        "colors": [
+          "#2a164c",
+          "#534591",
+          "#d6756d",
+          "#f3b376",
+          "#fff0c6"
+        ],
+        "about": "A paper lantern opens into curved folds. The creases catch amber light and fade into violet.",
+        "controls": {
+          "foldStyle": 3,
+          "paperMode": 1,
+          "glide": 0.84,
+          "foldDepth": 1.09,
+          "facet": 0.41,
+          "reach": 1.14,
+          "dyeAmount": 0.78,
+          "dyePattern": 1,
+          "seamLight": 1.19,
+          "bloomAmount": 0.56
+        }
+      },
+      {
+        "id": "fault-garden",
+        "name": "Fault Garden",
+        "look": "gpt-atrium-vellum",
+        "base": "still",
+        "speed": 41,
+        "tags": [
+          "geometry",
+          "fracture",
+          "porcelain",
+          "ripples",
+          "crystal",
+          "shadow"
+        ],
+        "colors": [
+          "#233557",
+          "#5d8591",
+          "#a3ceca",
+          "#f6b676",
+          "#fff5de"
+        ],
+        "about": "Porcelain crystals lift in ripples. Side light draws a thin warm seam between the pieces.",
+        "controls": {
+          "design": 5,
+          "cutMode": 8,
+          "foldMode": 7,
+          "finishMode": 2,
+          "openAngle": 1.28,
+          "panelLift": 0.1,
+          "seamLight": 1.57,
+          "castShadow": 0.83,
+          "bloomAmount": 0.17,
+          "vectorDepth": 0.86
+        }
+      },
+      {
+        "id": "quiet-arcade",
+        "name": "Quiet Arcade",
+        "look": "gpt-atrium-white-box",
+        "base": "still",
+        "speed": 39,
+        "tags": [
+          "gravity",
+          "collision",
+          "physics",
+          "sculpture",
+          "room",
+          "bouncing"
+        ],
+        "colors": [
+          "#243052",
+          "#526c8f",
+          "#e17256",
+          "#f1bc73",
+          "#fff3e3"
+        ],
+        "about": "A rocking room sends soft pebbles rolling around the drawing, casting long overlapping shadows.",
+        "controls": {
+          "design": 5,
+          "form": 5,
+          "numberOfPieces": 17,
+          "forceMode": 2,
+          "attraction": 2.43,
+          "bounciness": 0.73,
+          "squish": 0.77,
+          "lightCount": 5,
+          "lampPower": 1.82,
+          "castShadow": 0.91,
+          "vectorDepth": 0.93
+        }
+      },
+      {
+        "id": "last-orchard",
+        "name": "Last Orchard",
+        "look": "gpt-watercolor",
+        "base": "lumen-vector",
+        "speed": 32,
+        "tags": [
+          "watercolor",
+          "paint",
+          "bleeding",
+          "paper",
+          "sunset",
+          "wash"
+        ],
+        "colors": [
+          "#1f163e",
+          "#7c4381",
+          "#b74e58",
+          "#ff966b",
+          "#ffe8ba"
+        ],
+        "about": "Rose washes gather at the painted edges. Damp pigments bleed slowly into the original colors.",
+        "controls": {
+          "pourEvery": 7.5,
+          "pourSize": 0.15,
+          "flow": 1.37,
+          "flowScale": 2.5,
+          "runoff": 0.73,
+          "bleed": 1.32,
+          "dry": 1.06,
+          "grain": 0.91,
+          "edge": 1.08,
+          "fromPainting": 0.9,
+          "pickup": 0.77,
+          "paintingLevel": 0.75,
+          "feed": 0.72,
+          "under.lvPainting": 0.48
+        }
+      },
+      {
+        "id": "tidal-glass",
+        "name": "Tidal Glass",
+        "look": "plain",
+        "base": "score",
+        "speed": 32,
+        "tags": [
+          "glass",
+          "layered",
+          "light",
+          "noise",
+          "silk",
+          "moire",
+          "contour"
+        ],
+        "colors": [
+          "#100d36",
+          "#1440aa",
+          "#12b2be",
+          "#f4a68b",
+          "#fff1ca"
+        ],
+        "about": "Clouds fold into rippled glass. Counter-rotating silk and fine interference bands pick up the contours.",
+        "controls": {
+          "under.op1": 1,
+          "under.op2": 3,
+          "under.op3": 10,
+          "under.op4": 9,
+          "under.mix2": 5,
+          "under.mix3": 4,
+          "under.mix4": 1,
+          "under.angle2": -38,
+          "under.angle3": 64,
+          "under.motion2": -0.29,
+          "under.motion3": 0.56,
+          "under.size4": 3.6,
+          "under.weight4": 0.18,
+          "under.tracing": 0.66,
+          "under.reliefMix": 0.46
+        }
+      },
+      {
+        "id": "iris-halo",
+        "name": "Iris Halo",
+        "look": "plain",
+        "base": "score",
+        "speed": 25,
+        "tags": [
+          "lighting",
+          "rings",
+          "iris",
+          "dusk",
+          "ripples",
+          "luminous",
+          "quiet"
+        ],
+        "colors": [
+          "#0b092d",
+          "#502091",
+          "#d14b8d",
+          "#ff9759",
+          "#ffeab1"
+        ],
+        "about": "A slowly breathing halo opens in layers of indigo and apricot. The original drawing catches the light.",
+        "controls": {
+          "under.op1": 7,
+          "under.op2": 5,
+          "under.op3": 2,
+          "under.op4": 1,
+          "under.mix1": 0,
+          "under.mix2": 5,
+          "under.mix3": 4,
+          "under.mix4": 2,
+          "under.size1": 0.76,
+          "under.size2": 1.16,
+          "under.size3": 1.43,
+          "under.motion1": 0.41,
+          "under.motion2": -0.3,
+          "under.motion4": 0.21,
+          "under.weight2": 0.43,
+          "under.weight4": 0.42,
+          "under.strand": 0.81,
+          "under.tracing": 0.49
+        }
+      }
+    ]
+  },
+  "signature": "GD7DHDyhqs6OCdvQvzULWEy2Re1fMrORKvzg25E6uo8QBpn65FYyBNj96lYZKIzLuCwQx7iasw6m9SQ8q4X4DA=="
+}
