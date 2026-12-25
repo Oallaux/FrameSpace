@@ -1,5 +1,5 @@
 {
-  "studio": "3.7",
+  "studio": "3.8",
   "look": "gpt-foundry",
   "maxSteps": 16,
   "graph": [
@@ -478,7 +478,7 @@
       "group": "Simulation",
       "op": "swarm",
       "inputs": 0,
-      "about": "1 to 8192 individually colliding 3D spheres. Set sphereCount. Confined to the painting and its model. Scale sizes, amount stirs. Already shaded and composited."
+      "about": "1 to 32768 colliding spheres. Classic up to 8192. GPU local contacts are approximate in crowded cells. Set sphereCount. Confined to the painting and its model. Scale sizes, amount stirs. Already shaded and composited."
     },
     {
       "id": 65,
@@ -520,7 +520,7 @@
       "group": "Simulation",
       "op": "liquid3",
       "inputs": 0,
-      "about": "Free-surface liquid in depth, particle density constraints, viscosity and registered scene contact. Set liquid controls. Use followed by subtle bloom."
+      "about": "Free-surface liquid in depth, particle density constraints, viscosity and registered scene contact. Set liquid controls, 256 to 32768 samples. Classic limit 6144. Use followed by subtle bloom."
     }
   ],
   "settings": [
@@ -724,6 +724,21 @@
       "step": 0.01
     },
     {
+      "key": "computeMode",
+      "label": "Compute",
+      "type": "float",
+      "group": "Simulation",
+      "value": 0,
+      "min": 0,
+      "max": 2,
+      "step": 1,
+      "options": [
+        "Classic CPU",
+        "Auto",
+        "GPU"
+      ]
+    },
+    {
       "key": "fieldOrigin",
       "label": "Model vents",
       "type": "float",
@@ -745,7 +760,7 @@
       "group": "Sphere physics",
       "value": 3072,
       "min": 1,
-      "max": 8192,
+      "max": 32768,
       "step": 1
     },
     {
@@ -956,7 +971,7 @@
       "type": "float",
       "step": 1,
       "min": 1,
-      "max": 8192
+      "max": 32768
     },
     {
       "key": "formWidth",
@@ -1066,7 +1081,7 @@
       "type": "float",
       "step": 1,
       "min": 0,
-      "max": 8192
+      "max": 32768
     },
     {
       "key": "groupBSeed",
@@ -1302,7 +1317,7 @@
       "type": "float",
       "step": 1,
       "min": 0,
-      "max": 8192
+      "max": 32768
     },
     {
       "key": "groupCSeed",
@@ -1656,7 +1671,7 @@
       "group": "Liquid",
       "type": "float",
       "min": 256,
-      "max": 6144,
+      "max": 32768,
       "step": 1
     },
     {

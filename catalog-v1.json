@@ -1,7 +1,7 @@
 {
   "catalog": {
     "format": "framespace.library.1",
-    "edition": 4,
+    "edition": 5,
     "studies": [
       {
         "id": "lantern-drift",
@@ -3745,8 +3745,369 @@
           "sceneContact": 0,
           "fieldLife": 1.44
         }
+      },
+      {
+        "id": "accelerated-kiln",
+        "name": "Bone China",
+        "about": "Ivory tubes leave compact knots in a curl field. A few much finer strands break off and trace the eddies around the mass.",
+        "tags": [
+          "gpu",
+          "porcelain",
+          "ivory",
+          "tubes",
+          "curl",
+          "clay",
+          "clusters"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 37,
+        "colors": [
+          "#a14a2b",
+          "#bbaea2",
+          "#f8f1e9",
+          "#fffbf7"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 170,
+          "formSeed": 0,
+          "formForce": 0,
+          "formProfile": 0,
+          "formCount": 1360,
+          "formSurface": 0,
+          "formWidth": 2.26,
+          "formSpeed": 0.89,
+          "formLight": -48,
+          "formGround": 0,
+          "formHold": 0.52,
+          "formShade": 0,
+          "formCurl": 1.6,
+          "formScale": 1.15,
+          "formSpread": 0.48,
+          "formLength": 1.49,
+          "groupBSeed": 0,
+          "groupBForce": 0,
+          "groupBProfile": 0,
+          "groupBCount": 490,
+          "groupBPalette": 1,
+          "groupBWidth": 0.76,
+          "groupBSpeed": 0.64,
+          "groupBCurl": 1.3,
+          "groupBHold": 0.52,
+          "groupBLength": 1.5
+        }
+      },
+      {
+        "id": "accelerated-shoals",
+        "name": "Saffron Run",
+        "about": "Amber lances bank together. A cool blue stream follows a slower circuit while a line of bright metallic beads holds the center.",
+        "tags": [
+          "gpu",
+          "shoal",
+          "lances",
+          "ensemble",
+          "flocking",
+          "beads",
+          "three",
+          "groups"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 38,
+        "colors": [
+          "#060b1c",
+          "#9a260b",
+          "#f89220",
+          "#ffe6a7"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 461,
+          "formSeed": 7,
+          "formForce": 3,
+          "formProfile": 6,
+          "formCount": 6432,
+          "formSurface": 1,
+          "formWidth": 1.12,
+          "formSpeed": 1.08,
+          "formLight": -48,
+          "formGround": 1,
+          "formHold": 0.17,
+          "formShade": 1,
+          "formSpread": 0.8,
+          "groupBSeed": 2,
+          "groupBForce": 1,
+          "groupBProfile": 6,
+          "groupBCount": 3900,
+          "groupBPalette": 4,
+          "groupBWidth": 0.98,
+          "groupBSpeed": 0.45,
+          "groupBSpread": 0.82,
+          "groupBHold": 0.26,
+          "groupCSeed": 1,
+          "groupCForce": 6,
+          "groupCProfile": 2,
+          "groupCCount": 590,
+          "groupCPalette": 6,
+          "groupCWidth": 0.85,
+          "groupCSpeed": 0.32
+        }
+      },
+      {
+        "id": "accelerated-cathedral",
+        "name": "Glasshouse",
+        "about": "A shockwave splits a rosette of green crystals. Amber beads spiral in the space between successive pulses.",
+        "tags": [
+          "gpu",
+          "jade",
+          "crystals",
+          "shockwave",
+          "vortex",
+          "rosette",
+          "two",
+          "groups"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 34,
+        "colors": [
+          "#041717",
+          "#174447",
+          "#54cead",
+          "#eaedcf"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 107,
+          "formSeed": 8,
+          "formForce": 2,
+          "formProfile": 3,
+          "formCount": 5400,
+          "formSurface": 2,
+          "formWidth": 1.79,
+          "formSpeed": 0.89,
+          "formLight": -48,
+          "formGround": 1,
+          "formHold": 0.75,
+          "formShade": 2,
+          "formLength": 1.16,
+          "formSpread": 0.32,
+          "groupBSeed": 1,
+          "groupBForce": 1,
+          "groupBProfile": 2,
+          "groupBCount": 3270,
+          "groupBPalette": 2,
+          "groupBWidth": 1.13,
+          "groupBSpeed": 0.66,
+          "groupBHold": 0.28
+        }
+      },
+      {
+        "id": "accelerated-velours",
+        "name": "Damask Fold",
+        "about": "Folded strips of deep garnet travel along a standing wave. Pale blades cut across the weave on a separate spline orbit.",
+        "tags": [
+          "gpu",
+          "textiles",
+          "ribbon",
+          "satin",
+          "spring",
+          "lances",
+          "wave",
+          "orbit"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 34,
+        "colors": [
+          "#160416",
+          "#580f34",
+          "#d53352",
+          "#f9b696"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 291,
+          "formSeed": 3,
+          "formForce": 5,
+          "formProfile": 1,
+          "formCount": 1360,
+          "formSurface": 3,
+          "formWidth": 1.39,
+          "formSpeed": 0.72,
+          "formLight": -48,
+          "formGround": 1,
+          "formHold": 0.86,
+          "formShade": 0,
+          "formLength": 1.3,
+          "formTwist": 1.42,
+          "groupBSeed": 4,
+          "groupBForce": 6,
+          "groupBProfile": 6,
+          "groupBCount": 3100,
+          "groupBPalette": 1,
+          "groupBWidth": 0.88,
+          "groupBSpeed": 0.67,
+          "groupBSpread": 0.42,
+          "groupBHold": 0.58
+        }
+      },
+      {
+        "id": "accelerated-citrine",
+        "name": "Citrine",
+        "about": "A warm glass ring rolls in a shallow orbit. The exposed opening makes changes in the thickness of the rim visible.",
+        "tags": [
+          "gpu",
+          "liquid",
+          "glass",
+          "amber",
+          "orbit",
+          "torus"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 34,
+        "colors": [
+          "#4a160a",
+          "#2f0c03",
+          "#ffb349",
+          "#fff4a3"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 872,
+          "liquidCount": 12288,
+          "liquidMode": 2,
+          "liquidFinish": 0,
+          "liquidStage": 1,
+          "liquidFill": 0.24,
+          "liquidDrive": 0.94,
+          "sceneContact": 0,
+          "liquidGravity": 0.2,
+          "liquidViscosity": 0.34,
+          "liquidClarity": 0.38,
+          "liquidCohesion": 0.77
+        }
+      },
+      {
+        "id": "accelerated-tarn",
+        "name": "Tarn",
+        "about": "A slow drop of blue metal searches for equilibrium. Follow the highlights around the neck where the lobes meet.",
+        "tags": [
+          "gpu",
+          "liquid",
+          "opal",
+          "blue",
+          "silver",
+          "drop",
+          "weightless"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 32,
+        "colors": [
+          "#335168",
+          "#0c1f3c",
+          "#6cb0bd",
+          "#ebfff7"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 47,
+          "liquidCount": 16384,
+          "liquidMode": 3,
+          "liquidFinish": 1,
+          "liquidStage": 1,
+          "liquidFill": 0.55,
+          "liquidDrive": 0.92,
+          "sceneContact": 0,
+          "liquidViscosity": 0.66,
+          "liquidGravity": 0.05,
+          "liquidCohesion": 0.82
+        }
+      },
+      {
+        "id": "accelerated-oxide",
+        "name": "Oxide",
+        "about": "A vermilion pool throws up two plumes of pigment. Gravity pulls the tips back through the rising current.",
+        "tags": [
+          "gpu",
+          "liquid",
+          "red",
+          "vermilion",
+          "pigment",
+          "jets",
+          "cascade"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 43,
+        "colors": [
+          "#130916",
+          "#790b1a",
+          "#f34e23",
+          "#fff2c5"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 770,
+          "liquidCount": 14336,
+          "liquidMode": 1,
+          "liquidFinish": 2,
+          "liquidStage": 2,
+          "liquidFill": 0.49,
+          "liquidDrive": 0.78,
+          "sceneContact": 0,
+          "liquidViscosity": 0.27,
+          "liquidGravity": 1.06
+        }
+      },
+      {
+        "id": "accelerated-silversmith",
+        "name": "Silversmith",
+        "about": "Silver folds over itself in a broad tide. Watch the reflected strip of light pinch as the crest breaks.",
+        "tags": [
+          "gpu",
+          "liquid",
+          "silver",
+          "tide",
+          "wave",
+          "metal"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 39,
+        "colors": [
+          "#844c46",
+          "#14141d",
+          "#e6cdbc",
+          "#fff8f2"
+        ],
+        "controls": {
+          "paper": 0,
+          "computeMode": 1,
+          "variation": 140,
+          "liquidCount": 18432,
+          "liquidMode": 0,
+          "liquidFinish": 1,
+          "liquidStage": 1,
+          "liquidFill": 0.97,
+          "liquidDrive": 0.65,
+          "sceneContact": 0,
+          "liquidViscosity": 0.29,
+          "liquidGravity": 0.89,
+          "liquidIterations": 4
+        }
       }
     ]
   },
-  "signature": "xTOwHWKDWyRMfgyHoa6UghYx/lHpGa9hYPYaePTJy59UvxKRhSQMY482Oo1Pt+wM4oFHqn0vbjKSYKmNHHRtBQ=="
+  "signature": "dBz+CrJPCujtkPgW0AluYzygZzD7oov4xkVRCDWMNHfe7vOp6mDh1tdrf/dUlwanNjXmp28jiG/FdRIi5GlUDQ=="
 }
