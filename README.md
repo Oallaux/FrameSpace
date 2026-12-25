@@ -1,6 +1,21 @@
 # Framespace Creative Library
 
-**Edition 6**　·　Studio 3.9　·　102 studies　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+**Edition 7**　·　Studio 3.10　·　110 studies　·　[8 wake studies](Wakes.md)　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+
+[![Eight studies of moving bodies in Tidal water](wake-studies.jpg)](Wakes.md)
+
+## Studio 3.10　/　Wakes
+
+Watch the water split around a shell, then follow the shell through the returning current. Open **Ask → Porcelain wake** for an original composition on your artwork. Use **Ask → Library → Broken Silver** for a repeatable starting point.
+
+| Start with | What to look for | Read |
+| --- | --- | --- |
+| A single pale form on jade water | The shadow under the lifted side of **Chalk Float** | [Eight studies and frame times](Wakes.md) |
+| A crest moving across a painting | Fixed relief, moving forms and a patch of dry ground | [Directing a tide](Directing.md) |
+| Heavy shells beside a returning wave | Pressure, drift and elastic recovery | [Contact and motion](Hulls.md) |
+| Opals in midnight water | Submerged light, spray and moving shadows | [Marine lighting](Marine.md) |
+
+The Mac app includes all 110 studies. Install Studio 3.10 to run the new renderer. The signed catalog carries settings for the installed engine. The moving objects are generated shells. An imported model supplies a fixed front relief.
 
 [![Four overhead shores, two moving pools, a vermilion cascade and an amber orbit](water-studies.jpg)](Water.md)
 
@@ -66,7 +81,7 @@ In Studio 3.7, open **Ask** and try **Show me Brass Tide**. Watch the reflection
 | [What Studio can run](Atlas.md#reference-map) | Separate supported behaviors, useful approximations and open research. |
 | [Instrument list](instruments.json) | Inspect the Foundry operator IDs, connections, menu indices and numeric ranges. |
 
-Install Studio 3.9 to use the new water solvers. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
+Install Studio 3.10 for moving forms in Tidal. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
 
 Explore [playlist prompts](Studies.md#playlist-prompts), [14 experiments](Experiments.md) or the [244-entry research index](techniques-v1.json).
 
@@ -110,8 +125,8 @@ What should move first, where does the light go, and what should stay pinned to 
 
 ## How the library works
 
-- [catalog-v1.json](catalog-v1.json) contains 102 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
-- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.9. Ask can combine these with relevant examples from the installed catalog.
+- [catalog-v1.json](catalog-v1.json) contains 110 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
+- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.10. Ask can combine these with relevant examples from the installed catalog.
 - [techniques-v1.json](techniques-v1.json) connects the earlier research to studies by stable ID. Read the [index conventions](Index.md) before extending it.
 
 The catalog is the only file Studio downloads from this repository. New operators and reviewed reference notes ship in app updates. Checking the catalog sends no artwork, calibration, private keys or prompts to this repository. External research and example images remain at their original sources.

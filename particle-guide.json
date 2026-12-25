@@ -119,7 +119,7 @@
       "breaker"
     ],
     "status": "direct",
-    "build": "Use liquid3 with liquidOptics 2, computeMode 1 and fieldQuality 1 for Tidal FLIP/PIC surf. Use liquidFroth for whitewater. The front of a stationary model forms the bed. Exact counts and moving shells require Cinematic instead."
+    "build": "Use liquid3 with liquidOptics 2, computeMode 1 and fieldQuality 1 for Tidal FLIP/PIC surf. Use liquidBodies 1 rigid, 2 soft or 3 mixed for 1–8 moving shells. The fixed model front forms the bed. Set liquidTension and liquidSheet for connected water, liquidFroth for whitewater and liquidSpray for airborne drops. Exact counts require Cinematic."
   },
   {
     "name": "Fluid MPM Affector",

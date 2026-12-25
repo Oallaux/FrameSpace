@@ -1,5 +1,5 @@
 {
-  "studio": "3.9",
+  "studio": "3.10",
   "look": "gpt-foundry",
   "maxSteps": 16,
   "graph": [
@@ -520,7 +520,7 @@
       "group": "Simulation",
       "op": "liquid3",
       "inputs": 0,
-      "about": "Free surface. Optics 1 for 256 to 32768 liquid samples and optional moving bodies, 2 for overhead Tidal FLIP surf, foam and mapped relief. Legacy Classic CPU up to 6144. Follow with subtle bloom."
+      "about": "Free surface. Use liquidOptics 2 for overhead Tidal FLIP surf with tension, sheet retention, foam, spray and mapped relief. Use 1 for Cinematic with 256 to 32768 liquid samples. Both allow 1 to 8 moving rigid or elastic shells. Classic CPU up to 6144. Finish with subtle bloom."
     }
   ],
   "settings": [
@@ -1756,6 +1756,36 @@
       "group": "Liquid",
       "type": "float",
       "min": -1,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidTension",
+      "label": "Surface tension",
+      "value": 0.22,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidSheet",
+      "label": "Sheet retention",
+      "value": 0.62,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidSpray",
+      "label": "Spray",
+      "value": 0.52,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
       "max": 1,
       "step": 0.01
     },

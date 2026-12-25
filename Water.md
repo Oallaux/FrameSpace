@@ -1,5 +1,7 @@
 # Water studies
 
+**Using Studio 3.10?** [Wakes](Wakes.md) adds moving shells, surface tension, sheet retention and separate airborne spray to Tidal. The original eight studies and measurements below describe Studio 3.9.
+
 **Framespace Studio 3.9**　/　Edition 6　·　[Moving bodies](Exchange.md)　·　[Light and surfaces](Surface.md)　·　[Particle atlas](Atlas.md)
 
 [![Eight water studies in two rows. Four overhead shores above four glass, pigment and shell studies.](water-studies.jpg)](water-studies.jpg)

@@ -1,6 +1,6 @@
 # Particle sculpture
 
-**Framespace Studio 3.9**　/　[Edition 6](Water.md)　/　[Edition 5](GPU.md)　/　[Edition 4](Physics.md)　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
+**Framespace Studio 3.10**　/　[Edition 7](Wakes.md)　/　[Edition 6](Water.md)　/　[Edition 5](GPU.md)　/　[Edition 4](Physics.md)　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
 
 Try **Show me Kaolin** in Ask. Watch the shadow on the floor, then follow a single pale strand as it crosses another. Now try **Show me Switchyard**. Both draw the same kind of solid tube. The first folds like a skein of soft clay. The second leaves corners in the air.
 
@@ -39,7 +39,7 @@ Try **Show me Kaolin** in Ask. Watch the shadow on the floor, then follow a sing
 
 ## Translate a brief into working controls
 
-A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3`. Step 3 is `sculpture` with input A = 1 and B = 2. Start each at scale and rate 1. The last step draws actual geometry into camera and light depth buffers. Sweeps use a rolling buffer of 52 XYZ samples. Menus use zero-based indices. [instruments.json](instruments.json) lists all 70 Foundry operations, their input counts and 113 spatial controls.
+A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3`. Step 3 is `sculpture` with input A = 1 and B = 2. Start each at scale and rate 1. The last step draws actual geometry into camera and light depth buffers. Sweeps use a rolling buffer of 52 XYZ samples. Menus use zero-based indices. [instruments.json](instruments.json) lists all 70 Foundry operations, their input counts and 116 spatial controls.
 
 | Brief | Set first | Refine | Reject the preview if |
 | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Affectors
 
-| Reference | Studio 3.9 | Build or explain |
+| Reference | Studio 3.10 | Build or explain |
 | --- | --- | --- |
 | Angled Motion Affector | Direct | formForce 4. Follow angular headings with tubes and leave space at each elbow. |
 | Curl Noise Fluid Affector | Direct | formForce 0. Start from clusters for coherent turns. For smoke put curl at the fluid wind input. |
@@ -78,7 +78,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 | Explode Affector | Approximation | formForce 2 sends a radial front. This wave returns to the rest distribution after the impulse. |
 | Field Affector | Approximation | Feed curl or vortex to a fluid. Sculpture cannot import an arbitrary measured velocity grid. |
 | Flocking Affector | Direct | formForce 3. Steer with local neighbours. Use formShade 1 to make the turn travel across the flock. |
-| Fluid FLIP Affector | Direct | Use liquid3 with liquidOptics 2, computeMode 1 and fieldQuality 1 for Tidal FLIP/PIC surf. Use liquidFroth for whitewater. The front of a stationary model forms the bed. Exact counts and moving shells require Cinematic instead. |
+| Fluid FLIP Affector | Direct | Use liquid3 with liquidOptics 2, computeMode 1 and fieldQuality 1 for Tidal FLIP/PIC surf. Use liquidBodies 1 rigid, 2 soft or 3 mixed for 1–8 moving shells. The fixed model front forms the bed. Set liquidTension and liquidSheet for connected water, liquidFroth for whitewater and liquidSpray for airborne drops. Exact counts require Cinematic. |
 | Fluid MPM Affector | Research | No material point solver or plastic yield model. Spring restoration only suggests elasticity. |
 | Fluid SPH Affector | Approximation | Use liquid3 with liquidOptics 1 for a position-based liquid with density constraints, cohesion and XSPH viscosity. Force-based SPH is unavailable. |
 | Force Affector | Approximation | Use sphereGravity on swarm or wind on a volume. Sculpture has no free vector force slot. |
@@ -104,7 +104,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Weights
 
-| Reference | Studio 3.9 | Build or explain |
+| Reference | Studio 3.10 | Build or explain |
 | --- | --- | --- |
 | Attribute Weight | Research | No arbitrary attribute can gate any force. A color response does not alter a trajectory. |
 | Mesh Attribute Weight | Research | There is no mesh attribute channel for painted force weights. |
@@ -113,7 +113,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Emitters
 
-| Reference | Studio 3.9 | Build or explain |
+| Reference | Studio 3.10 | Build or explain |
 | --- | --- | --- |
 | Field Emitter | Approximation | Use a fluid source and a direct velocity input. A sampled sculpture has no density-grid importer. |
 | Image Emitter | Direct | Use formSeed 9 for luminance. Use formShade 3 to pick up the registered paint. |
@@ -129,7 +129,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### System
 
-| Reference | Studio 3.9 | Build or explain |
+| Reference | Studio 3.10 | Build or explain |
 | --- | --- | --- |
 | Particle Bounding Box | Approximation | The simulation supplies automatic bounds. No editable or exported bounding box. |
 | Particle Event | Direct | Connect impacts or wake from bodies directly to the first input of a fluid. |
@@ -137,7 +137,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Rendering
 
-| Reference | Studio 3.9 | Build or explain |
+| Reference | Studio 3.10 | Build or explain |
 | --- | --- | --- |
 | Dot Matrix Renderer | Approximation | Use pearls on a wave sheet for dots arranged in depth. No fixed display matrix sampler. |
 | Geometry Connection Renderer | Direct | Use formProfile 7. Local triplets form small facets. Long spans break. |
@@ -153,7 +153,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Shading
 
-| Reference | Studio 3.9 | Build or explain |
+| Reference | Studio 3.10 | Build or explain |
 | --- | --- | --- |
 | Attribute Shading | Direct | Use formShade 1 for speed. Attribute choices are a closed menu. |
 | Density Shading | Direct | Use formShade 5 for neighbour density with contact 0 or 1. Use a contrasting pigment range. |
