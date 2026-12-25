@@ -146,10 +146,14 @@
       "viscosity",
       "droplets",
       "density",
-      "bead"
+      "bead",
+      "pbf",
+      "liquid",
+      "sloshing",
+      "fountain"
     ],
-    "status": "research",
-    "build": "No SPH kernel pressure. Sphere contact separates solid grains. Do not call this a liquid."
+    "status": "approx",
+    "build": "Use liquid3 for a position-based liquid with poly6 density, cohesion and XSPH viscosity. This is a particle constraint solver, not force-based SPH or FLIP."
   },
   {
     "name": "Force Affector",
@@ -223,8 +227,8 @@
       "triangle",
       "collision"
     ],
-    "status": "direct",
-    "build": "Use scene through barrier on volume or formCollide 1 on the visible depth. Use swarm for layered contacts."
+    "status": "approx",
+    "build": "Use bodyMode 1 on rigid, mixed or elastic shells, liquid3 for a free surface, or swarm for rigid grains. Set sceneContact 1. Contact samples a registered distance field with up to two intervals per ray. No continuous triangle sweep."
   },
   {
     "name": "Mesh Distance Field Affector",
@@ -330,7 +334,7 @@
       "spin"
     ],
     "status": "approx",
-    "build": "Use impacts from one body group to feed mist or flame. No coupling to an external rigid world."
+    "build": "Mesh dynamics supports up to 8 rotating shells with friction, spin and restitution. Use impacts to feed mist or flame. No coupling to an external rigid world."
   },
   {
     "name": "Scale Affector",
@@ -737,10 +741,13 @@
       "population",
       "seed",
       "timing",
-      "budget"
+      "budget",
+      "population",
+      "group",
+      "emitter"
     ],
     "status": "direct",
-    "build": "Use seeds and current3 to drive one sculpture. Use one shared population, timing and seed."
+    "build": "Use seeds and current3 for one sculpture with up to three independent populations. Share depth, shadows, variation and a clock. Scale speed separately in A, B and C."
   },
   {
     "name": "Dot Matrix Renderer",

@@ -1,6 +1,6 @@
 # Particle sculpture
 
-**Framespace Studio 3.6**　/　Edition 3　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
+**Framespace Studio 3.7**　/　[Edition 4](Physics.md)　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
 
 Try **Show me Kaolin** in Ask. Watch the shadow on the floor, then follow a single pale strand as it crosses another. Now try **Show me Switchyard**. Both draw the same kind of solid tube. The first folds like a skein of soft clay. The second leaves corners in the air.
 
@@ -39,7 +39,7 @@ Try **Show me Kaolin** in Ask. Watch the shadow on the floor, then follow a sing
 
 ## Translate a brief into working controls
 
-A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3`. Step 3 is `sculpture` with input A = 1 and B = 2. Start each at scale and rate 1. The last step draws actual geometry into camera and light depth buffers. Sweeps use a rolling buffer of 52 XYZ samples. Menus use zero-based indices. [instruments.json](instruments.json) lists all 69 Foundry operations, their input counts and 41 spatial controls.
+A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3`. Step 3 is `sculpture` with input A = 1 and B = 2. Start each at scale and rate 1. The last step draws actual geometry into camera and light depth buffers. Sweeps use a rolling buffer of 52 XYZ samples. Menus use zero-based indices. [instruments.json](instruments.json) lists all 70 Foundry operations, their input counts and 100 spatial controls.
 
 | Brief | Set first | Refine | Reject the preview if |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3
 
 ## How Ask uses the library
 
-The [signed catalog](catalog-v1.json) contains 54 earlier studies and 16 sculpture studies. Studio checks which studies the current device can use, ranks the examples for the brief and offers the planner up to three close examples and one with a different geometry. It also retrieves up to four notes from a reviewed local index. The connected planner gets the supported controls and the current draft. It has one repair attempt after validation fails. Local recipes work without a connection. A preview still needs an artist’s eye.
+The [signed catalog](catalog-v1.json) contains 54 earlier studies, 16 sculpture studies and 16 [physics studies](Physics.md). Studio checks which studies the current device can use, ranks the examples for the brief and offers the planner up to four sculpture examples or up to three physics examples. It also retrieves up to four notes from a reviewed local index. The connected planner gets the supported controls and the current draft. It has one repair attempt after validation fails. Local recipes work without a connection. A preview still needs an artist’s eye.
 
 ## Reference map
 
@@ -69,7 +69,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Affectors
 
-| Reference | Studio 3.6 | Build or explain |
+| Reference | Studio 3.7 | Build or explain |
 | --- | --- | --- |
 | Angled Motion Affector | Direct | formForce 4. Follow angular headings with tubes and leave space at each elbow. |
 | Curl Noise Fluid Affector | Direct | formForce 0. Start from clusters for coherent turns. For smoke put curl at the fluid wind input. |
@@ -80,19 +80,19 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 | Flocking Affector | Direct | formForce 3. Steer with local neighbours. Use formShade 1 to make the turn travel across the flock. |
 | Fluid FLIP Affector | Research | No FLIP transfer. A grid volume can suggest spray but cannot fill a cup with conserved liquid. |
 | Fluid MPM Affector | Research | No material point solver or plastic yield model. Spring restoration only suggests elasticity. |
-| Fluid SPH Affector | Research | No SPH kernel pressure. Sphere contact separates solid grains. Do not call this a liquid. |
+| Fluid SPH Affector | Approximation | Use liquid3 for a position-based liquid with poly6 density, cohesion and XSPH viscosity. This is a particle constraint solver, not force-based SPH or FLIP. |
 | Force Affector | Approximation | Use sphereGravity on swarm or wind on a volume. Sculpture has no free vector force slot. |
 | Image Affector | Approximation | Use formSeed 9 and formHold for a return toward bright areas. No animated image force map. |
 | Kill Box Affector | Research | No arbitrary region that deletes particles. A matte changes visibility only. |
 | Mesh Attractor | Approximation | Use formSeed 6, formHold near 0.85. Attract to sampled points on the visible skin. |
-| Mesh Collision Affector | Direct | Use scene through barrier on volume or formCollide 1 on the visible depth. Use swarm for layered contacts. |
+| Mesh Collision Affector | Approximation | Use bodyMode 1 on rigid, mixed or elastic shells, liquid3 for a free surface, or swarm for rigid grains. Set sceneContact 1. Contact samples a registered distance field with up to two intervals per ray. No continuous triangle sweep. |
 | Mesh Distance Field Affector | Approximation | The swarm samples distances to the registered volume. No general distance-field output port. |
 | Particle-Particle Collision Affector | Direct | Use swarm for round bodies. formCollide 2 adds a sphere solver to moving heads. Keep the population. |
 | Points Affector | Approximation | High formHold returns to sampled anchors. No custom target point file. |
 | Primitive Affector | Approximation | Use formSeed 1 or 2 and a restoring spring. It acts on a ring or shell of rest points. |
 | Primitive Collision Affector | Direct | Use a sphere or box at barrier B in the fluid path only if that primitive was requested. |
 | Procedural Affector | Approximation | Use formForce 0 with formWeight 1. The procedural field is built in. |
-| Rigid Body Collision Affector | Approximation | Use impacts from one body group to feed mist or flame. No coupling to an external rigid world. |
+| Rigid Body Collision Affector | Approximation | Mesh dynamics supports up to 8 rotating shells with friction, spin and restitution. Use impacts to feed mist or flame. No coupling to an external rigid world. |
 | Scale Affector | Approximation | Use formWidth for overall thickness. No per-particle animation curve for size. |
 | Shockwave Affector | Direct | Use formForce 2 on a sheet or shell. Use shockwave for the fluid wind input. |
 | Spline Attractor | Approximation | Use formForce 6 for a fixed crossing path. There is no arbitrary spline import. |
@@ -104,7 +104,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Weights
 
-| Reference | Studio 3.6 | Build or explain |
+| Reference | Studio 3.7 | Build or explain |
 | --- | --- | --- |
 | Attribute Weight | Research | No arbitrary attribute can gate any force. A color response does not alter a trajectory. |
 | Mesh Attribute Weight | Research | There is no mesh attribute channel for painted force weights. |
@@ -113,7 +113,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Emitters
 
-| Reference | Studio 3.6 | Build or explain |
+| Reference | Studio 3.7 | Build or explain |
 | --- | --- | --- |
 | Field Emitter | Approximation | Use a fluid source and a direct velocity input. A sampled sculpture has no density-grid importer. |
 | Image Emitter | Direct | Use formSeed 9 for luminance. Use formShade 3 to pick up the registered paint. |
@@ -129,15 +129,15 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### System
 
-| Reference | Studio 3.6 | Build or explain |
+| Reference | Studio 3.7 | Build or explain |
 | --- | --- | --- |
 | Particle Bounding Box | Approximation | The simulation supplies automatic bounds. No editable or exported bounding box. |
 | Particle Event | Direct | Connect impacts or wake from bodies directly to the first input of a fluid. |
-| Particle Root | Direct | Use seeds and current3 to drive one sculpture. Use one shared population, timing and seed. |
+| Particle Root | Direct | Use seeds and current3 for one sculpture with up to three independent populations. Share depth, shadows, variation and a clock. Scale speed separately in A, B and C. |
 
 ### Rendering
 
-| Reference | Studio 3.6 | Build or explain |
+| Reference | Studio 3.7 | Build or explain |
 | --- | --- | --- |
 | Dot Matrix Renderer | Approximation | Use pearls on a wave sheet for dots arranged in depth. No fixed display matrix sampler. |
 | Geometry Connection Renderer | Direct | Use formProfile 7. Local triplets form small facets. Long spans break. |
@@ -153,7 +153,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Shading
 
-| Reference | Studio 3.6 | Build or explain |
+| Reference | Studio 3.7 | Build or explain |
 | --- | --- | --- |
 | Attribute Shading | Direct | Use formShade 1 for speed. Attribute choices are a closed menu. |
 | Density Shading | Direct | Use formShade 5 for neighbour density with contact 0 or 1. Use a contrasting pigment range. |

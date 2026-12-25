@@ -1,12 +1,27 @@
 # Framespace Creative Library
 
-**Edition 3**　·　Studio 3.6　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+**Edition 4**　·　Studio 3.7　·　86 studies　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+
+[![Liquid, shell contacts, independent particle populations and smoke in sixteen Framespace simulations](kinetic-studies.jpg)](Physics.md)
+
+## Start with a simulation
+
+In Studio 3.7, open **Ask** and try **Show me Counterpoint**. Follow the jade beads through the moving folds. Then ask **Freeze group B**. Keep the other subjects in motion.
+
+| To explore | Try this |
+| --- | --- |
+| [Three independent populations](Populations.md) | “Use two independent particle groups. Group A is 90 flowing crimson ribbons on a figure eight. Group B is 420 jade pearls following a vortex.” |
+| [Rigid and elastic contact](Contact.md) | “Bounce three soft bodies and two rigid bodies against the model in my painting. Use porcelain and bronze.” |
+| [Free-surface liquid](Physics.md#how-the-liquid-moves) | “Make a tide of liquid silver sloshing around the model. Use 2,048 samples.” |
+| [Volumetric transport](Fluid.md) | “Send a plume of smoke from the contours of the model. Curl the smoke around its raised surfaces.” |
+
+See [all 16 frames, the working limits and frame times](Physics.md). The new studies use the reviewed operators in Studio 3.7. Installing the catalog alone leaves older engines unchanged.
+
+## Particle sculpture
 
 [![Sixteen renders from Framespace Studio, from curl fields in porcelain to sheets of brass and a flock of silver lances](particle-studies.jpg)](Atlas.md)
 
-## Start with motion
-
-In Studio 3.6, open **Ask** and try **Show me Brass Tide**. Watch the reflection cross the moving sheet of tiles. Select **Apply & save** for an editable copy. Or open **Invent** to start a new piece.
+In Studio 3.7, open **Ask** and try **Show me Brass Tide**. Watch the reflection cross the moving sheet of tiles. Select **Apply & save** for an editable copy. Or open **Invent** to start a new piece.
 
 > Make a school of 1,200 silver lances. Let them bank in two streams, with a flash of warm light on the fastest ones.
 
@@ -23,7 +38,7 @@ In Studio 3.6, open **Ask** and try **Show me Brass Tide**. Watch the reflection
 | [What Studio can run](Atlas.md#reference-map) | Separate supported behaviors, useful approximations and open research. |
 | [Instrument list](instruments.json) | Inspect the Foundry operator IDs, connections, menu indices and numeric ranges. |
 
-The new engine ships with Studio 3.6. Older installations need the app update for the new geometry and physics controls. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
+The new engine ships with Studio 3.7. Older installations need the app update for the new geometry and physics controls. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
 
 Explore [playlist prompts](Studies.md#playlist-prompts), [14 experiments](Experiments.md) or the [244-entry research index](techniques-v1.json).
 
@@ -67,8 +82,8 @@ What should move first, where does the light go, and what should stay pinned to 
 
 ## How the library works
 
-- [catalog-v1.json](catalog-v1.json) contains 70 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
-- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.6. Ask can combine these with relevant examples from the installed catalog.
+- [catalog-v1.json](catalog-v1.json) contains 86 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
+- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.7. Ask can combine these with relevant examples from the installed catalog.
 - [techniques-v1.json](techniques-v1.json) connects the earlier research to studies by stable ID. Read the [index conventions](Index.md) before extending it.
 
 The catalog is the only file Studio downloads from this repository. New operators and reviewed reference notes ship in app updates. Checking the catalog sends no artwork, calibration, private keys or prompts to this repository. External research and example images remain at their original sources.

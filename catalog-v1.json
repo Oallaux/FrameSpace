@@ -1,7 +1,7 @@
 {
   "catalog": {
     "format": "framespace.library.1",
-    "edition": 3,
+    "edition": 4,
     "studies": [
       {
         "id": "lantern-drift",
@@ -3100,8 +3100,653 @@
           "formShadow": 0.88,
           "formCollide": 0
         }
+      },
+      {
+        "id": "kinetic-counterpoint",
+        "name": "Counterpoint",
+        "about": "Carmine silk loops through a slow orbit of jade beads. Ivory lances fly between them at twice the speed of the silk.",
+        "tags": [
+          "three",
+          "groups",
+          "ribbons",
+          "lances",
+          "flocking",
+          "beads",
+          "orbit",
+          "jade"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 34,
+        "colors": [
+          "#070a13",
+          "#620e26",
+          "#d93541",
+          "#f79977"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 149,
+          "formSeed": 4,
+          "formForce": 6,
+          "formProfile": 1,
+          "formCount": 68,
+          "formSurface": 3,
+          "formWidth": 1.36,
+          "formSpeed": 0.65,
+          "formLight": -48,
+          "formGround": 1,
+          "formHold": 0.6,
+          "formShade": 0,
+          "formLength": 1.4,
+          "formTwist": 1.47,
+          "groupBSeed": 1,
+          "groupBForce": 1,
+          "groupBProfile": 2,
+          "groupBCount": 510,
+          "groupBPalette": 3,
+          "groupBWidth": 0.68,
+          "groupBSpeed": 0.31,
+          "groupCSeed": 7,
+          "groupCForce": 3,
+          "groupCProfile": 6,
+          "groupCCount": 170,
+          "groupCPalette": 1,
+          "groupCWidth": 0.62,
+          "groupCSpeed": 1.35
+        }
+      },
+      {
+        "id": "kinetic-gilded",
+        "name": "The Gilded Seam",
+        "about": "A spring wave opens a seam of dark plates. A second population of bright copper needles moves through the gaps.",
+        "tags": [
+          "two",
+          "groups",
+          "metal",
+          "tiles",
+          "plates",
+          "spring",
+          "flock",
+          "lances"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 39,
+        "colors": [
+          "#7e5145",
+          "#11111d",
+          "#292c45",
+          "#b4d3ef"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 45,
+          "formSeed": 3,
+          "formForce": 5,
+          "formProfile": 4,
+          "formCount": 1270,
+          "formSurface": 1,
+          "formWidth": 1.18,
+          "formSpeed": 0.78,
+          "formLight": -48,
+          "formGround": 0,
+          "formHold": 0.84,
+          "formShade": 0,
+          "formSpread": 0.12,
+          "formCurl": 0.19,
+          "groupBSeed": 7,
+          "groupBForce": 3,
+          "groupBProfile": 6,
+          "groupBCount": 1250,
+          "groupBPalette": 6,
+          "groupBWidth": 1.01,
+          "groupBSpeed": 1.34,
+          "groupBLength": 1.41,
+          "groupBHold": 0.24
+        }
+      },
+      {
+        "id": "kinetic-lace",
+        "name": "Polar Lace",
+        "about": "A veil of fine porcelain links drifts through a tumbling constellation of blue mineral shards.",
+        "tags": [
+          "network",
+          "links",
+          "shards",
+          "crystals",
+          "vortex",
+          "shell",
+          "dual",
+          "groups"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 29,
+        "colors": [
+          "#0c151d",
+          "#657a79",
+          "#e3d3c2",
+          "#fff8ee"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 471,
+          "formSeed": 2,
+          "formForce": 1,
+          "formProfile": 5,
+          "formCount": 2590,
+          "formSurface": 0,
+          "formWidth": 1.6,
+          "formSpeed": 0.49,
+          "formLight": -48,
+          "formGround": 1,
+          "formHold": 0.97,
+          "formShade": 0,
+          "formLength": 1.43,
+          "groupBSeed": 8,
+          "groupBForce": 2,
+          "groupBProfile": 3,
+          "groupBCount": 945,
+          "groupBPalette": 4,
+          "groupBWidth": 1.38,
+          "groupBSpeed": 0.84,
+          "groupBLength": 1.12,
+          "groupBHold": 0.84
+        }
+      },
+      {
+        "id": "kinetic-pinwheel",
+        "name": "Pinwheel",
+        "about": "A white rosette of folded ribbons turns outwards. Small gold beads follow a curl field, opening and closing its center.",
+        "tags": [
+          "two",
+          "populations",
+          "particles",
+          "pearls",
+          "curl",
+          "ribbons",
+          "rosette"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 36,
+        "colors": [
+          "#63433c",
+          "#73615a",
+          "#f9eade",
+          "#ffffe4"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 116,
+          "formSeed": 8,
+          "formForce": 2,
+          "formProfile": 1,
+          "formCount": 123,
+          "formSurface": 3,
+          "formWidth": 1.83,
+          "formSpeed": 0.86,
+          "formLight": -48,
+          "formGround": 0,
+          "formHold": 0.6,
+          "formShade": 0,
+          "formTwist": 1.38,
+          "groupBSeed": 0,
+          "groupBForce": 0,
+          "groupBProfile": 2,
+          "groupBCount": 1690,
+          "groupBPalette": 6,
+          "groupBWidth": 0.61,
+          "groupBSpeed": 0.66,
+          "groupBCurl": 1.17,
+          "groupBSpread": 0.86
+        }
+      },
+      {
+        "id": "kinetic-silver-tide",
+        "name": "Silver Tide",
+        "about": "A heavy sheet of liquid silver climbs the walls of its chamber. The reflection creases and breaks as the wave turns.",
+        "tags": [
+          "liquid",
+          "free",
+          "surface",
+          "pbf",
+          "wave",
+          "water",
+          "silver",
+          "tide"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 43,
+        "colors": [
+          "#804634",
+          "#18121a",
+          "#c4b9a3",
+          "#fff3df"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 330,
+          "liquidCount": 2890,
+          "liquidMode": 0,
+          "liquidFinish": 1,
+          "liquidStage": 1,
+          "liquidFill": 0.99,
+          "liquidDrive": 0.87,
+          "sceneContact": 0,
+          "liquidViscosity": 0.21,
+          "liquidGravity": 0.82
+        }
+      },
+      {
+        "id": "kinetic-red-spring",
+        "name": "Lacquer Spring",
+        "about": "Twin upwellings carry vermilion pigment through a dark pool and draw it back into the return current.",
+        "tags": [
+          "liquid",
+          "red",
+          "fountain",
+          "circulation",
+          "pigment",
+          "viscosity"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 44,
+        "colors": [
+          "#1b080b",
+          "#450b16",
+          "#ed4c24",
+          "#fff7dc"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 991,
+          "liquidCount": 3010,
+          "liquidMode": 1,
+          "liquidFinish": 2,
+          "liquidStage": 1,
+          "liquidFill": 0.63,
+          "liquidDrive": 0.94,
+          "sceneContact": 0,
+          "liquidViscosity": 0.38
+        }
+      },
+      {
+        "id": "kinetic-torus",
+        "name": "Tidal Lens",
+        "about": "Water circles a deep blue opening. The free surface stretches around the orbit and catches thin reflected bands.",
+        "tags": [
+          "water",
+          "torus",
+          "liquid",
+          "orbit",
+          "lens",
+          "flow"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 32,
+        "colors": [
+          "#24435d",
+          "#052238",
+          "#61efda",
+          "#d8fbff"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 49,
+          "liquidCount": 2480,
+          "liquidMode": 2,
+          "liquidFinish": 0,
+          "liquidStage": 1,
+          "liquidFill": 0.34,
+          "liquidDrive": 0.9,
+          "sceneContact": 0,
+          "liquidGravity": 0.4,
+          "liquidViscosity": 0.46,
+          "liquidClarity": 0.41
+        }
+      },
+      {
+        "id": "kinetic-inkblot",
+        "name": "Blue Mercury",
+        "about": "An indigo drop gathers, bends and pulls into new lobes in a slowly rotating current.",
+        "tags": [
+          "drop",
+          "liquid",
+          "metal",
+          "mercury",
+          "suspension",
+          "cohesion"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 32,
+        "colors": [
+          "#89685a",
+          "#0b132d",
+          "#48539b",
+          "#bceaff"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 173,
+          "liquidCount": 2480,
+          "liquidMode": 3,
+          "liquidFinish": 1,
+          "liquidStage": 1,
+          "liquidFill": 0.42,
+          "liquidDrive": 0.84,
+          "sceneContact": 0,
+          "liquidViscosity": 0.76,
+          "liquidGravity": 0.08
+        }
+      },
+      {
+        "id": "kinetic-carillon",
+        "name": "Carillon",
+        "about": "Warm ceramic shells flex against polished metal bodies. The cast shadows measure the distance between near and far contacts.",
+        "tags": [
+          "mixed",
+          "rigid",
+          "soft",
+          "ceramic",
+          "contact",
+          "metal",
+          "bounce"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 43,
+        "colors": [
+          "#704033",
+          "#864502",
+          "#f4ddc2",
+          "#fff5ea"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 472,
+          "bodyMode": 1,
+          "bodyCount": 8,
+          "bodyShape": 0,
+          "bodyStage": 1,
+          "bodyFinish": 3,
+          "bodyDrive": 0.62,
+          "sceneContact": 0,
+          "bodyFlex": 0.88
+        }
+      },
+      {
+        "id": "kinetic-fallen-glass",
+        "name": "Fallen Glass",
+        "about": "Low-poly metal stones tumble through a rose chamber. Follow a single facet to see the rotation after contact.",
+        "tags": [
+          "rigid",
+          "faceted",
+          "mesh",
+          "tumble",
+          "metal",
+          "bounce"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 32,
+        "colors": [
+          "#884339",
+          "#371c27",
+          "#e6c4a0",
+          "#fffff4"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 153,
+          "bodyMode": 1,
+          "bodyCount": 8,
+          "bodyShape": 1,
+          "bodyStage": 1,
+          "bodyFinish": 1,
+          "bodyDrive": 0.62,
+          "sceneContact": 0,
+          "bodyFriction": 0.45,
+          "bodyBounce": 0.94
+        }
+      },
+      {
+        "id": "kinetic-soft-stone",
+        "name": "Soft Stone",
+        "about": "Opalescent shells flatten at contact and recover. The changing rim follows the actual deformation.",
+        "tags": [
+          "shells",
+          "soft",
+          "bodies",
+          "physics",
+          "contact",
+          "opal"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 41,
+        "colors": [
+          "#303a51",
+          "#364b86",
+          "#f9ceaf",
+          "#ecf6ff"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 38,
+          "bodyMode": 1,
+          "bodyCount": 6,
+          "bodyShape": 0,
+          "bodyStage": 1,
+          "bodyFinish": 2,
+          "bodyDrive": 0.62,
+          "sceneContact": 0,
+          "bodyFlex": 0.96,
+          "bodyBounce": 0.58
+        }
+      },
+      {
+        "id": "kinetic-matchlight",
+        "name": "Matchlight",
+        "about": "A soft and rigid ensemble lights the air at contact. Each impact injects a plume into a shared pressure field.",
+        "tags": [
+          "impact",
+          "smoke",
+          "mixed",
+          "bodies",
+          "collision",
+          "volume"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 38,
+        "colors": [
+          "#0a0c16",
+          "#803730",
+          "#e2955d",
+          "#fff3d3"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 15,
+          "bodyMode": 1,
+          "bodyCount": 7,
+          "bodyShape": 0,
+          "bodyStage": 2,
+          "bodyFinish": 3,
+          "bodyDrive": 0.62,
+          "sceneContact": 0,
+          "fieldSolver": 1,
+          "fieldDetail": 0.81,
+          "fieldSlip": 0.79,
+          "fieldQuality": 1,
+          "fieldMass": 1.27,
+          "fieldSpin": 0.9,
+          "fieldDiffusion": 0.035,
+          "fieldScatter": 0.47,
+          "fieldRim": 0.63,
+          "fieldLift": 1.18
+        }
+      },
+      {
+        "id": "kinetic-stratus",
+        "name": "Evening Stratus",
+        "about": "Two jets of dense smoke twist under a cold grazing light. The current rolls the rim back into the plume.",
+        "tags": [
+          "smoke",
+          "jets",
+          "volume",
+          "clouds",
+          "curl",
+          "pressure"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 45,
+        "colors": [
+          "#0b1023",
+          "#304481",
+          "#74c7cf",
+          "#f6edda"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 751,
+          "fieldSolver": 1,
+          "fieldDetail": 0.81,
+          "fieldSlip": 0.79,
+          "fieldQuality": 1,
+          "fieldMass": 1.28,
+          "fieldSpin": 0.9,
+          "fieldDiffusion": 0.035,
+          "fieldScatter": 0.47,
+          "fieldRim": 0.63,
+          "fieldLift": 1.79,
+          "sceneContact": 0,
+          "fieldShadow": 0.91,
+          "fieldKey": 54
+        }
+      },
+      {
+        "id": "kinetic-night-bloom",
+        "name": "Night Bloom",
+        "about": "A rotating pocket of hot gas blooms from a moving spherical source. The cooler rim outlasts the incandescent core.",
+        "tags": [
+          "pyro",
+          "fire",
+          "combustion",
+          "volume",
+          "vortex"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 42,
+        "colors": [
+          "#140718",
+          "#811327",
+          "#f37321",
+          "#fffac4"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 264,
+          "fieldSolver": 1,
+          "fieldDetail": 0.81,
+          "fieldSlip": 0.79,
+          "fieldQuality": 1,
+          "fieldMass": 0.42,
+          "fieldSpin": 0.9,
+          "fieldDiffusion": 0.035,
+          "fieldScatter": 0.47,
+          "fieldRim": 0.63,
+          "fieldLift": 0.65,
+          "sceneContact": 0,
+          "fieldExpansion": 0.34,
+          "fieldCooling": 0.68
+        }
+      },
+      {
+        "id": "kinetic-milk",
+        "name": "Iris Milk",
+        "about": "An orbiting source deposits its color into a rolling current. The low lift leaves space for eddies to gather.",
+        "tags": [
+          "pigment",
+          "color",
+          "ink",
+          "fluid",
+          "curl",
+          "dye"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 41,
+        "colors": [
+          "#170a27",
+          "#823356",
+          "#e79d59",
+          "#ffe9d8"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 166,
+          "fieldSolver": 1,
+          "fieldDetail": 0.81,
+          "fieldSlip": 0.79,
+          "fieldQuality": 1,
+          "fieldMass": 1.4,
+          "fieldSpin": 0.9,
+          "fieldDiffusion": 0.035,
+          "fieldScatter": 0.47,
+          "fieldRim": 0.63,
+          "fieldLift": 0.61,
+          "sceneContact": 0,
+          "fieldPigment": 0.68
+        }
+      },
+      {
+        "id": "kinetic-azimuth",
+        "name": "Azimuth",
+        "about": "Pulses pass through a pair of particle smoke jets. The velocity field carries fine tracers and their deposited density.",
+        "tags": [
+          "mist",
+          "smoke",
+          "particle",
+          "shockwave",
+          "tracers",
+          "pressure"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 44,
+        "colors": [
+          "#0d1314",
+          "#417565",
+          "#6fe9c0",
+          "#f9f1b9"
+        ],
+        "controls": {
+          "paper": 0,
+          "variation": 101,
+          "fieldSolver": 1,
+          "fieldDetail": 0.81,
+          "fieldSlip": 0.79,
+          "fieldQuality": 1,
+          "fieldMass": 0.88,
+          "fieldSpin": 0.65,
+          "fieldDiffusion": 0.035,
+          "fieldScatter": 0.47,
+          "fieldRim": 0.63,
+          "fieldLift": 1.18,
+          "sceneContact": 0,
+          "fieldLife": 1.44
+        }
       }
     ]
   },
-  "signature": "TMpWKQa/8egg3CkT/BmQOvh38rlR6aFfyGYo3iCN/nPuU32LYwRdvsvCzlqVgRe1LIWGT4AbavxbAHiLLQvSBA=="
+  "signature": "xTOwHWKDWyRMfgyHoa6UghYx/lHpGa9hYPYaePTJy59UvxKRhSQMY482Oo1Pt+wM4oFHqn0vbjKSYKmNHHRtBQ=="
 }
