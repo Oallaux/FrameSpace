@@ -1,0 +1,1011 @@
+{
+  "studio": "3.6",
+  "look": "gpt-foundry",
+  "maxSteps": 16,
+  "graph": [
+    {
+      "op": "seeds",
+      "a": 0,
+      "b": 0,
+      "scale": 1,
+      "amount": 0.8,
+      "rate": 1,
+      "angle": 0
+    },
+    {
+      "op": "current3",
+      "a": 0,
+      "b": 0,
+      "scale": 1,
+      "amount": 0.8,
+      "rate": 1,
+      "angle": 0
+    },
+    {
+      "op": "sculpture",
+      "a": 1,
+      "b": 2,
+      "scale": 1,
+      "amount": 0.8,
+      "rate": 1,
+      "angle": 0
+    }
+  ],
+  "operators": [
+    {
+      "id": 1,
+      "group": "Source",
+      "op": "paint",
+      "inputs": 0,
+      "about": "The registered painting. Amount controls its saturation."
+    },
+    {
+      "id": 2,
+      "group": "Source",
+      "op": "light",
+      "inputs": 0,
+      "about": "The moving underlayer. Feed its colors or intensity into a simulation."
+    },
+    {
+      "id": 3,
+      "group": "Source",
+      "op": "lines",
+      "inputs": 0,
+      "about": "Distance glow at SVG strokes, with an image edge fallback. Scale sets width."
+    },
+    {
+      "id": 4,
+      "group": "Source",
+      "op": "relief",
+      "inputs": 0,
+      "about": "Depth and height maps of the artwork, or luminance when absent."
+    },
+    {
+      "id": 5,
+      "group": "Field",
+      "op": "curl",
+      "inputs": 0,
+      "about": "Warped turbulent current. Use as wind or a distortion map."
+    },
+    {
+      "id": 6,
+      "group": "Field",
+      "op": "veins",
+      "inputs": 0,
+      "about": "Flowing mineral striations with hairline fractures."
+    },
+    {
+      "id": 7,
+      "group": "Field",
+      "op": "cells",
+      "inputs": 0,
+      "about": "Irregular moving cell boundaries. Use as a scaffold or mask."
+    },
+    {
+      "id": 8,
+      "group": "Field",
+      "op": "swells",
+      "inputs": 0,
+      "about": "Interfering capillary waves in several directions."
+    },
+    {
+      "id": 9,
+      "group": "Field",
+      "op": "pleats",
+      "inputs": 0,
+      "about": "Parallel folded fabric and slow creases."
+    },
+    {
+      "id": 10,
+      "group": "Field",
+      "op": "embers",
+      "inputs": 0,
+      "about": "Scattered pulsating pinpoints. Useful as sparse sources."
+    },
+    {
+      "id": 11,
+      "group": "Field",
+      "op": "orbit",
+      "inputs": 0,
+      "about": "Moving pools of light in eccentric orbits."
+    },
+    {
+      "id": 12,
+      "group": "Field",
+      "op": "rain",
+      "inputs": 0,
+      "about": "Slanted independent showers of bright drops."
+    },
+    {
+      "id": 13,
+      "group": "Field",
+      "op": "petals",
+      "inputs": 0,
+      "about": "Overlapping radial shells in a rotating rosette."
+    },
+    {
+      "id": 14,
+      "group": "Field",
+      "op": "bodies",
+      "inputs": 0,
+      "about": "Soft merging globules. Feed to a material for depth."
+    },
+    {
+      "id": 15,
+      "group": "Field",
+      "op": "lattice",
+      "inputs": 0,
+      "about": "Staggered opening architectural slats."
+    },
+    {
+      "id": 16,
+      "group": "Transform",
+      "op": "warp",
+      "inputs": 2,
+      "about": "B bends and displaces A. Use an animated B for movement."
+    },
+    {
+      "id": 17,
+      "group": "Transform",
+      "op": "twist",
+      "inputs": 1,
+      "about": "Twist A around a wandering axis."
+    },
+    {
+      "id": 18,
+      "group": "Transform",
+      "op": "mirror",
+      "inputs": 1,
+      "about": "Fold A into a fan of mirrored sectors."
+    },
+    {
+      "id": 19,
+      "group": "Transform",
+      "op": "contour",
+      "inputs": 1,
+      "about": "Moving isolines along the brightness of A."
+    },
+    {
+      "id": 20,
+      "group": "Transform",
+      "op": "edge",
+      "inputs": 1,
+      "about": "Find gradients of A including colored boundaries."
+    },
+    {
+      "id": 21,
+      "group": "Transform",
+      "op": "threshold",
+      "inputs": 1,
+      "about": "Select the bright areas of A. Amount controls the cutoff."
+    },
+    {
+      "id": 22,
+      "group": "Transform",
+      "op": "negative",
+      "inputs": 1,
+      "about": "Invert the brightness of A."
+    },
+    {
+      "id": 23,
+      "group": "Transform",
+      "op": "blur",
+      "inputs": 1,
+      "about": "Soft focus across the image."
+    },
+    {
+      "id": 24,
+      "group": "Mix",
+      "op": "screen",
+      "inputs": 2,
+      "about": "Wash B over A like projected light."
+    },
+    {
+      "id": 25,
+      "group": "Mix",
+      "op": "mask",
+      "inputs": 2,
+      "about": "Reveal A where B is bright."
+    },
+    {
+      "id": 26,
+      "group": "Mix",
+      "op": "cut",
+      "inputs": 2,
+      "about": "Carve A away where B is bright."
+    },
+    {
+      "id": 27,
+      "group": "Mix",
+      "op": "cross",
+      "inputs": 2,
+      "about": "Blend from A toward B."
+    },
+    {
+      "id": 28,
+      "group": "Mix",
+      "op": "intersect",
+      "inputs": 2,
+      "about": "Bright only where two surfaces nearly meet."
+    },
+    {
+      "id": 29,
+      "group": "Mix",
+      "op": "difference",
+      "inputs": 2,
+      "about": "Interference where A and B differ."
+    },
+    {
+      "id": 30,
+      "group": "Simulation",
+      "op": "ripple",
+      "inputs": 1,
+      "about": "A displaces a damped wave surface. Impulses propagate over time."
+    },
+    {
+      "id": 31,
+      "group": "Simulation",
+      "op": "ink",
+      "inputs": 2,
+      "about": "Inject A as wet pigment. Flow along the contours of B, diffuse and stain."
+    },
+    {
+      "id": 32,
+      "group": "Simulation",
+      "op": "plume",
+      "inputs": 2,
+      "about": "Rising smoke sheet with A as heat and B as crosswind."
+    },
+    {
+      "id": 33,
+      "group": "Simulation",
+      "op": "echo",
+      "inputs": 2,
+      "about": "Retain A over time and carry its luminous afterimage along B."
+    },
+    {
+      "id": 34,
+      "group": "Simulation",
+      "op": "spores",
+      "inputs": 2,
+      "about": "Emit GPU particles from A, steer them along B, keep light trails."
+    },
+    {
+      "id": 35,
+      "group": "Simulation",
+      "op": "colonies",
+      "inputs": 1,
+      "about": "Reaction diffusion growth seeded by A. Fine branching and spots."
+    },
+    {
+      "id": 36,
+      "group": "Material",
+      "op": "dye",
+      "inputs": 1,
+      "about": "Map the value of A to the four paint colors."
+    },
+    {
+      "id": 37,
+      "group": "Material",
+      "op": "foil",
+      "inputs": 1,
+      "about": "Grazing highlights and dark reflected bands on the relief of A."
+    },
+    {
+      "id": 38,
+      "group": "Material",
+      "op": "wax",
+      "inputs": 1,
+      "about": "Warm transmission through thin areas of A with diffused shadows."
+    },
+    {
+      "id": 39,
+      "group": "Material",
+      "op": "prism",
+      "inputs": 2,
+      "about": "Refract A through B with subtle rainbow fringes."
+    },
+    {
+      "id": 40,
+      "group": "Material",
+      "op": "caustic",
+      "inputs": 1,
+      "about": "Focus light along the curvature of A."
+    },
+    {
+      "id": 41,
+      "group": "Material",
+      "op": "velvet",
+      "inputs": 1,
+      "about": "Grazing silky sheen along A with fine oriented threads."
+    },
+    {
+      "id": 42,
+      "group": "Material",
+      "op": "bloom",
+      "inputs": 1,
+      "about": "A soft luminous halo around bright details of A."
+    },
+    {
+      "id": 43,
+      "group": "Material",
+      "op": "engrave",
+      "inputs": 1,
+      "about": "Fine engraved strokes and tapered hatching across the tones of A."
+    },
+    {
+      "id": 44,
+      "group": "Field",
+      "op": "jets",
+      "inputs": 0,
+      "about": "A pair of shifting smoke nozzles. Angle orients their axis. Scale changes spread."
+    },
+    {
+      "id": 45,
+      "group": "Field",
+      "op": "vortex",
+      "inputs": 0,
+      "about": "A rotating whirl with a soft radial falloff. Use as wind for a localized vortex."
+    },
+    {
+      "id": 46,
+      "group": "Field",
+      "op": "shockwave",
+      "inputs": 0,
+      "about": "Expanding radial pulses. As wind these push outwards. Scale sets reach."
+    },
+    {
+      "id": 47,
+      "group": "Simulation",
+      "op": "rigid",
+      "inputs": 0,
+      "about": "Up to eight solid 3D balls with gravity, hard collisions and reflected light. Scale sets size, amount gravity, angle tilts gravity."
+    },
+    {
+      "id": 48,
+      "group": "Simulation",
+      "op": "elastic",
+      "inputs": 0,
+      "about": "Up to eight soft 3D balls with spring deformation on collision. Scale sets size, amount gravity, angle tilts gravity."
+    },
+    {
+      "id": 49,
+      "group": "Simulation",
+      "op": "mixed",
+      "inputs": 0,
+      "about": "Up to eight rigid and springy 3D balls in one collision space. Same controls as rigid."
+    },
+    {
+      "id": 50,
+      "group": "Source",
+      "op": "impacts",
+      "inputs": 1,
+      "about": "Directly from rigid, mixed, swarm or elastic. Emit a pulse at each real 3D collision point."
+    },
+    {
+      "id": 51,
+      "group": "Source",
+      "op": "wake",
+      "inputs": 1,
+      "about": "Directly from rigid, mixed, swarm or elastic. Emit continuously from moving surfaces."
+    },
+    {
+      "id": 52,
+      "group": "Simulation",
+      "op": "tracers",
+      "inputs": 2,
+      "about": "3D particles emitted from A, advected through a pressure projected 3D current driven by B, without visible smoke."
+    },
+    {
+      "id": 53,
+      "group": "Simulation",
+      "op": "mist",
+      "inputs": 2,
+      "about": "Particle smoke. A seeds 3D particles depositing smoke in the grid, B drives their fluid motion."
+    },
+    {
+      "id": 54,
+      "group": "Simulation",
+      "op": "volume",
+      "inputs": 2,
+      "about": "Volumetric smoke. A emits density into a 3D pressure solver, B drives its currents."
+    },
+    {
+      "id": 55,
+      "group": "Simulation",
+      "op": "flame",
+      "inputs": 2,
+      "about": "A emits burning fuel with volumetric fire and smoke, B drives the air."
+    },
+    {
+      "id": 56,
+      "group": "Rendering",
+      "op": "streaks",
+      "inputs": 1,
+      "about": "Show thin trails through the last 12 samples of 3D motion. A must be mist or tracers directly. Amount sets light, scale adjusts length."
+    },
+    {
+      "id": 57,
+      "group": "Simulation",
+      "op": "cloud",
+      "inputs": 2,
+      "about": "Puffy volume. A injects cloud density and expansion, B drives the flow. Shaded with soft scattered light."
+    },
+    {
+      "id": 58,
+      "group": "Simulation",
+      "op": "pyro",
+      "inputs": 2,
+      "about": "A drives pulses of burning expanding gas. B shapes the blast. Hot luminous core and cool billows."
+    },
+    {
+      "id": 59,
+      "group": "Simulation",
+      "op": "colorFlow",
+      "inputs": 2,
+      "about": "Carry A as colored ink through a suspended fluid volume using B as the current. Use a colorful A."
+    },
+    {
+      "id": 60,
+      "group": "Field",
+      "op": "wind",
+      "inputs": 0,
+      "about": "Uniform directional velocity in a 3D field. Angle 0 blows right and 90 down."
+    },
+    {
+      "id": 61,
+      "group": "Source",
+      "op": "sphere",
+      "inputs": 0,
+      "about": "A moving spherical volume. Use as a 3D emitter at A or an obstacle at barrier B."
+    },
+    {
+      "id": 62,
+      "group": "Source",
+      "op": "box",
+      "inputs": 0,
+      "about": "A moving rectangular volume. Use as a 3D emitter at A or an obstacle at barrier B."
+    },
+    {
+      "id": 63,
+      "group": "Transform",
+      "op": "barrier",
+      "inputs": 2,
+      "about": "Pass force A to a 3D simulation. B defines solid obstacles from the registered scene, sphere, box, SVG lines, relief, or a moving mask. Connect directly to fluid B."
+    },
+    {
+      "id": 64,
+      "group": "Simulation",
+      "op": "swarm",
+      "inputs": 0,
+      "about": "1 to 8192 individually colliding 3D spheres. Set sphereCount. Confined to the painting and its model. Scale sizes, amount stirs. Already shaded and composited."
+    },
+    {
+      "id": 65,
+      "group": "Source",
+      "op": "scene",
+      "inputs": 0,
+      "about": "The registered 3D model of the painting. Use as barrier B to keep the actual painted forms solid."
+    },
+    {
+      "id": 66,
+      "group": "Source",
+      "op": "vents",
+      "inputs": 0,
+      "about": "Smoke emitted at the foot or contours of the model. Set fieldOrigin 0 for base, 1 for contours, 2 for both. Use for smoke curling around the painting, mountains or pyramids."
+    },
+    {
+      "id": 67,
+      "group": "Source",
+      "op": "seeds",
+      "inputs": 0,
+      "about": "XYZ particle anchors. Choose formSeed, formCount, formSpread. Connect only to sculpture A."
+    },
+    {
+      "id": 68,
+      "group": "Field",
+      "op": "current3",
+      "inputs": 0,
+      "about": "3D curl velocity plus the selected formForce and formWeight. Connect only to sculpture B."
+    },
+    {
+      "id": 69,
+      "group": "Simulation",
+      "op": "sculpture",
+      "inputs": 2,
+      "about": "Solid lit instances, history sweeps or proximity meshes. Requires seeds A and current3 B. Set form controls. Already shaded."
+    }
+  ],
+  "settings": [
+    {
+      "key": "fieldQuality",
+      "label": "Detail",
+      "value": 1,
+      "min": 0,
+      "max": 2,
+      "group": "3D field",
+      "type": "float",
+      "step": 1,
+      "options": [
+        "Fast",
+        "Balanced",
+        "Fine"
+      ]
+    },
+    {
+      "key": "fieldLift",
+      "label": "Lift",
+      "value": 1,
+      "min": -2,
+      "max": 2,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldDrag",
+      "label": "Air resistance",
+      "value": 0.32,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldSpin",
+      "label": "Swirl",
+      "value": 0.78,
+      "min": 0,
+      "max": 1.6,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldDiffusion",
+      "label": "Diffusion",
+      "value": 0.05,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldIgnition",
+      "label": "Burn rate",
+      "value": 1,
+      "min": 0.2,
+      "max": 2.5,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldSpread",
+      "label": "Emitter depth",
+      "value": 1,
+      "min": 0.2,
+      "max": 2.5,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldLife",
+      "label": "Particle life",
+      "value": 1,
+      "min": 0.3,
+      "max": 3,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldMass",
+      "label": "Density",
+      "value": 1,
+      "min": 0,
+      "max": 2,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldPigment",
+      "label": "Source color",
+      "value": 0.14,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldCooling",
+      "label": "Cooling",
+      "value": 0.29,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldExpansion",
+      "label": "Expansion",
+      "value": 0.35,
+      "min": 0,
+      "max": 1.5,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldKey",
+      "label": "Light direction",
+      "value": -48,
+      "min": -180,
+      "max": 180,
+      "group": "3D field",
+      "type": "float",
+      "step": 1
+    },
+    {
+      "key": "fieldRim",
+      "label": "Backlight",
+      "value": 0.35,
+      "min": -1,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldShadow",
+      "label": "Shadow depth",
+      "value": 0.52,
+      "min": 0,
+      "max": 1.5,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldScatter",
+      "label": "Scattered light",
+      "value": 0.36,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldOrigin",
+      "label": "Model vents",
+      "type": "float",
+      "group": "3D field",
+      "value": 0,
+      "min": 0,
+      "max": 2,
+      "step": 1,
+      "options": [
+        "Base",
+        "Contours",
+        "Both"
+      ]
+    },
+    {
+      "key": "sphereCount",
+      "label": "Sphere count",
+      "type": "float",
+      "group": "Sphere physics",
+      "value": 3072,
+      "min": 1,
+      "max": 8192,
+      "step": 1
+    },
+    {
+      "key": "sphereGravity",
+      "label": "Gravity",
+      "type": "float",
+      "group": "Sphere physics",
+      "value": 0,
+      "min": -0.45,
+      "max": 0.45,
+      "step": 0.01
+    },
+    {
+      "key": "sphereBounce",
+      "label": "Bounce",
+      "type": "float",
+      "group": "Sphere physics",
+      "value": 0.97,
+      "min": 0.3,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "sphereFinish",
+      "label": "Finish",
+      "type": "float",
+      "group": "Sphere physics",
+      "value": 0,
+      "min": 0,
+      "max": 2,
+      "step": 1,
+      "options": [
+        "Polished",
+        "Porcelain",
+        "Glass"
+      ]
+    },
+    {
+      "key": "sceneLight",
+      "label": "Painting light",
+      "type": "float",
+      "group": "Scene",
+      "value": 0.86,
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "sceneContact",
+      "label": "Model collision",
+      "type": "float",
+      "group": "Scene",
+      "value": 1,
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "options": [
+        "Off",
+        "On"
+      ]
+    },
+    {
+      "key": "formSeed",
+      "label": "Source",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 9,
+      "options": [
+        "Clusters",
+        "Ring",
+        "Shell",
+        "Wave sheet",
+        "Figure eight",
+        "Drawing",
+        "Model",
+        "Twin jets",
+        "Rosette",
+        "Luminance"
+      ]
+    },
+    {
+      "key": "formForce",
+      "label": "Motion",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 6,
+      "options": [
+        "Curl field",
+        "Vortex",
+        "Shockwave",
+        "Flocking",
+        "Angular",
+        "Spring",
+        "Spline orbit"
+      ]
+    },
+    {
+      "key": "formProfile",
+      "label": "Geometry",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 7,
+      "options": [
+        "Tubes",
+        "Ribbons",
+        "Pearls",
+        "Crystals",
+        "Tiles",
+        "Connections",
+        "Lances",
+        "Facets"
+      ]
+    },
+    {
+      "key": "formSurface",
+      "label": "Material",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 3,
+      "options": [
+        "Porcelain",
+        "Polished metal",
+        "Nacre",
+        "Satin"
+      ]
+    },
+    {
+      "key": "formShade",
+      "label": "Color follows",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 5,
+      "options": [
+        "Pigment",
+        "Speed",
+        "Distance",
+        "Painting",
+        "Trail age",
+        "Density"
+      ]
+    },
+    {
+      "key": "formWeight",
+      "label": "Force weight",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 3,
+      "options": [
+        "Uniform",
+        "Noise",
+        "Radius",
+        "Left to right"
+      ]
+    },
+    {
+      "key": "formGround",
+      "label": "Stage",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 2,
+      "options": [
+        "Studio",
+        "Night",
+        "Painting"
+      ]
+    },
+    {
+      "key": "formCollide",
+      "label": "Contact",
+      "value": 0,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 0,
+      "max": 2,
+      "options": [
+        "Off",
+        "Model",
+        "Sphere physics"
+      ]
+    },
+    {
+      "key": "formCount",
+      "label": "Population",
+      "value": 400,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": 1,
+      "max": 8192
+    },
+    {
+      "key": "formWidth",
+      "label": "Thickness",
+      "value": 1,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0.1,
+      "max": 3
+    },
+    {
+      "key": "formLength",
+      "label": "Reach",
+      "value": 1,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0.12,
+      "max": 1.5
+    },
+    {
+      "key": "formTwist",
+      "label": "Twist",
+      "value": 0.55,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "formCurl",
+      "label": "Curl strength",
+      "value": 1,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "key": "formScale",
+      "label": "Frequency",
+      "value": 1,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0.25,
+      "max": 4
+    },
+    {
+      "key": "formSpread",
+      "label": "Scatter",
+      "value": 0.45,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "key": "formHold",
+      "label": "Return to source",
+      "value": 0.4,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "key": "formLight",
+      "label": "Key angle",
+      "value": -38,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 1,
+      "min": -150,
+      "max": 150
+    },
+    {
+      "key": "formShadow",
+      "label": "Shadow",
+      "value": 0.84,
+      "group": "Particle sculpture",
+      "type": "float",
+      "step": 0.01,
+      "min": 0,
+      "max": 1.3
+    }
+  ]
+}

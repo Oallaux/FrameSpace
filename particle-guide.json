@@ -1,0 +1,1115 @@
+[
+  {
+    "name": "Angled Motion Affector",
+    "group": "Affectors",
+    "principle": "Quantize a smooth steering field to a few headings. Hold each heading long enough to travel several widths.",
+    "direction": "Build a thicket of bent steel staples. Read the gaps between elbows and check that turns hold their angles as the camera moves.",
+    "tags": [
+      "angular",
+      "zigzag",
+      "circuit",
+      "lattice",
+      "elbow",
+      "mechanical"
+    ],
+    "status": "direct",
+    "build": "formForce 4. Follow angular headings with tubes and leave space at each elbow."
+  },
+  {
+    "name": "Curl Noise Fluid Affector",
+    "group": "Affectors",
+    "principle": "Sample the curl of a smoothly evolving vector field in XYZ. Set eddy radius separately from speed and animate slowly enough for neighbors to turn together.",
+    "direction": "Gather porcelain cords into three or four folds around a dark opening. On pause, a rounded lit side should cross a shaded return and hide part of it.",
+    "tags": [
+      "curl",
+      "fluid",
+      "eddy",
+      "billow",
+      "braided",
+      "tendrils"
+    ],
+    "status": "direct",
+    "build": "formForce 0. Start from clusters for coherent turns. For smoke put curl at the fluid wind input."
+  },
+  {
+    "name": "Custom Shader Affector",
+    "group": "Affectors",
+    "principle": "Translate the requested rule into a bounded update of a named particle attribute. Run only supported operators and flag rules that require a new shader.",
+    "direction": "Ask for moths that turn only on entering light. Track one crossing and one near miss. Only the crossing should turn.",
+    "tags": [
+      "custom",
+      "shader",
+      "rule",
+      "conditional",
+      "threshold"
+    ],
+    "status": "research",
+    "build": "Only installed operators run. Use their numeric settings. State that custom shader execution is unavailable."
+  },
+  {
+    "name": "Depth Image Collision Affector",
+    "group": "Affectors",
+    "principle": "Register depth samples to the camera and test a swept particle against the reconstructed surface. Ignore missing depth and reject jumps at silhouettes.",
+    "direction": "Rain skitters off a shoulder and falls through the gap below the arm. Moving the depth source should move the dry patch.",
+    "tags": [
+      "depth",
+      "silhouette",
+      "sensor",
+      "occlusion",
+      "relief"
+    ],
+    "status": "approx",
+    "build": "formCollide 1 uses registered front depth. No live depth sensor or rear surface tracking."
+  },
+  {
+    "name": "Explode Affector",
+    "group": "Affectors",
+    "principle": "Give each newborn a single impulse away from a point with a small spread of speeds. Let drag thin the outer ranks.",
+    "direction": "Open a chrysanthemum of silver pins. Leave air at the center and see the oldest tips coast after birth stops.",
+    "tags": [
+      "burst",
+      "explode",
+      "firework",
+      "radial",
+      "impulse"
+    ],
+    "status": "approx",
+    "build": "formForce 2 sends a radial front. This wave returns to the rest distribution after the impulse."
+  },
+  {
+    "name": "Field Affector",
+    "group": "Affectors",
+    "principle": "Interpolate a velocity grid at each position. Ease particles toward that motion with a response time appropriate to their mass.",
+    "direction": "Float gold leaf through a clear current. Light flecks track a bend closely while heavier chips drift wide at the same bend.",
+    "tags": [
+      "field",
+      "advection",
+      "current",
+      "drift",
+      "flow"
+    ],
+    "status": "approx",
+    "build": "Feed curl or vortex to a fluid. Sculpture cannot import an arbitrary measured velocity grid."
+  },
+  {
+    "name": "Flocking Affector",
+    "group": "Affectors",
+    "principle": "Steer toward nearby headings and local group centers. Give separation the shortest radius and highest urgency. Cap turn speed.",
+    "direction": "A silver shoal parts around a peak and closes behind it. Watch a turn pass from the leaders through the tail.",
+    "tags": [
+      "flock",
+      "school",
+      "shoal",
+      "swarm",
+      "murmuration"
+    ],
+    "status": "direct",
+    "build": "formForce 3. Steer with local neighbours. Use formShade 1 to make the turn travel across the flock."
+  },
+  {
+    "name": "Fluid FLIP Affector",
+    "group": "Affectors",
+    "principle": "Transfer particle momentum to a grid, solve pressure and add the sampled velocity change back to particles. Blend toward direct grid velocities to damp chatter.",
+    "direction": "Throw a foaming breaker through a narrow pass. Keep a continuous rolling body under its detached spray. Check for energy gain after forcing stops.",
+    "tags": [
+      "flip",
+      "pic",
+      "splash",
+      "spray",
+      "breaker"
+    ],
+    "status": "research",
+    "build": "No FLIP transfer. A grid volume can suggest spray but cannot fill a cup with conserved liquid."
+  },
+  {
+    "name": "Fluid MPM Affector",
+    "group": "Affectors",
+    "principle": "For flowing water, transfer mass and local velocity gradients through a grid with MLS-MPM. Resolve wall contact before updating the material points.",
+    "direction": "Pour a clear sheet over a sill into a still basin. Watch the broad crest flatten and check the resting fill level for loss.",
+    "tags": [
+      "mpm",
+      "water",
+      "pour",
+      "pool",
+      "settle"
+    ],
+    "status": "research",
+    "build": "No material point solver or plastic yield model. Spring restoration only suggests elasticity."
+  },
+  {
+    "name": "Fluid SPH Affector",
+    "group": "Affectors",
+    "principle": "Estimate density from neighbors within a smoothing radius. Use pressure to relieve crowding and viscosity to damp relative sliding.",
+    "direction": "Let a train of ink drops meet in a shallow trough. Contact should spread along the train without the center collapsing into a single speck.",
+    "tags": [
+      "sph",
+      "viscosity",
+      "droplets",
+      "density",
+      "bead"
+    ],
+    "status": "research",
+    "build": "No SPH kernel pressure. Sphere contact separates solid grains. Do not call this a liquid."
+  },
+  {
+    "name": "Force Affector",
+    "group": "Affectors",
+    "principle": "Accumulate acceleration over time, then apply drag. Keep a single dominant direction readable.",
+    "direction": "Scatter ash across a shaft of light. Older grains should draw deeper arcs than freshly released ones.",
+    "tags": [
+      "gravity",
+      "force",
+      "accelerate",
+      "fall",
+      "pull"
+    ],
+    "status": "approx",
+    "build": "Use sphereGravity on swarm or wind on a volume. Sculpture has no free vector force slot."
+  },
+  {
+    "name": "Image Affector",
+    "group": "Affectors",
+    "principle": "Map the image into scene coordinates. Use selected pixels as targets or repellers and keep a stable target per particle while the image holds.",
+    "direction": "Coax a portrait out of charcoal dust. Leave the eye whites open and check that features stay aligned as the image scales.",
+    "tags": [
+      "image",
+      "pixels",
+      "portrait",
+      "reveal",
+      "dissolve"
+    ],
+    "status": "approx",
+    "build": "Use formSeed 9 and formHold for a return toward bright areas. No animated image force map."
+  },
+  {
+    "name": "Kill Box Affector",
+    "group": "Affectors",
+    "principle": "Test inside or outside a volume. On exit, fade over a short lifetime and reset history before respawn. Reserve abrupt removal for intentional cuts.",
+    "direction": "Make a stream vanish into shadow. Scrub through its return and check for a rectangular seam or a streak joining exit to birth.",
+    "tags": [
+      "kill",
+      "recycle",
+      "cull",
+      "disappear",
+      "fade"
+    ],
+    "status": "research",
+    "build": "No arbitrary region that deletes particles. A matte changes visibility only."
+  },
+  {
+    "name": "Mesh Attractor",
+    "group": "Affectors",
+    "principle": "Find the closest surface point. Correct the normal offset gently and preserve motion in the tangent plane. Account for surface motion if the asset moves.",
+    "direction": "Dust a faceted relic with migrating pearls. The silhouette should remain recognizable when the solid is hidden and the pearls keep sliding.",
+    "tags": [
+      "mesh",
+      "attract",
+      "cling",
+      "coat",
+      "skin"
+    ],
+    "status": "approx",
+    "build": "Use formSeed 6, formHold near 0.85. Attract to sampled points on the visible skin."
+  },
+  {
+    "name": "Mesh Collision Affector",
+    "group": "Affectors",
+    "principle": "Sweep from the previous position to the proposed position against triangles. At contact, reflect inward normal speed with restitution and damp tangent speed by friction.",
+    "direction": "Drop brass beads on a slanted roof. Look for unequal rebounds on opposite slopes and clean passage through an open arch.",
+    "tags": [
+      "mesh",
+      "ricochet",
+      "bounce",
+      "triangle",
+      "collision"
+    ],
+    "status": "direct",
+    "build": "Use scene through barrier on volume or formCollide 1 on the visible depth. Use swarm for layered contacts."
+  },
+  {
+    "name": "Mesh Distance Field Affector",
+    "group": "Affectors",
+    "principle": "Sample signed distance and its gradient. Steer toward a chosen offset and project drift along the shell. Keep the offset larger than the sampling error.",
+    "direction": "Form an aurora a finger’s width above a carved ridge. The strip of air should follow hollows as well as peaks.",
+    "tags": [
+      "sdf",
+      "clearance",
+      "halo",
+      "offset",
+      "contour"
+    ],
+    "status": "approx",
+    "build": "The swarm samples distances to the registered volume. No general distance-field output port."
+  },
+  {
+    "name": "Particle-Particle Collision Affector",
+    "group": "Affectors",
+    "principle": "Find nearby pairs using spatial bins. Resolve overlap at the sum of their radii, then exchange normal impulses for approaching pairs only.",
+    "direction": "Pack thousands of glazed seeds inside the boundary. Inspect a pileup for displaced neighbors, count the active bodies and match visible size to collision radius.",
+    "tags": [
+      "particles",
+      "spheres",
+      "balls",
+      "contact",
+      "thousands",
+      "collide"
+    ],
+    "status": "direct",
+    "build": "Use swarm for round bodies. formCollide 2 adds a sphere solver to moving heads. Keep the population."
+  },
+  {
+    "name": "Points Affector",
+    "group": "Affectors",
+    "principle": "Place a small vortex at each driving point or selected vertex. Limit its reach so the centers remain distinct and sum nearby contributions.",
+    "direction": "Pass three invisible comb teeth through saffron dust. Look for three local wakes with untouched dust between them.",
+    "tags": [
+      "points",
+      "vertices",
+      "wakes",
+      "multi",
+      "vortex"
+    ],
+    "status": "approx",
+    "build": "High formHold returns to sampled anchors. No custom target point file."
+  },
+  {
+    "name": "Primitive Affector",
+    "group": "Affectors",
+    "principle": "Drive distance to a sphere, cylinder or other analytic surface toward zero, or push away along its normal. Ease the final approach.",
+    "direction": "Gather mica onto a hollow globe. The rim should densify and a cut through the center should reveal an empty core.",
+    "tags": [
+      "primitive",
+      "shape",
+      "gather",
+      "hollow",
+      "shell"
+    ],
+    "status": "approx",
+    "build": "Use formSeed 1 or 2 and a restoring spring. It acts on a ring or shell of rest points."
+  },
+  {
+    "name": "Primitive Collision Affector",
+    "group": "Affectors",
+    "principle": "Evaluate a named primitive in its own coordinates. Stop inward travel at contact, offset by particle radius and redirect the remainder of the step.",
+    "direction": "Split a stream over a polished ball. Both shoulders should shed material and the space directly below should briefly stay clear.",
+    "tags": [
+      "primitive",
+      "obstacle",
+      "deflect",
+      "sphere",
+      "split"
+    ],
+    "status": "direct",
+    "build": "Use a sphere or box at barrier B in the fluid path only if that primitive was requested."
+  },
+  {
+    "name": "Procedural Affector",
+    "group": "Affectors",
+    "principle": "Recompute distance and normals from the evolving procedural form each step. Use the local surface speed when resolving motion near the skin.",
+    "direction": "Grow frost over an inflating coral. Watch a newly opened channel admit grains while moving lobes push them aside.",
+    "tags": [
+      "procedural",
+      "grow",
+      "evolving",
+      "deform",
+      "surface"
+    ],
+    "status": "approx",
+    "build": "Use formForce 0 with formWeight 1. The procedural field is built in."
+  },
+  {
+    "name": "Rigid Body Collision Affector",
+    "group": "Affectors",
+    "principle": "Resolve contact relative to the velocity of the body at the hit point, including its rotation. Add its motion back to the outgoing particle.",
+    "direction": "Sweep a paddle through floating foil. Its fast tip throws flakes further than its hinge. Check that still foil beyond reach stays still.",
+    "tags": [
+      "rigid",
+      "paddle",
+      "impact",
+      "moving",
+      "spin"
+    ],
+    "status": "approx",
+    "build": "Use impacts from one body group to feed mist or flame. No coupling to an external rigid world."
+  },
+  {
+    "name": "Scale Affector",
+    "group": "Affectors",
+    "principle": "Map distance through a smooth falloff to a bounded multiplier of the original size. Avoid repeated multiplication per frame.",
+    "direction": "Pass a magnifying band through a cloud of seed pearls. The same pearl should regain its size on exit without breaking formation.",
+    "tags": [
+      "scale",
+      "enlarge",
+      "shrink",
+      "swell",
+      "magnify"
+    ],
+    "status": "approx",
+    "build": "Use formWidth for overall thickness. No per-particle animation curve for size."
+  },
+  {
+    "name": "Shockwave Affector",
+    "group": "Affectors",
+    "principle": "Advance a thin shell at a finite speed. Apply an outward impulse at the front and optionally a weaker pull behind it.",
+    "direction": "Send a pressure ring across a bed of copper shot. Watch three separated rows lift in sequence and settle behind the wave.",
+    "tags": [
+      "shockwave",
+      "pulse",
+      "ripple",
+      "pressure",
+      "ring"
+    ],
+    "status": "direct",
+    "build": "Use formForce 2 on a sheet or shell. Use shockwave for the fluid wind input."
+  },
+  {
+    "name": "Spline Attractor",
+    "group": "Affectors",
+    "principle": "Project to a nearby path segment, then steer toward a goal a little further along it. Preserve path order through crossings.",
+    "direction": "Thread lacquer beads through a loose figure eight. Both streams should take their own branch at the crossing.",
+    "tags": [
+      "spline",
+      "path",
+      "follow",
+      "weave",
+      "procession"
+    ],
+    "status": "approx",
+    "build": "Use formForce 6 for a fixed crossing path. There is no arbitrary spline import."
+  },
+  {
+    "name": "Spring Affector",
+    "group": "Affectors",
+    "principle": "Store a rest position at birth. Apply a displacement force toward it and damp relative velocity. Adjust damping separately from stiffness.",
+    "direction": "Let a drawn line scatter, overshoot once and reassemble. Confirm the last point returns to its own mark.",
+    "tags": [
+      "spring",
+      "elastic",
+      "return",
+      "restore",
+      "snap"
+    ],
+    "status": "direct",
+    "build": "Use formForce 5. A travelling driver displaces a damped spring from its rest site."
+  },
+  {
+    "name": "Turbulence Affector",
+    "group": "Affectors",
+    "principle": "Perturb an existing motion with smoothly varying local gusts. Set the gust scale below the main bend and keep its amplitude subordinate.",
+    "direction": "Fray only the hems of a falling veil. At thumbnail size the original downward gesture should still read.",
+    "tags": [
+      "turbulence",
+      "gust",
+      "rough",
+      "fray",
+      "flutter"
+    ],
+    "status": "approx",
+    "build": "Change formCurl and formScale for coherent gusts at a chosen size."
+  },
+  {
+    "name": "Velocity Affector",
+    "group": "Affectors",
+    "principle": "Set a shared drift velocity in scene units per second. Preserve an independent local component if particles need to swirl.",
+    "direction": "Carry a thin rain curtain diagonally across the aperture. Equal time steps should leave evenly spaced crossings.",
+    "tags": [
+      "velocity",
+      "wind",
+      "drift",
+      "translate",
+      "conveyor"
+    ],
+    "status": "approx",
+    "build": "Wind supplies a fluid direction. Sculpture has no constant-velocity override."
+  },
+  {
+    "name": "Vortex Affector",
+    "group": "Affectors",
+    "principle": "Turn velocity around a chosen axis with a smooth core and radial falloff. Add axial drift for a helix.",
+    "direction": "Wind a column of tarnished coins up one side of the frame. Keep its eye clear and the outer turns separated.",
+    "tags": [
+      "vortex",
+      "whirlpool",
+      "tornado",
+      "spiral",
+      "helix"
+    ],
+    "status": "direct",
+    "build": "Use formForce 1. Preserve the eye and separate at least two turns in depth."
+  },
+  {
+    "name": "World Collision Affector",
+    "group": "Affectors",
+    "principle": "Collect the participating scene surfaces in one coordinate frame. Test the earliest valid hit on each step and allow a second contact after a bounce.",
+    "direction": "Roll rain from a ledge onto a floor below. Check both contact heights and the uncovered gap between the surfaces.",
+    "tags": [
+      "world",
+      "scene",
+      "geometry",
+      "environment",
+      "collision"
+    ],
+    "status": "approx",
+    "build": "Use swarm within the painting boundary and registered obstacle only."
+  },
+  {
+    "name": "Attribute Weight",
+    "group": "Weights",
+    "principle": "Remap age, speed or another particle attribute through a soft interval. Multiply only the intended force by the result.",
+    "direction": "Let sparks coast straight at birth and curl as they cool. Particles of different ages in the same place should diverge.",
+    "tags": [
+      "attribute",
+      "age",
+      "old",
+      "young",
+      "speed",
+      "fast"
+    ],
+    "status": "research",
+    "build": "No arbitrary attribute can gate any force. A color response does not alter a trajectory."
+  },
+  {
+    "name": "Mesh Attribute Weight",
+    "group": "Weights",
+    "principle": "Sample a painted mesh channel at the closest surface point. Interpolate across triangle corners and keep the sample attached to the asset.",
+    "direction": "Let only gilded areas shed dust. Rotate the sculpture and verify that active patches move with the gold.",
+    "tags": [
+      "mesh",
+      "attribute",
+      "paint",
+      "mask",
+      "vertex"
+    ],
+    "status": "research",
+    "build": "There is no mesh attribute channel for painted force weights."
+  },
+  {
+    "name": "Noise Weight",
+    "group": "Weights",
+    "principle": "Map continuous spatial noise to a bounded gain. Drift the pattern slowly relative to the main motion so neighboring particles share the response.",
+    "direction": "Cut islands of movement into a field of graphite grains. Freeze time and look for connected patches with quiet gaps.",
+    "tags": [
+      "noise",
+      "patch",
+      "pockets",
+      "mottled",
+      "selective"
+    ],
+    "status": "direct",
+    "build": "formWeight 1 varies the response across the field. Keep enough quiet particles to read the difference."
+  },
+  {
+    "name": "Primitive Weight",
+    "group": "Weights",
+    "principle": "Use the distance to a transformed primitive to feather a gain from full strength to zero. Invert it to protect the interior.",
+    "direction": "Pass an invisible lens through drifting dust. Only grains inside its reach should turn and the edge should leave no hard seam.",
+    "tags": [
+      "primitive",
+      "region",
+      "falloff",
+      "mask",
+      "local"
+    ],
+    "status": "approx",
+    "build": "formWeight 2 varies response radially from the center. No freely positioned primitive."
+  },
+  {
+    "name": "Field Emitter",
+    "group": "Emitters",
+    "principle": "Spawn in a band of field density, heat or pigment and inherit the local 3D velocity.",
+    "direction": "Catch the thin rolling lip of a plume with pale ash. Leave the core dark and let cooled flecks drift free. Turn off the field and verify that births stop.",
+    "tags": [
+      "field",
+      "smoke",
+      "plume",
+      "fluid",
+      "ash",
+      "advection"
+    ],
+    "status": "approx",
+    "build": "Use a fluid source and a direct velocity input. A sampled sculpture has no density-grid importer."
+  },
+  {
+    "name": "Image Emitter",
+    "group": "Emitters",
+    "principle": "Select births by colour and alpha in the artwork plane. Apply its transform once.",
+    "direction": "Let ochre lift out of the painted highlights in small chips, leaving the ink lines intact. Freeze the first frame and compare it with the colour mask at every edge.",
+    "tags": [
+      "image",
+      "pixels",
+      "pigment",
+      "painting",
+      "colour",
+      "color",
+      "mask"
+    ],
+    "status": "direct",
+    "build": "Use formSeed 9 for luminance. Use formShade 3 to pick up the registered paint."
+  },
+  {
+    "name": "Mesh Emitter",
+    "group": "Emitters",
+    "principle": "Sample an actual mesh by face area for skin, edge length for seams or vertices for a deliberate topology pattern.",
+    "direction": "Set porcelain grains along the ridges, then release a wave across the facets. Hold a few grains against each crest so the sculpture stays readable as the cloud departs. Verify a change of model moves the source.",
+    "tags": [
+      "mesh",
+      "surface",
+      "model",
+      "asset",
+      "erosion",
+      "facets",
+      "contour",
+      "3d"
+    ],
+    "status": "direct",
+    "build": "Use formSeed 6 for the camera-facing OBJ or STL depth. Exclude the background."
+  },
+  {
+    "name": "Particle Cache",
+    "group": "Emitters",
+    "principle": "Replay stored simulation states when the exact timing of an earlier take matters.",
+    "direction": "Keep a single burst suspended at its widest point and change the light. Check particle identity at that frame after seeking from both directions. Disclose live re-simulation when a cache is unavailable.",
+    "tags": [
+      "scrub",
+      "repeat",
+      "cache",
+      "freeze",
+      "replay"
+    ],
+    "status": "research",
+    "build": "Saving a look stores parameters and its seed. It does not save particle history."
+  },
+  {
+    "name": "Primitive Emitter",
+    "group": "Emitters",
+    "principle": "Use a declared geometric source for a shell, ring or filled region. Keep the source separate from collision geometry.",
+    "direction": "Break a thin tilted halo of ivory beads at one place. Let an expanding gap reveal the far arc in shadow. Check the centre remains empty until the break.",
+    "tags": [
+      "primitive",
+      "shape",
+      "halo",
+      "ring",
+      "shell",
+      "sphere"
+    ],
+    "status": "direct",
+    "build": "Use formSeed 1 for a ring or 2 for a shell. Both are distributions in XYZ."
+  },
+  {
+    "name": "Procedural Emitter",
+    "group": "Emitters",
+    "principle": "Use a narrow signed distance band for an evolving mathematical surface. Let distance soften its boundary.",
+    "direction": "Grow two lobes until a narrow throat opens between them. Concentrate dark seeds at that throat and fade births outward. Inspect a slice for smooth continuity through the join.",
+    "tags": [
+      "procedural",
+      "implicit",
+      "distance",
+      "sdf",
+      "metaballs",
+      "fusion"
+    ],
+    "status": "direct",
+    "build": "Use formSeed 8 for a rosette or 3 for a wave sheet. Adjust formSpread."
+  },
+  {
+    "name": "Screen Emitter",
+    "group": "Emitters",
+    "principle": "Use camera visibility and valid depth to choose which visible surfaces can shed particles.",
+    "direction": "Sweep a band of light over a sculpture. Release glints only where the light meets the visible face. Hide a patch with a foreground object and confirm that patch stops emitting.",
+    "tags": [
+      "screen",
+      "visible",
+      "depth",
+      "camera",
+      "scan",
+      "glints"
+    ],
+    "status": "research",
+    "build": "No live screen sampling. A registered still image can be used explicitly."
+  },
+  {
+    "name": "Spline Emitter",
+    "group": "Emitters",
+    "principle": "Seed curves at equal distances along the path. Orient launch with its local tangent.",
+    "direction": "Unspool an ink line into three loose locks at different depths. Let the ends fray first. Check density through tight bends and preserve gaps between separate strokes.",
+    "tags": [
+      "spline",
+      "curve",
+      "path",
+      "line",
+      "drawing",
+      "stroke"
+    ],
+    "status": "approx",
+    "build": "Use formSeed 4 for a fixed figure eight or 5 to sample the artwork lines."
+  },
+  {
+    "name": "Trail Emitter",
+    "group": "Emitters",
+    "principle": "Emit short-lived children from live parent positions. A continuous solid trail also needs ordered history and a geometry renderer.",
+    "direction": "Let a few fast bodies shed a wake of tiny pale grains. Space births by distance along each journey. Break history on respawn. For solid cords require a lit cross-section, taper and depth at crossings.",
+    "tags": [
+      "trail",
+      "wake",
+      "shed",
+      "comet",
+      "children",
+      "cord",
+      "tube"
+    ],
+    "status": "approx",
+    "build": "Use wake after a body group to seed a medium. Swept surfaces do not spawn new children."
+  },
+  {
+    "name": "Video Feature Emitter",
+    "group": "Emitters",
+    "principle": "Choose distinctive image features and follow reliable tracks across frames.",
+    "direction": "Pin a brass fleck to each turning corner of a moving silhouette. On loss let it coast into shadow. Cut the footage and check that no fleck jumps across the cut.",
+    "tags": [
+      "footage",
+      "video",
+      "features",
+      "corners",
+      "tracking",
+      "optical flow"
+    ],
+    "status": "research",
+    "build": "There is no tracked feature emitter from live video."
+  },
+  {
+    "name": "Volume Emitter",
+    "group": "Emitters",
+    "principle": "For a solid fill, sample valid interior points of a closed static mesh. For free space around a solid, invert that test within the artwork.",
+    "direction": "Reveal the packed interior with a moving cutaway. Leave a clean cavity where the model excludes spheres moving around it. Check a middle slice and account for each radius.",
+    "tags": [
+      "volume",
+      "inside",
+      "fill",
+      "solid",
+      "cavity",
+      "interior",
+      "packed"
+    ],
+    "status": "approx",
+    "build": "Use formSeed 0 for filled clusters. Arbitrary volume sampling needs another tool."
+  },
+  {
+    "name": "Particle Bounding Box",
+    "group": "System",
+    "principle": "Use moving bounds to budget simulation space. Evaluate contacts against the intended geometry independently.",
+    "direction": "Give a windblown cloud room ahead of its leading edge. Expand promptly, shrink slowly and fade sparse outskirts. Inspect the extremes for flat cutoffs, straight seams and sudden changes of scale.",
+    "tags": [
+      "bounds",
+      "rectangle",
+      "clipping",
+      "box",
+      "domain",
+      "smoke"
+    ],
+    "status": "approx",
+    "build": "The simulation supplies automatic bounds. No editable or exported bounding box."
+  },
+  {
+    "name": "Particle Event",
+    "group": "System",
+    "principle": "Trigger changes from a measured transition such as a first impact or an age threshold.",
+    "direction": "On hard impacts release a brief fan of amber fragments along the local tangent, weighted by closing speed. Silence resting contacts. Verify the first spark lands exactly on the hit.",
+    "tags": [
+      "event",
+      "hit",
+      "impact",
+      "bounce",
+      "spark",
+      "collision"
+    ],
+    "status": "direct",
+    "build": "Connect impacts or wake from bodies directly to the first input of a fluid."
+  },
+  {
+    "name": "Particle Root",
+    "group": "System",
+    "principle": "Set the population, clock, seed and update order for related emitters. Scope special behaviour to the relevant particles.",
+    "direction": "Protect the requested number of moving bodies before allocating decorative dust. Hold seed and timestep for comparisons. Verify actual live count, timing and contact behaviour before describing the result.",
+    "tags": [
+      "root",
+      "count",
+      "thousands",
+      "population",
+      "seed",
+      "timing",
+      "budget"
+    ],
+    "status": "direct",
+    "build": "Use seeds and current3 to drive one sculpture. Use one shared population, timing and seed."
+  },
+  {
+    "name": "Dot Matrix Renderer",
+    "group": "Rendering",
+    "principle": "A fixed grid quantizes the projected positions. Cell pitch controls the smallest readable detail.",
+    "direction": "Let a shoal of apricot squares turn beneath the horizon. Keep the grid still, leave a single dark cell between banks and reveal the turn through changes in occupancy.",
+    "tags": [
+      "halftone",
+      "led",
+      "dot matrix",
+      "pixel",
+      "grid",
+      "print"
+    ],
+    "status": "approx",
+    "build": "Use pearls on a wave sheet for dots arranged in depth. No fixed display matrix sampler."
+  },
+  {
+    "name": "Geometry Connection Renderer",
+    "group": "Rendering",
+    "principle": "Connected particles can define faces and edges. The connection rule determines where a continuous surface can tear.",
+    "direction": "Grow an ochre canopy across two curling fronts. Triangulate local neighbours, discard long edges and show a pale underside as the canopy folds.",
+    "tags": [
+      "facets",
+      "triangulate",
+      "membrane",
+      "mesh",
+      "fold",
+      "tear"
+    ],
+    "status": "direct",
+    "build": "Use formProfile 7. Local triplets form small facets. Long spans break."
+  },
+  {
+    "name": "Gradient 2D Renderer",
+    "group": "Rendering",
+    "principle": "Each projected particle anchors a colour in a continuous two-dimensional field.",
+    "direction": "Move three pigment sources at different depths and project their colours into a wash. Let indigo hold most of the frame while a thin seam of persimmon presses into pale grey.",
+    "tags": [
+      "wash",
+      "gradient",
+      "ink",
+      "diffuse",
+      "watercolour",
+      "2d"
+    ],
+    "status": "research",
+    "build": "There is no particle-specific 2D gradient renderer. A palette can grade an existing image."
+  },
+  {
+    "name": "Line Connection Renderer",
+    "group": "Rendering",
+    "principle": "Short links form between nearby moving particles. Briefly retaining each pair steadies the lattice.",
+    "direction": "Weave a silver frost line between two swarms. Start with three neighbours per particle, give links a slight bevel and fade broken bonds over several frames.",
+    "tags": [
+      "lattice",
+      "connect",
+      "network",
+      "web",
+      "neighbours",
+      "frost"
+    ],
+    "status": "direct",
+    "build": "Use formProfile 5. Connections span short neighbourhoods. Reduce reach to open gaps."
+  },
+  {
+    "name": "Line Renderer",
+    "group": "Rendering",
+    "principle": "A line joins two current endpoints. An explicit anchor gives the entire fan a common origin.",
+    "direction": "Pin fine brass wires to one summit and let their far ends sweep a tilted oval. Leave a wide gap at the top of the fan so the painting remains legible.",
+    "tags": [
+      "anchor",
+      "spokes",
+      "rays",
+      "tethers",
+      "fan",
+      "strings"
+    ],
+    "status": "approx",
+    "build": "Use formProfile 6 for solid strokes directed along velocity or streaks on tracers for light marks."
+  },
+  {
+    "name": "Particles To Point Geometry",
+    "group": "Rendering",
+    "principle": "A sphere at each centre gives particles a curved surface, depth and a physical scale. Contact forces require a separate simulation.",
+    "direction": "Roll a dense tide of porcelain beads over a ridge. Keep most radii within 15% of the median, pick out a few umber beads and rake one large light across the pile.",
+    "tags": [
+      "spheres",
+      "beads",
+      "marbles",
+      "balls",
+      "granular",
+      "pearls"
+    ],
+    "status": "research",
+    "build": "Instance locations stay inside the renderer. No point geometry export."
+  },
+  {
+    "name": "Point Renderer",
+    "group": "Rendering",
+    "principle": "A small image or disc at each position preserves separation and makes a sparse population economical to draw.",
+    "direction": "Shed pale pollen from one illuminated edge. Put a few broad, soft flecks close to the lens and keep the far cloud fine enough to describe the draft.",
+    "tags": [
+      "dust",
+      "points",
+      "pollen",
+      "sprite",
+      "grain",
+      "specks"
+    ],
+    "status": "approx",
+    "build": "Use small pearls for individual points with depth or tracers for a luminous field."
+  },
+  {
+    "name": "Render Particles To Surfaces",
+    "group": "Rendering",
+    "principle": "Nearby particles contribute marks on the receiving geometry. Distance to that surface controls the footprint.",
+    "direction": "Run a narrow shower across a faceted stone. Let copper stipples brighten at contact, stretch over sloping faces and fade when the droplets lift.",
+    "tags": [
+      "paint",
+      "splatter",
+      "contact",
+      "projection",
+      "stipple",
+      "surface"
+    ],
+    "status": "research",
+    "build": "No persistent paint-to-UV render target. Surface emission has a different purpose."
+  },
+  {
+    "name": "Soft Ball Renderer",
+    "group": "Rendering",
+    "principle": "Soft spheres deform at contacts. Flattened seams and gradual recovery reveal pressure.",
+    "direction": "Compress a family of plum and blush lobes through a narrow throat. Stagger their sizes, keep a dark crease between neighbours and slow the rebound.",
+    "tags": [
+      "squash",
+      "foam",
+      "soft balls",
+      "elastic",
+      "compress",
+      "cells"
+    ],
+    "status": "approx",
+    "build": "Use pearls for a firm contour or mist for a soft density. No spherical impostor falloff control."
+  },
+  {
+    "name": "Trail Renderer",
+    "group": "Rendering",
+    "principle": "A trail stores successive positions of one particle. Sweeping a round cross-section along those samples gives the trail a solid profile.",
+    "direction": "Gather close seeds into bundles. Let broad curl fold them back over a ridge, sweep ivory tubes with rounded tips and light the inside of the loop obliquely. Clear history at respawn.",
+    "tags": [
+      "trails",
+      "tubes",
+      "filaments",
+      "threads",
+      "ribbons",
+      "curl",
+      "three dimensional"
+    ],
+    "status": "direct",
+    "build": "Use formProfile 0 for round sweeps or 1 for ribbons. Use formLength and formWidth independently."
+  },
+  {
+    "name": "Volume Renderer",
+    "group": "Rendering",
+    "principle": "Reconstruct a three-dimensional density field from the particles. Integrating extinction along the view ray makes overlapping folds look deeper.",
+    "direction": "Breathe ash from the waterline into a saddle in the model. Split the flow around its two walls, reconnect it downstream and let grazed edges catch a narrow amber light.",
+    "tags": [
+      "smoke",
+      "volume",
+      "mist",
+      "cloud",
+      "ash",
+      "fog",
+      "density"
+    ],
+    "status": "direct",
+    "build": "Use volume to integrate density through depth or mist to deposit particles into smoke."
+  },
+  {
+    "name": "Attribute Shading",
+    "group": "Shading",
+    "principle": "A measured particle property drives a colour ramp. Choose a useful range from the observed distribution.",
+    "direction": "Turn the fastest tenth of a slate shoal to hot copper as it whips past a promontory. Smooth the threshold over several frames to keep the glint coherent.",
+    "tags": [
+      "speed",
+      "velocity",
+      "heat",
+      "attribute",
+      "flash",
+      "fast"
+    ],
+    "status": "direct",
+    "build": "Use formShade 1 for speed. Attribute choices are a closed menu."
+  },
+  {
+    "name": "Density Shading",
+    "group": "Shading",
+    "principle": "Local concentration gives the centre of a cluster and its sparse fringe different values. Kernel size sets the scale of the transition.",
+    "direction": "Push two milk-white drifts together. Let pooled pigment deepen to midnight blue over a neighbourhood about three bead diameters wide.",
+    "tags": [
+      "crowding",
+      "clump",
+      "density",
+      "packed",
+      "fringe",
+      "concentration"
+    ],
+    "status": "direct",
+    "build": "Use formShade 5 for neighbour density with contact 0 or 1. Use a contrasting pigment range."
+  },
+  {
+    "name": "Displace To Shape",
+    "group": "Shading",
+    "principle": "Blending free positions towards a primitive surface changes the silhouette. A projection alone supplies no collision response.",
+    "direction": "Collect a flock on a tilted shell. Tighten the lower hemisphere first, leave the crown ragged and release the skin in a single spiral.",
+    "tags": [
+      "shell",
+      "conform",
+      "shape",
+      "morph",
+      "wrap",
+      "spherical"
+    ],
+    "status": "approx",
+    "build": "Set a source shape, then raise formHold and use formForce 5. No arbitrary target morph."
+  },
+  {
+    "name": "Distance Shading",
+    "group": "Shading",
+    "principle": "Distance to a reference point or shape drives a band of colour with a controlled falloff.",
+    "direction": "Send a pale green contour along the relief. Keep the band two particle diameters wide, with a dark blue shoulder on the side facing the open water.",
+    "tags": [
+      "proximity",
+      "contour",
+      "near",
+      "distance",
+      "band",
+      "falloff"
+    ],
+    "status": "direct",
+    "build": "Use formShade 2 for distance to the center of the stage. Keep the radial contrast legible."
+  },
+  {
+    "name": "Image Displacement",
+    "group": "Shading",
+    "principle": "Image samples can offset particle positions. The mapping and displacement axis establish where the relief sits.",
+    "direction": "Sample the painting in its own coordinates. Lift chalk strokes along the surface normal and let dark strokes sink, limiting travel to a fraction of the narrowest ridge.",
+    "tags": [
+      "height",
+      "relief",
+      "emboss",
+      "image displacement",
+      "luminance",
+      "extrude"
+    ],
+    "status": "approx",
+    "build": "Use registered relief to position anchors. It is a static surface, with no animated texture displacement."
+  },
+  {
+    "name": "Image Shading",
+    "group": "Shading",
+    "principle": "Image coordinates assign source colour to particles. Sampling once at birth and sampling every frame tell different stories.",
+    "direction": "Take pigment from a vermilion brushstroke at birth and carry it into pale air. Keep a strip of the source exposed for comparison.",
+    "tags": [
+      "sample",
+      "painting",
+      "pigment",
+      "texture",
+      "source colour",
+      "image shading"
+    ],
+    "status": "direct",
+    "build": "Use formShade 3 for registered painting color. Set the ground independently."
+  },
+  {
+    "name": "Keyed Colour",
+    "group": "Shading",
+    "principle": "Evaluate a colour animation with time measured from each birth. Uneven spacing between keys sets the rhythm.",
+    "direction": "Give every spark a brief lemon flash, a dark interval and a weaker rose afterglow exactly half a second after birth. Stagger the births.",
+    "tags": [
+      "keyframes",
+      "pulse",
+      "flash",
+      "afterglow",
+      "delay",
+      "sequence"
+    ],
+    "status": "approx",
+    "build": "Use four palette stops. There is no user-defined sequence of keyed events."
+  },
+  {
+    "name": "Life Colour Shading",
+    "group": "Shading",
+    "principle": "Normalized particle age indexes a colour and opacity gradient. The same progression stretches over different lifetimes.",
+    "direction": "Start with a pearl glint, hold amber through the middle half of life, then sink through wine into transparency. Let the older edge of the stream disappear first.",
+    "tags": [
+      "lifetime",
+      "age",
+      "gradient",
+      "cool",
+      "fade",
+      "decay"
+    ],
+    "status": "approx",
+    "build": "Use formShade 4 along a tube or ribbon. This measures path age, not lifetime of individual bodies."
+  },
+  {
+    "name": "Lighting",
+    "group": "Shading",
+    "principle": "Light distance and surface orientation influence brightness. Occlusion between particles needs an additional shadow calculation.",
+    "direction": "Move a small amber source beneath a suspended shoal. Use a broad cool fill above and let only the lowest bellies flare as the lantern passes.",
+    "tags": [
+      "light",
+      "lantern",
+      "highlight",
+      "falloff",
+      "illumination",
+      "glint"
+    ],
+    "status": "direct",
+    "build": "Set formLight and formShadow. Inspect the lit edge, crossing shadow and grounding separately."
+  },
+  {
+    "name": "Noise Shading",
+    "group": "Shading",
+    "principle": "A continuous noise field varies colour in space. Its wavelength sets the size of patches shared by neighbours.",
+    "direction": "Vein a pale swarm with broad moss-green islands and a second much finer trace of iron. Drift both scales together in the model’s local coordinates.",
+    "tags": [
+      "noise",
+      "veins",
+      "marble",
+      "mottle",
+      "patches",
+      "fractal"
+    ],
+    "status": "approx",
+    "build": "Use a noise weight with speed shading for a correlated variation. No independent noise color input."
+  },
+  {
+    "name": "Volume Shadow Shading",
+    "group": "Shading",
+    "principle": "Density accumulated towards a light attenuates illumination inside a cloud. A second dense layer can cast a shadow into the first.",
+    "direction": "Backlight two curtains of chalk dust. Push one in front of the other and let the crossing develop a deep cobalt fold. Preserve a hairline of silver at the edge.",
+    "tags": [
+      "absorption",
+      "volume shadow",
+      "self shadow",
+      "backlight",
+      "occlude",
+      "dust"
+    ],
+    "status": "direct",
+    "build": "Use fieldShadow in a 3D medium. Test a dense fold beside thin smoke under the same key."
+  },
+  {
+    "name": "Voxel Cone Shading",
+    "group": "Shading",
+    "principle": "A cone samples a widening region of voxel data to estimate soft occlusion through a partially transparent cloud. Resolution depends on the volume covered.",
+    "direction": "Fit the grid around a porous arch of rust-coloured fibres. Keep the lip sharply lit and let the underside grade slowly into plum as the canopy thickens.",
+    "tags": [
+      "voxel",
+      "soft shadow",
+      "cone",
+      "transparency",
+      "occlusion",
+      "penumbra"
+    ],
+    "status": "research",
+    "build": "No voxel cone tracing. Studio shadow maps estimate direct light occlusion only."
+  }
+]

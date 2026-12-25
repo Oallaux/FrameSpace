@@ -1,16 +1,31 @@
 # Framespace Creative Library
 
-**Edition 2**  /  Studio 3.1  /  [54 editable studies](Studies.md)  /  [14 experiments](Experiments.md)  /  [244 research entries](techniques-v1.json)
+**Edition 3**　·　Studio 3.6　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
 
-## Start on a painting
+[![Sixteen renders from Framespace Studio, from curl fields in porcelain to sheets of brass and a flock of silver lances](particle-studies.jpg)](Atlas.md)
 
-On the Mac, open **Ask → Library → Check for updates → Install edition 2**. Pick a study to preview. **Apply & save** makes an editable copy. Once installed, the catalog works offline. A paired iPhone can ask for studies whose look and required controls are shared.
+## Start with motion
 
-> Show me Wake Lace
+In Studio 3.6, open **Ask** and try **Show me Brass Tide**. Watch the reflection cross the moving sheet of tiles. Select **Apply & save** for an editable copy. Or open **Invent** to start a new piece.
 
-> Make a playlist with Soft Jade then Pomelo then Felt Room then Low Orbit
+> Make a school of 1,200 silver lances. Let them bank in two streams, with a flash of warm light on the fastest ones.
 
-Explore [eight playlist prompts](Studies.md#playlist-prompts) or start with [Soft Jade](Studies.md#soft-jade) · [Starling](Studies.md#starling) · [Smoke Iris](Studies.md#smoke-iris) · [Sea Window](Studies.md#sea-window) · [Velours](Studies.md#velours).
+> Grow a crystalline skin from the model. Let the outer edges pull away in a slow wave. Keep the painting visible.
+
+> Suspend a thin shell of nacre facets in the dark. Send a shockwave through it and let the gaps open.
+
+| Studio guide | How to use it |
+| --- | --- |
+| [Particle atlas](Atlas.md) | Compare sixteen renders, choose a physical mechanism and check the result. |
+| [Where particles begin](Emitters.md) | Distinguish points born on a drawing, on a mesh, inside a volume and in a wake. |
+| [Choreography](Forces.md) | Study 30 forces and four ways to vary their influence. |
+| [The shape of motion](Rendering.md) | Compare 11 methods of drawing a particle system and 12 ways to shade it. |
+| [What Studio can run](Atlas.md#reference-map) | Separate supported behaviors, useful approximations and open research. |
+| [Instrument list](instruments.json) | Inspect the Foundry operator IDs, connections, menu indices and numeric ranges. |
+
+The new engine ships with Studio 3.6. Older installations need the app update for the new geometry and physics controls. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
+
+Explore [playlist prompts](Studies.md#playlist-prompts), [14 experiments](Experiments.md) or the [244-entry research index](techniques-v1.json).
 
 ## Research shelves
 
@@ -52,8 +67,8 @@ What should move first, where does the light go, and what should stay pinned to 
 
 ## How the library works
 
-- [catalog-v1.json](catalog-v1.json) is the signed edition that Studio 3.1 reads. It supplies numeric controls, palette stops, descriptions and tags for installed renderers. Studio checks the signature before offering an install. Saved effects remain separate. Use **Restore edition 1** after upgrading from edition 1 to roll back.
-- [techniques-v1.json](techniques-v1.json) connects research to studies by stable ID. It is a separate reference index for people and future tools. Studio 3.1 indexes the signed studies in Ask. It does not fetch papers or execute outside code.
-- [Index conventions](Index.md) explain how to retrieve results without confusing an idea with an installed capability.
+- [catalog-v1.json](catalog-v1.json) contains 70 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
+- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.6. Ask can combine these with relevant examples from the installed catalog.
+- [techniques-v1.json](techniques-v1.json) connects the earlier research to studies by stable ID. Read the [index conventions](Index.md) before extending it.
 
-Updates use a public download. Checking the catalog sends no project artwork, calibration, private keys or chat prompts to this repository. Third-party papers, plugins, assets, source and weights stay at their original sites. Check the terms of each before reuse.
+The catalog is the only file Studio downloads from this repository. New operators and reviewed reference notes ship in app updates. Checking the catalog sends no artwork, calibration, private keys or prompts to this repository. External research and example images remain at their original sources.
