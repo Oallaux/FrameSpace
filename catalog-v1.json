@@ -1,7 +1,7 @@
 {
   "catalog": {
     "format": "framespace.library.1",
-    "edition": 7,
+    "edition": 8,
     "studies": [
       {
         "id": "lantern-drift",
@@ -4919,8 +4919,344 @@
           "liquidSpray": 0.46,
           "liquidTension": 0.51
         }
+      },
+      {
+        "id": "air-alabaster",
+        "name": "Alabaster Drift",
+        "about": "Two currents of powdered ivory rise into a side light. Follow the thin ridge where they fold over a cool interior.",
+        "tags": [
+          "smoke",
+          "curl",
+          "chalk",
+          "side",
+          "light"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 38,
+        "colors": [
+          "#0f1123",
+          "#433e57",
+          "#d2ad8c",
+          "#fff9ea"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 32,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": -64,
+          "fieldRim": 0.46,
+          "fieldMass": 1,
+          "fieldLift": 1,
+          "fieldSpin": 0.84,
+          "fieldErosion": 0.74,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.39,
+          "fieldShadow": 1.04,
+          "fieldPigment": 0,
+          "fieldShafts": 0.06,
+          "fieldAnisotropy": 0.31
+        }
+      },
+      {
+        "id": "air-sunspot",
+        "name": "Solar Flare",
+        "about": "A pulse of hot gas turns in a slow eddy. Its heart cools to carmine as the next pulse catches fire.",
+        "tags": [
+          "ember",
+          "pyro",
+          "pulse",
+          "vortex",
+          "crimson"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 43,
+        "colors": [
+          "#150921",
+          "#62132d",
+          "#ff4628",
+          "#fff2a2"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 227,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": 47,
+          "fieldRim": -0.31,
+          "fieldMass": 0.54,
+          "fieldLift": 0.67,
+          "fieldSpin": 0.69,
+          "fieldErosion": 0.64,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.39,
+          "fieldShadow": 1.04,
+          "fieldPigment": 0,
+          "fieldShafts": 0.06,
+          "fieldAnisotropy": 0.31,
+          "fieldCooling": 0.51,
+          "fieldExpansion": 0.29,
+          "fieldIgnition": 1.41
+        }
+      },
+      {
+        "id": "air-cenote",
+        "name": "Cenote",
+        "about": "Suspended mineral flecks collect in a turquoise current and separate as it climbs. Trace the grains at the edge.",
+        "tags": [
+          "particles",
+          "mist",
+          "curl",
+          "sea",
+          "green"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 37,
+        "colors": [
+          "#021121",
+          "#0c5658",
+          "#52ebcf",
+          "#e7ffcd"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 65,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": 37,
+          "fieldRim": 0.27,
+          "fieldMass": 0.69,
+          "fieldLift": 0.8,
+          "fieldSpin": 0.75,
+          "fieldErosion": 0.55,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.39,
+          "fieldShadow": 1.2,
+          "fieldPigment": 0,
+          "fieldShafts": 0.06,
+          "fieldAnisotropy": 0.31,
+          "fieldLife": 1.33
+        }
+      },
+      {
+        "id": "air-violets",
+        "name": "Iris Bath",
+        "about": "A moving ring releases translucent violet dye. A cool fold crosses a warmer one and sinks into indigo.",
+        "tags": [
+          "color",
+          "dye",
+          "smoke",
+          "orbit",
+          "violet"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 35,
+        "colors": [
+          "#0d0827",
+          "#472277",
+          "#d27bb3",
+          "#ffe5d4"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 327,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": 122,
+          "fieldRim": 0.77,
+          "fieldMass": 0.91,
+          "fieldLift": 0.23,
+          "fieldSpin": 0.55,
+          "fieldErosion": 0.41,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.39,
+          "fieldShadow": 1.04,
+          "fieldPigment": 0.52,
+          "fieldShafts": 0.06,
+          "fieldAnisotropy": 0.31,
+          "fieldDiffusion": 0.16,
+          "fieldSpread": 0.71
+        }
+      },
+      {
+        "id": "air-coals",
+        "name": "Banked Coals",
+        "about": "Thin tongues of amber part over a bed of coals. A heavier, cooler canopy trails behind the fire.",
+        "tags": [
+          "flame",
+          "heat",
+          "vortex",
+          "amber"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 42,
+        "colors": [
+          "#1b0b17",
+          "#932713",
+          "#ff8615",
+          "#fff4b5"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 165,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": -21,
+          "fieldRim": 0.1,
+          "fieldMass": 0.46,
+          "fieldLift": 1.2,
+          "fieldSpin": 0.53,
+          "fieldErosion": 0.71,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.39,
+          "fieldShadow": 1.3,
+          "fieldPigment": 0,
+          "fieldShafts": 0.06,
+          "fieldAnisotropy": 0.31,
+          "fieldCooling": 0.49,
+          "fieldIgnition": 1.17,
+          "fieldExpansion": 0.55
+        }
+      },
+      {
+        "id": "air-monsoon",
+        "name": "Monsoon Blue",
+        "about": "A cold bank rolls across the light. Watch the broad silver shoulder give way to a blue shadow.",
+        "tags": [
+          "cloud",
+          "curl",
+          "light",
+          "shafts",
+          "blue"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 38,
+        "colors": [
+          "#030821",
+          "#063674",
+          "#79c8fc",
+          "#e7f9ff"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 292,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": 76,
+          "fieldRim": 0.75,
+          "fieldMass": 1.18,
+          "fieldLift": 0.37,
+          "fieldSpin": 0.85,
+          "fieldErosion": 0.51,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.53,
+          "fieldShadow": 1.04,
+          "fieldPigment": 0,
+          "fieldShafts": 0.47,
+          "fieldAnisotropy": 0.56
+        }
+      },
+      {
+        "id": "air-raku",
+        "name": "Kiln Wash",
+        "about": "A compact source spills pale copper into a radial current. Fine veins curl away from the dense central fold.",
+        "tags": [
+          "shockwave",
+          "smoke",
+          "copper",
+          "plume"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 32,
+        "colors": [
+          "#160e1f",
+          "#632e3d",
+          "#d77750",
+          "#ffdda2"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 117,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": -118,
+          "fieldRim": -0.48,
+          "fieldMass": 1.29,
+          "fieldLift": 0.82,
+          "fieldSpin": 0.78,
+          "fieldErosion": 0.88,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.39,
+          "fieldShadow": 1.31,
+          "fieldPigment": 0,
+          "fieldShafts": 0.06,
+          "fieldAnisotropy": -0.24
+        }
+      },
+      {
+        "id": "air-cirrus",
+        "name": "Cirrus Gold",
+        "about": "A low ochre bank turns sideways. Let the upper edge fray into separate strands under a raking light.",
+        "tags": [
+          "cloud",
+          "vortex",
+          "gold",
+          "wind"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 35,
+        "colors": [
+          "#130d24",
+          "#413057",
+          "#d68b42",
+          "#fffcb9"
+        ],
+        "controls": {
+          "paper": 0,
+          "fieldVolume": 1,
+          "fieldSolver": 1,
+          "variation": 311,
+          "sceneContact": 0,
+          "fieldQuality": 1,
+          "fieldKey": -81,
+          "fieldRim": 0.26,
+          "fieldMass": 0.86,
+          "fieldLift": 1.17,
+          "fieldSpin": 0.68,
+          "fieldErosion": 0.85,
+          "fieldDetail": 0.78,
+          "fieldScatter": 0.39,
+          "fieldShadow": 1.04,
+          "fieldPigment": 0,
+          "fieldShafts": 0.18,
+          "fieldAnisotropy": 0.31,
+          "fieldDrag": 0.51,
+          "fieldDiffusion": 0.03
+        }
       }
     ]
   },
-  "signature": "PvY1LtQ7O2cGbrH0jfoUKdvRNohQn/K+YidTTHRKlltReo4CY83VMTeLV0MN0L3cLI2n/iuDKrG40TZCxohmBw=="
+  "signature": "G+uQLdhINOa52mnm5xTTXiOlXKNSk59plWxSewWsuWhfh49ZsmvUMWK0STz1jRtr4GGN/BO2bJX0OxQz7CjFDA=="
 }

@@ -1,6 +1,6 @@
 # Particle sculpture
 
-**Framespace Studio 3.10**　/　[Edition 7](Wakes.md)　/　[Edition 6](Water.md)　/　[Edition 5](GPU.md)　/　[Edition 4](Physics.md)　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
+**Framespace Studio 3.11**　/　[Edition 8](Air.md)　/　[Edition 7](Wakes.md)　/　[Edition 6](Water.md)　/　[Edition 5](GPU.md)　/　[Edition 4](Physics.md)　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
 
 Try **Show me Kaolin** in Ask. Watch the shadow on the floor, then follow a single pale strand as it crosses another. Now try **Show me Switchyard**. Both draw the same kind of solid tube. The first folds like a skein of soft clay. The second leaves corners in the air.
 
@@ -39,7 +39,7 @@ Try **Show me Kaolin** in Ask. Watch the shadow on the floor, then follow a sing
 
 ## Translate a brief into working controls
 
-A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3`. Step 3 is `sculpture` with input A = 1 and B = 2. Start each at scale and rate 1. The last step draws actual geometry into camera and light depth buffers. Sweeps use a rolling buffer of 52 XYZ samples. Menus use zero-based indices. [instruments.json](instruments.json) lists all 70 Foundry operations, their input counts and 116 spatial controls.
+A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3`. Step 3 is `sculpture` with input A = 1 and B = 2. Start each at scale and rate 1. The last step draws actual geometry into camera and light depth buffers. Sweeps use a rolling buffer of 52 XYZ samples. Menus use zero-based indices. [instruments.json](instruments.json) lists all 70 Foundry operations, their input counts and 121 spatial controls.
 
 | Brief | Set first | Refine | Reject the preview if |
 | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ A sculpture uses two independent sources. Step 1 is `seeds`, step 2 is `current3
 
 - For bare colliding spheres, use `swarm` with `sphereCount` between 1 and 8,192 on Classic or up to 32,768 on [GPU](Swarm.md). An unspecified request for thousands starts at 3,072. Sphere contact is a physical approximation for round heads. Crystal and tile faces have no triangle-level mutual collisions.
 - For smoke rising around the model, route `vents` to the first input of `volume`, and `barrier(curl,scene)` to the second. Use `mist` for particles that deposit smoke. A box belongs in the obstacle socket only when someone asks for one.
-- For a model source, check the mesh first. A source samples the visible skin. Model contact 1 uses front depth. The sphere solver and the volume have a registered, layered approximation of the scene. They cannot recover every hidden cavity. With no usable model, say what fallback is present.
+- For a model source, check the mesh first. A source samples the visible skin. Model contact 1 uses front depth. The sphere solver uses a registered approximation. [Deep gas](Geometry.md) uses voxelized triangles when available. Enclosed cavities are solid. With no usable model, say what fallback is present.
 - For another direction, preserve the explicit brief. Change at least two free decisions, such as source and geometry. Test whether a thumbnail still looks different in grayscale. Keep the seed when refining a single quality.
 
 ## How Ask uses the library
@@ -69,7 +69,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Affectors
 
-| Reference | Studio 3.10 | Build or explain |
+| Reference | Studio 3.11 | Build or explain |
 | --- | --- | --- |
 | Angled Motion Affector | Direct | formForce 4. Follow angular headings with tubes and leave space at each elbow. |
 | Curl Noise Fluid Affector | Direct | formForce 0. Start from clusters for coherent turns. For smoke put curl at the fluid wind input. |
@@ -104,7 +104,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Weights
 
-| Reference | Studio 3.10 | Build or explain |
+| Reference | Studio 3.11 | Build or explain |
 | --- | --- | --- |
 | Attribute Weight | Research | No arbitrary attribute can gate any force. A color response does not alter a trajectory. |
 | Mesh Attribute Weight | Research | There is no mesh attribute channel for painted force weights. |
@@ -113,7 +113,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Emitters
 
-| Reference | Studio 3.10 | Build or explain |
+| Reference | Studio 3.11 | Build or explain |
 | --- | --- | --- |
 | Field Emitter | Approximation | Use a fluid source and a direct velocity input. A sampled sculpture has no density-grid importer. |
 | Image Emitter | Direct | Use formSeed 9 for luminance. Use formShade 3 to pick up the registered paint. |
@@ -129,7 +129,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### System
 
-| Reference | Studio 3.10 | Build or explain |
+| Reference | Studio 3.11 | Build or explain |
 | --- | --- | --- |
 | Particle Bounding Box | Approximation | The simulation supplies automatic bounds. No editable or exported bounding box. |
 | Particle Event | Direct | Connect impacts or wake from bodies directly to the first input of a fluid. |
@@ -137,7 +137,7 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 
 ### Rendering
 
-| Reference | Studio 3.10 | Build or explain |
+| Reference | Studio 3.11 | Build or explain |
 | --- | --- | --- |
 | Dot Matrix Renderer | Approximation | Use pearls on a wave sheet for dots arranged in depth. No fixed display matrix sampler. |
 | Geometry Connection Renderer | Direct | Use formProfile 7. Local triplets form small facets. Long spans break. |
@@ -149,11 +149,11 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 | Render Particles To Surfaces | Research | No persistent paint-to-UV render target. Surface emission has a different purpose. |
 | Soft Ball Renderer | Approximation | Use pearls for a firm contour or mist for a soft density. No spherical impostor falloff control. |
 | Trail Renderer | Direct | Use formProfile 0 for round sweeps or 1 for ribbons. Use formLength and formWidth independently. |
-| Volume Renderer | Direct | Use volume to integrate density through depth or mist to deposit particles into smoke. |
+| Volume Renderer | Direct | Use volume for smoke, mist for particle deposits. Set fieldVolume 1 and fieldSolver 1. For a registered model feed vents to A and barrier(curl,scene) to B with sceneContact 1. |
 
 ### Shading
 
-| Reference | Studio 3.10 | Build or explain |
+| Reference | Studio 3.11 | Build or explain |
 | --- | --- | --- |
 | Attribute Shading | Direct | Use formShade 1 for speed. Attribute choices are a closed menu. |
 | Density Shading | Direct | Use formShade 5 for neighbour density with contact 0 or 1. Use a contrasting pigment range. |
@@ -165,5 +165,5 @@ The [Notch particle page](https://manual.notch.one/2026.2/en/docs/reference/node
 | Life Colour Shading | Approximation | Use formShade 4 along a tube or ribbon. This measures path age, not lifetime of individual bodies. |
 | Lighting | Direct | Set formLight and formShadow. Inspect the lit edge, crossing shadow and grounding separately. |
 | Noise Shading | Approximation | Use a noise weight with speed shading for a correlated variation. No independent noise color input. |
-| Volume Shadow Shading | Direct | Use fieldShadow in a 3D medium. Test a dense fold beside thin smoke under the same key. |
+| Volume Shadow Shading | Direct | In Deep, set fieldShadow for extinction along the key, fieldShafts for illuminated air and fieldAnisotropy for directional scattering. Compare a dense fold and a thin wisp. |
 | Voxel Cone Shading | Research | No voxel cone tracing. Studio shadow maps estimate direct light occlusion only. |

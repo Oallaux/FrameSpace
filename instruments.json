@@ -1,5 +1,5 @@
 {
-  "studio": "3.10",
+  "studio": "3.11",
   "look": "gpt-foundry",
   "maxSteps": 16,
   "graph": [
@@ -524,6 +524,60 @@
     }
   ],
   "settings": [
+    {
+      "key": "fieldVolume",
+      "label": "Volume lighting",
+      "value": 0,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 1,
+      "options": [
+        "Standard",
+        "Deep"
+      ]
+    },
+    {
+      "key": "fieldErosion",
+      "label": "Erosion",
+      "value": 0.58,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldShafts",
+      "label": "Light shafts",
+      "value": 0.2,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldAnisotropy",
+      "label": "Anisotropy",
+      "value": 0.33,
+      "min": -0.5,
+      "max": 0.8,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
+    {
+      "key": "fieldJet",
+      "label": "Vent width",
+      "value": 0.44,
+      "min": 0,
+      "max": 1,
+      "group": "3D field",
+      "type": "float",
+      "step": 0.01
+    },
     {
       "key": "fieldSolver",
       "label": "Transport",

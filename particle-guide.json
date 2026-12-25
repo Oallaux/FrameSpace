@@ -925,7 +925,7 @@
       "density"
     ],
     "status": "direct",
-    "build": "Use volume to integrate density through depth or mist to deposit particles into smoke."
+    "build": "Use volume for smoke, mist for particle deposits. Set fieldVolume 1 and fieldSolver 1. For a registered model feed vents to A and barrier(curl,scene) to B with sceneContact 1."
   },
   {
     "name": "Attribute Shading",
@@ -1101,7 +1101,7 @@
       "dust"
     ],
     "status": "direct",
-    "build": "Use fieldShadow in a 3D medium. Test a dense fold beside thin smoke under the same key."
+    "build": "In Deep, set fieldShadow for extinction along the key, fieldShafts for illuminated air and fieldAnisotropy for directional scattering. Compare a dense fold and a thin wisp."
   },
   {
     "name": "Voxel Cone Shading",
