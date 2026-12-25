@@ -118,8 +118,8 @@
       "spray",
       "breaker"
     ],
-    "status": "research",
-    "build": "No FLIP transfer. A grid volume can suggest spray but cannot fill a cup with conserved liquid."
+    "status": "direct",
+    "build": "Use liquid3 with liquidOptics 2, computeMode 1 and fieldQuality 1 for Tidal FLIP/PIC surf. Use liquidFroth for whitewater. The front of a stationary model forms the bed. Exact counts and moving shells require Cinematic instead."
   },
   {
     "name": "Fluid MPM Affector",
@@ -153,7 +153,7 @@
       "fountain"
     ],
     "status": "approx",
-    "build": "Use liquid3 for a position-based liquid with poly6 density, cohesion and XSPH viscosity. This is a particle constraint solver, not force-based SPH or FLIP."
+    "build": "Use liquid3 with liquidOptics 1 for a position-based liquid with density constraints, cohesion and XSPH viscosity. Force-based SPH is unavailable."
   },
   {
     "name": "Force Affector",

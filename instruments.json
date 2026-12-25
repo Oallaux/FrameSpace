@@ -1,5 +1,5 @@
 {
-  "studio": "3.8",
+  "studio": "3.9",
   "look": "gpt-foundry",
   "maxSteps": 16,
   "graph": [
@@ -520,7 +520,7 @@
       "group": "Simulation",
       "op": "liquid3",
       "inputs": 0,
-      "about": "Free-surface liquid in depth, particle density constraints, viscosity and registered scene contact. Set liquid controls, 256 to 32768 samples. Classic limit 6144. Use followed by subtle bloom."
+      "about": "Free surface. Optics 1 for 256 to 32768 liquid samples and optional moving bodies, 2 for overhead Tidal FLIP surf, foam and mapped relief. Legacy Classic CPU up to 6144. Follow with subtle bloom."
     }
   ],
   "settings": [
@@ -1663,6 +1663,137 @@
         "Studio",
         "Night"
       ]
+    },
+    {
+      "key": "liquidOptics",
+      "label": "Surface",
+      "value": 0,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 2,
+      "step": 1,
+      "options": [
+        "Classic",
+        "Cinematic",
+        "Tidal"
+      ]
+    },
+    {
+      "key": "liquidFroth",
+      "label": "Foam",
+      "value": 0.45,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidRoughness",
+      "label": "Roughness",
+      "value": 0.42,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidGlow",
+      "label": "Bioluminescence",
+      "value": 0,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidSun",
+      "label": "Key position",
+      "value": -0.45,
+      "group": "Liquid",
+      "type": "float",
+      "min": -1,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidHorizon",
+      "label": "Break line",
+      "value": 0.43,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0.15,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "key": "liquidSwell",
+      "label": "Swell",
+      "value": 0.54,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidDay",
+      "label": "Sunlight",
+      "value": 0.6,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidWind",
+      "label": "Wind",
+      "value": 0.48,
+      "group": "Liquid",
+      "type": "float",
+      "min": -1,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "liquidBodies",
+      "label": "Floating bodies",
+      "value": 0,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "options": [
+        "Off",
+        "Rigid",
+        "Elastic",
+        "Mixed"
+      ]
+    },
+    {
+      "key": "liquidDensity",
+      "label": "Body density",
+      "value": 0.65,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0.2,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "key": "liquidBodyScale",
+      "label": "Body size",
+      "value": 1,
+      "group": "Liquid",
+      "type": "float",
+      "min": 0.4,
+      "max": 1.8,
+      "step": 0.01
     },
     {
       "key": "liquidCount",

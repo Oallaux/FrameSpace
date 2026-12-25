@@ -1,10 +1,24 @@
 # Framespace Creative Library
 
-**Edition 5**　·　Studio 3.8　·　94 studies　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+**Edition 6**　·　Studio 3.9　·　102 studies　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+
+[![Four overhead shores, two moving pools, a vermilion cascade and an amber orbit](water-studies.jpg)](Water.md)
+
+## Studio 3.9　/　Water
+
+Open **Ask → Library → Salt Marsh** to follow a breaker across a shallow bed. Choose **Low Moon** to see water and moving shells push each other. The new **Tidal surf** and **Floating bodies** prompts in Ask create original looks.
+
+| Start with | What changes | Read |
+| --- | --- | --- |
+| A breaker over a painting | The registered relief becomes the bed for overhead FLIP/PIC surf with spray, bubbles and foam. | [Water studies and timings](Water.md) |
+| Porcelain and metal in a tide | Rigid shells turn under pressure. Soft shells dent and recover. Both displace the liquid. | [Moving shells](Exchange.md) |
+| A drop lit from the side | A density surface bends the view through the drop and concentrates light on the ground. | [Cinematic optics](Surface.md) |
+
+Studio 3.9 bundles all 102 studies. The renderer ships with the Mac application. The catalog contains signed data. Measure on the intended Mac mini M4 and output before a show.
 
 [![Eight Framespace studies rendered on Apple silicon](accelerated-studies.jpg)](GPU.md)
 
-## New in Studio 3.8
+## Studio 3.8　/　GPU studies
 
 Open **Ask → Library** and try **Bone China** for long porcelain trails, **Saffron Run** for three independently timed groups or **Citrine** for a rolling ring of amber liquid. Click the fps number below the Studio preview to check ten seconds of playback on your Mac.
 
@@ -52,7 +66,7 @@ In Studio 3.7, open **Ask** and try **Show me Brass Tide**. Watch the reflection
 | [What Studio can run](Atlas.md#reference-map) | Separate supported behaviors, useful approximations and open research. |
 | [Instrument list](instruments.json) | Inspect the Foundry operator IDs, connections, menu indices and numeric ranges. |
 
-Install Studio 3.8 to use the new Compute control. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
+Install Studio 3.9 to use the new water solvers. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
 
 Explore [playlist prompts](Studies.md#playlist-prompts), [14 experiments](Experiments.md) or the [244-entry research index](techniques-v1.json).
 
@@ -96,8 +110,8 @@ What should move first, where does the light go, and what should stay pinned to 
 
 ## How the library works
 
-- [catalog-v1.json](catalog-v1.json) contains 94 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
-- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.8. Ask can combine these with relevant examples from the installed catalog.
+- [catalog-v1.json](catalog-v1.json) contains 102 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
+- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.9. Ask can combine these with relevant examples from the installed catalog.
 - [techniques-v1.json](techniques-v1.json) connects the earlier research to studies by stable ID. Read the [index conventions](Index.md) before extending it.
 
 The catalog is the only file Studio downloads from this repository. New operators and reviewed reference notes ship in app updates. Checking the catalog sends no artwork, calibration, private keys or prompts to this repository. External research and example images remain at their original sources.
