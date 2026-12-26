@@ -1,0 +1,426 @@
+{
+  "format": "framespace.parts.1",
+  "studio": "3.14",
+  "shapes": [
+    "box",
+    "orb",
+    "ring",
+    "arc",
+    "spire",
+    "vase",
+    "coil",
+    "sail",
+    "blade",
+    "cable",
+    "drum",
+    "shell",
+    "leaf",
+    "fan",
+    "lens",
+    "star"
+  ],
+  "motions": [
+    "still",
+    "spin",
+    "nod",
+    "swing",
+    "hinge",
+    "orbit",
+    "wind",
+    "roll"
+  ],
+  "materials": [
+    "matte",
+    "gloss",
+    "metal",
+    "glass",
+    "leaf",
+    "silk",
+    "stone",
+    "glow",
+    "wax",
+    "pearl",
+    "wood"
+  ],
+  "controls": [
+    {
+      "key": "kitFamily",
+      "label": "Structure",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "options": [
+        "Custom parts",
+        "Florist",
+        "Green tracery",
+        "Wild meadow",
+        "Gothic manor",
+        "Hillside port",
+        "Horology",
+        "Spectral glass",
+        "Mineralogy",
+        "Pelagic life",
+        "Folded flock",
+        "Celestial mechanics",
+        "Suspended textile"
+      ]
+    },
+    {
+      "key": "kitVariant",
+      "label": "Part selection",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "key": "kitSecond",
+      "label": "Second assembly",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "options": [
+        "None",
+        "Florist",
+        "Green tracery",
+        "Wild meadow",
+        "Gothic manor",
+        "Hillside port",
+        "Horology",
+        "Spectral glass",
+        "Mineralogy",
+        "Pelagic life",
+        "Folded flock",
+        "Celestial mechanics",
+        "Suspended textile"
+      ]
+    },
+    {
+      "key": "kitDetail",
+      "label": "Second selection",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "key": "kitCover",
+      "label": "Layout",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "options": [
+        "Composed",
+        "Full coverage"
+      ]
+    },
+    {
+      "key": "kitDensity",
+      "label": "Density",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0.2,
+      "max": 1.6,
+      "step": 0.01
+    },
+    {
+      "key": "kitScale",
+      "label": "Part size",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0.5,
+      "max": 1.6,
+      "step": 0.01
+    },
+    {
+      "key": "kitGrowth",
+      "label": "Growth",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitUnfold",
+      "label": "Reveal over time",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "options": [
+        "Off",
+        "Grow"
+      ]
+    },
+    {
+      "key": "kitWind",
+      "label": "Wind force",
+      "value": 0.65,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "key": "kitSpring",
+      "label": "Spring tension",
+      "value": 0.55,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitRig",
+      "label": "Joint motion",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "key": "kitDepth",
+      "label": "Relief fit",
+      "value": 0.5,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitFinish",
+      "label": "Material",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 7,
+      "step": 1,
+      "options": [
+        "Original",
+        "Porcelain",
+        "Brushed gold",
+        "Glass",
+        "Stone",
+        "Pearl",
+        "Wood",
+        "Satin"
+      ]
+    },
+    {
+      "key": "kitTint",
+      "label": "Palette transfer",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitArt",
+      "label": "Color from painting",
+      "value": 0.08,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitLight",
+      "label": "Key light",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0.15,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "key": "kitAngle",
+      "label": "Light angle",
+      "value": 130,
+      "group": "3D construction",
+      "type": "float",
+      "min": -180,
+      "max": 180,
+      "step": 1
+    },
+    {
+      "key": "kitShadow",
+      "label": "Shadows",
+      "value": 0.75,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitWeather",
+      "label": "Weather",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 7,
+      "step": 1,
+      "options": [
+        "Clear",
+        "Rain",
+        "Snow",
+        "Mist",
+        "Pollen",
+        "Plankton",
+        "Stars",
+        "Storm"
+      ]
+    },
+    {
+      "key": "kitAir",
+      "label": "Atmosphere",
+      "value": 0.55,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitBackdrop",
+      "label": "Painting visibility",
+      "value": 0.18,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitYaw",
+      "label": "Turn",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": -40,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "key": "kitWobble",
+      "label": "Precession",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    }
+  ],
+  "graph": {
+    "minSteps": 2,
+    "maxSteps": 16,
+    "output": "last connected operation",
+    "kitInput": "optional earlier image at input a",
+    "projectedSources": {
+      "paint": "original artwork",
+      "light": "moving underlayer after effects"
+    }
+  },
+  "geometry": {
+    "maxGroups": 20,
+    "triangleLimit": 360000,
+    "units": "integer percentages of frame height",
+    "origin": "center",
+    "axes": [
+      "right",
+      "up",
+      "toward camera"
+    ],
+    "turn": "degrees counterclockwise",
+    "repetition": "rotate centers and orientations about scene origin",
+    "size": "full width, height, depth. For curves d specifies diameter."
+  },
+  "limits": {
+    "x": [
+      -60,
+      60
+    ],
+    "y": [
+      -60,
+      60
+    ],
+    "z": [
+      -60,
+      60
+    ],
+    "w": [
+      1,
+      100
+    ],
+    "h": [
+      1,
+      100
+    ],
+    "d": [
+      1,
+      100
+    ],
+    "turn": [
+      -180,
+      180
+    ],
+    "color": [
+      0,
+      3
+    ],
+    "rate": [
+      -100,
+      100
+    ],
+    "copies": [
+      1,
+      32
+    ]
+  },
+  "example": {
+    "shape": "blade",
+    "x": 0,
+    "y": 19,
+    "z": 1,
+    "w": 4,
+    "h": 26,
+    "d": 1,
+    "turn": 0,
+    "material": "metal",
+    "color": 2,
+    "motion": "hinge",
+    "rate": 22,
+    "copies": 17
+  }
+}

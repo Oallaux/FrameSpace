@@ -1,6 +1,24 @@
 # Framespace Creative Library
 
-**Edition 9**　·　Studio 3.13　·　150 studies　·　[32 glass and graphic studies](Shaders2D/)　·　[8 atmosphere studies](Air.md)　·　[8 wake studies](Wakes.md)　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+**Edition 10**　·　Studio 3.14　·　174 studies　·　[24 3D constructions](Kit3D/)　·　[32 glass and graphic studies](Shaders2D/)　·　[8 atmosphere studies](Air.md)　·　[8 wake studies](Wakes.md)　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+
+## Studio 3.14　/　3D construction
+
+[Explore 12 families](Kit3D/)　·　[Interactive collection and GLB export](Kit3D/Framespace-Kit3D.html)　·　[Ten 3D tests](Kit3D/#ten-construction-tests)　·　[3D scorecard](Kit3D/Framespace-Construction.html)　·　[Part index](Kit3D/index.json)　·　[Adding a family](Kit3D/Sources.md)
+
+In **Ask → Library → 3D**, choose **Bell and briar**. Watch the ivy sway against the stone chapel. Leave **Invent** off and ask to remove the ivy, then add a flock of vermilion cranes. Check that the tower and windows stay in place while the foreground changes.
+
+For a new look, ask for one main structure, a moving detail and a direction for the light. Studio builds the meshes locally. Try a single family or combine two on the same painting.
+
+> Build an astronomical dial with coral growing across its rim. Keep the wheel turning behind the reef. Light it from the right.
+
+Open **Ask → Benchmark → 3D** for a fixed set of ten construction prompts. The 3D scorecard keeps these results separate from the original ten.
+
+### Open commissions
+
+For an unfamiliar subject, describe how its parts fit together and what drives them. Codex can build an original mesh arrangement from [16 basic forms](Kit3D/grammar.json) and drive its surface with a branch of the simulation. Start with the [construction guide](Kit3D/#when-the-subject-is-missing). A request to see a particular study by name still opens that study.
+
+[Twenty open prompts](Kit3D/commissions.json)　·　[Live underlayer routing](Kit3D/#use-the-moving-underlayer)　·　[Operator inventory](instruments.json)
 
 ## Studio 3.13　/　Ten studies
 
@@ -112,7 +130,7 @@ In Studio 3.7, open **Ask** and try **Show me Brass Tide**. Watch the reflection
 | [What Studio can run](Atlas.md#reference-map) | Separate supported behaviors, useful approximations and open research. |
 | [Instrument list](instruments.json) | Inspect the Foundry operator IDs, connections, menu indices and numeric ranges. |
 
-Install Studio 3.12 for the new image tools and all prior simulation families. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
+Install Studio 3.14 for the 3D construction tools, image effects and earlier simulation families. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
 
 Explore [playlist prompts](Studies.md#playlist-prompts), [14 experiments](Experiments.md) or the [244-entry research index](techniques-v1.json).
 
@@ -156,8 +174,9 @@ What should move first, where does the light go, and what should stay pinned to 
 
 ## How the library works
 
-- [catalog-v1.json](catalog-v1.json) contains 150 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
-- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.12. Ask can combine these with relevant examples from the installed catalog.
+- [catalog-v1.json](catalog-v1.json) contains 174 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
+- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.14. Ask can combine these with relevant examples from the installed catalog.
+- [Kit3D/index.json](Kit3D/index.json) lists assembly IDs, variant order, component names and 24 example recipes. The [extension guide](Kit3D/Sources.md) explains when a new recipe needs renderer support.
 - [techniques-v1.json](techniques-v1.json) connects the earlier research to studies by stable ID. Read the [index conventions](Index.md) before extending it.
 
 The catalog is the only file Studio downloads from this repository. New operators and reviewed reference notes ship in app updates. Checking the catalog sends no artwork, calibration, private keys or prompts to this repository. External research and example images remain at their original sources.

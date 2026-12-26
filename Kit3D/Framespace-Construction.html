@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrameSpace · Ten 3D constructions</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#f5eee3;--dim:#b1aea6;--gold:#eebf95;--silver:#99d7cc;--line:#373733;--panel:#1e1e1d;--ground:#151514}
+body{margin:0;background:var(--ground);color:var(--paper);font:14px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{max-width:1310px;margin:auto;padding:0 32px 24px}
+header,footer,.row,.line,.total,.buttons,.title,.score{display:flex;align-items:center;gap:10px}
+header,footer,.row,.line,.title,.total{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line);margin-bottom:24px}
+header strong{letter-spacing:.17em;font-size:12px}
+header svg{color:var(--gold)}
+header strong span{font-weight:400;letter-spacing:.04em;padding-left:13px;color:var(--dim)}
+h1,h2,p{margin:0}
+h1,h2,.quote,.big{font:normal clamp(29px,3.4vw,46px)/1.05 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:26px}
+small,.label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:550}
+small,.sub,footer,p{color:var(--dim)}
+.sub,footer{font-size:12px}
+button,input,textarea,select{font:inherit;color:inherit;border:1px solid var(--line);border-radius:7px;background:#242422;min-width:0}
+button{cursor:pointer;padding:7px 12px;font-size:13px;white-space:nowrap}
+button:hover{border-color:#b69e84;background:#31302e}
+.primary{background:var(--gold);color:#1d1813;border-color:transparent;font-weight:550}
+.primary:hover{background:#ffcfab}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#work{display:grid;grid-template-columns:245px minmax(0,1fr);gap:38px}
+nav{display:grid;gap:3px;margin:13px 0 25px}
+nav button{display:grid;grid-template-columns:24px 1fr 15px 15px;gap:8px;align-items:center;text-align:left;border:1px solid transparent;white-space:normal;background:transparent;padding:9px 8px;font-size:13px}
+nav button[aria-current=true]{background:#302a24;color:var(--gold);border-color:#564539}
+nav button span:first-child{color:var(--dim);font:11px ui-monospace,monospace}
+nav button span:nth-child(n+3){font-size:11px;text-align:center}
+.a,.b{--accent:var(--gold);color:var(--accent)}
+.b{--accent:var(--silver)}
+#totals{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px 16px}
+.total{align-items:baseline;margin-top:8px;gap:8px}
+.big{font-size:30px;margin-right:auto;font-variant-numeric:lining-nums}
+#totals .sub{margin-top:8px}
+#lineup{display:none}
+#case{min-width:0}
+.title{margin-top:5px}
+.quote{font-size:clamp(20px,2vw,25px);line-height:1.26;letter-spacing:-.012em;margin:16px 0 18px;max-width:76ch}
+.criteria{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.criteria p{font-size:13px;color:#ddd8ce;margin-top:4px}
+.follow{margin:16px 0 18px;padding:10px 12px;background:#202421;border-radius:8px;display:flex;align-items:center;gap:12px}
+.follow span{flex:1}
+.follow button{font-size:12px;color:var(--silver);background:transparent;border-color:#475a52;padding:6px 9px}
+.grid{display:grid;grid-template-columns:minmax(145px,.65fr) repeat(2,minmax(0,1fr));gap:8px 18px;align-items:center}
+#headings{border-top:1px solid var(--line);padding:15px 0 9px;align-items:start}
+#headings h2{margin:4px 0}
+#headings .sub{max-width:180px}
+input[type=text],textarea{width:100%;background:#191918;padding:8px 9px;color:var(--paper);font-size:13px}
+textarea{resize:vertical;min-height:55px}
+input::placeholder,textarea::placeholder{color:#99958b}
+.badge{display:inline-grid;place-items:center;background:var(--accent);color:#171714;border-radius:50%;width:23px;height:23px;flex:none;font-weight:600}
+.line{gap:7px;margin-bottom:7px}
+.line output{font-variant-numeric:tabular-nums;font-size:14px;flex:none}
+.buttons{gap:7px;margin-top:6px;flex-wrap:wrap}
+.buttons button{font-size:12px;padding:4px 8px;background:none;color:var(--dim)}
+.buttons button:hover{color:var(--paper)}
+.buttons span{margin-left:auto}
+#ratings{padding:10px 0;border-block:1px solid var(--line)}
+.score{gap:3px}
+.score button{padding:6px 0;flex:1;font-variant-numeric:tabular-nums;font-size:13px;color:#bcb8b0}
+.score button[aria-pressed=true]{background:var(--accent);border-color:transparent;color:#151514;font-weight:bold}
+.scale{padding:9px 0;color:var(--dim);font-size:12px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.scale b{color:var(--paper)}
+.note label{display:flex;gap:6px;align-items:center;cursor:pointer;color:#dfc8ab;font-size:12px;margin-bottom:5px}
+input[type=checkbox]{accent-color:var(--accent);margin:0}
+footer{margin-top:14px;gap:15px}
+#status{max-width:46em}
+dialog{border:1px solid var(--line);background:#232321;border-radius:18px;max-width:min(92vw,530px);padding:26px;color:var(--paper)}
+dialog::backdrop{background:#050504bc}
+dialog ol{padding-left:20px}dialog li{margin:10px 0}
+@media(max-width:1030px){#work{display:block}aside{display:flex;align-items:center;gap:12px;margin-bottom:22px}aside>small,nav{display:none}#lineup{display:block;flex:1;padding:10px}#totals{display:flex;align-items:center;gap:16px;padding:8px 12px}.big{font:15px -apple-system,system-ui,sans-serif}.total,#totals .sub{margin:0}#totals p{display:none}main{padding-inline:20px}header{margin-bottom:15px}}
+@media(max-width:700px){main{padding-inline:14px}header{height:58px}header strong span{display:none}aside{display:block;margin-bottom:18px}#lineup{width:100%;margin-bottom:8px}#totals{gap:8px;justify-content:space-between}.total{gap:5px}.total .sub{font-size:10px}.criteria{gap:10px;grid-template-columns:1fr}.follow{display:grid;grid-template-columns:1fr auto;gap:4px}.follow span{grid-row:2;grid-column:span 2}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}.grid>.key{grid-column:span 2}#headings .sub{max-width:none}.line{flex-wrap:wrap}.line input{order:3}.score button{padding:9px 0}.buttons span{margin:0}.scale{justify-content:flex-start}footer{flex-wrap:wrap}h1{font-size:28px}.title{gap:8px}.buttons{gap:4px}.buttons button{padding:4px 6px}small{letter-spacing:.08em}#ratings .key:not(:first-child){padding-top:6px}.note label{font-size:11px}}
+</style>
+<main>
+<header><div class="row"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="15" cy="15" r="14"/><ellipse cx="15" cy="15" rx="8" ry="14" transform="rotate(42 15 15)"/><ellipse cx="15" cy="15" rx="3" ry="14" transform="rotate(42 15 15)"/></svg><strong>FRAMESPACE <span>3D construction benchmark</span></strong></div>
+<button id="guide">How to compare</button></header>
+<div id="work"><aside><small>Ten 3D constructions</small><nav aria-label="Studies"></nav><select id="lineup" aria-label="Select a study"></select>
+<div id="totals"><small id="pairs"></small>
+<div class="total a">A <span class="big" id="sum0"></span><span class="sub" id="miss0"></span></div>
+<div class="total b">B <span class="big" id="sum1"></span><span class="sub" id="miss1"></span></div>
+<p class="sub" id="delta"></p><p class="sub">Totals include only studies with five scores in both runs. Hard misses are tracked separately.</p></div></aside>
+<section id="case" aria-label="Current study">
+<small id="number" class="a"></small>
+<div class="title"><h1></h1><button class="primary" id="copy">Copy prompt</button></div>
+<div class="quote" id="prompt"></div>
+<div class="criteria"><div><small class="b">Watch for</small><p id="check"></p></div><div><small class="a">Hard miss</small><p id="fail"></p></div></div>
+<div class="follow"><small class="b">Then ask</small><span id="edit"></span><button id="copyEdit">Copy edit</button></div>
+<div class="grid" id="headings"><div class="key"><h2>Scorecard</h2><p class="sub">Select a value again to clear it. Each study earns up to 20 points.</p></div></div>
+<div class="grid" id="ratings"></div>
+<div class="scale"><span><b>0</b> Absent</span><span><b>1</b> Broken</span><span><b>2</b> Partial</span><span><b>3</b> Convincing</span><span><b>4</b> Show-ready</span></div>
+<div class="grid" id="notes"><div class="key">Observations</div></div>
+<footer><div id="status" role="status"></div><div class="row"><button id="prev">← Previous</button><button id="next">Next study →</button></div></footer>
+</section></div></main>
+<dialog><div class="row"><h2>A fair comparison</h2><button id="close">Close</button></div>
+<ol>
+<li>Use the same Mac, provider, review mode and registered painting with its mesh and SVG in both runs. Record them under each version. Use a painting with a clear silhouette.</li>
+<li>In Studio, open <b>Ask → Benchmark → 3D</b>, select the matching study and send it. The benchmark uses a fixed variation. Copying the words manually may change the result. Model output can still vary.</li>
+<li>Watch 20 seconds of motion. Check the built forms, joints, shadows and contact with the painting. Watch how they move together. Flag the specific hard miss if it occurs, even when the result is attractive.</li>
+<li>Send the edit with Invent off. Check that timing changes while the original geometry, materials, palette and rigging survive. Score edit fidelity.</li>
+<li>Export each run separately. On the next release, import the earlier file into A and start a fresh B. Compare only fully scored pairs. No score is assigned automatically.</li>
+</ol>
+<p>This page works offline. Browser storage can disappear when you move the file or switch browsers. Export your scores before closing it. Each JSON file contains one run and the test protocol. This page accepts only 3D construction runs.</p></dialog>
+<script>
+'use strict';
+function book(tests,edit){
+ const protocol='framespace-construction-1',dimensions=['Intent','Motion','Depth & material','Edit fidelity','Visual quality'];
+ const spec=tests.map(({id,prompt,seed,check,fail})=>[id,prompt,seed,check,fail]);
+ const blank=()=>({name:'',setup:'',cases:tests.map(()=>({scores:dimensions.map(()=>null),miss:false,note:''}))});
+ const packed=run=>({protocol,spec,edit,dimensions,run});
+ function unpack(data){
+  const same=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+  if(data?.protocol!==protocol||!same(spec,data.spec)||!same(dimensions,data.dimensions)||edit!==data.edit)throw Error('Choose a JSON run exported from this same test set.');
+  const text=(s,n)=>{if(typeof s!=='string'||s.length>n)throw Error('Invalid run details.');return s};
+  const run=data.run;
+  if(!Array.isArray(run?.cases)||run.cases.length!==tests.length)throw Error('Incomplete run data.');
+  return {name:text(run.name,60),setup:text(run.setup,140),cases:run.cases.map(c=>{
+   if(typeof c?.miss!=='boolean'||!Array.isArray(c.scores)||c.scores.length!==dimensions.length||
+    !c.scores.every(s=>s===null||(Number.isInteger(s)&&s>=0&&s<=4)))throw Error('Invalid score. Each score must be between 0 and 4.');
+   return {miss:c.miss,scores:[...c.scores],note:text(c.note,600)};
+  })};
+ }
+ const points=c=>c.scores.includes(null)?null:c.scores.reduce((sum,s)=>sum+s,0);
+ const summary=([a,b])=>{
+  const completed=[0,0],total=[0,0],misses=[0,0];let paired=0;
+  for(let i=0;i<tests.length;i++){
+   const pts=[points(a.cases[i]),points(b.cases[i])];
+   pts.forEach((v,j)=>completed[j]+=Number(v!==null));
+   if(pts.includes(null))continue;
+   paired++;
+   pts.forEach((v,j)=>{total[j]+=v;misses[j]+=Number([a,b][j].cases[i].miss)});
+  }
+  return {completed,total,misses,paired}
+ };
+ return {blank,packed,unpack,points,summary,dimensions};
+}
+const tests=[{"id":"K1","title":"The escapement","prompt":"Build an old brass clock inside the painting. Let the gears drive one another and swing a pendulum underneath.","check":"Follow two touching gears. The smaller one should turn faster in the opposite direction.","fail":"Sliding teeth or a painted-on clock face.","seed":6381},{"id":"K2","title":"Last ferry","prompt":"Turn the picture into a Mediterranean hillside port. Stack white villas above a lighthouse and let little sailboats rock in the harbor.","check":"Look for overlap between houses, roof silhouettes and movement at the waterline.","fail":"The skyline floats or the entire town rocks as a single card.","seed":6628},{"id":"K3","title":"Kepler’s room","prompt":"Make a tiny working solar system with brass orbit rings and a striped planet like Saturn. Give it a dark, starry sky.","check":"Watch a planet cross in front of and behind a hoop.","fail":"A flat diagram or a single rigid turning disc.","seed":6875},{"id":"K4","title":"Cold seam","prompt":"Grow a seam of ice quartz out of the picture. Light the facets from the right and let snow fall across them.","check":"Check that the spires emerge in stages and retain different highlights.","fail":"A dissolve, constant white wash or identical silhouettes.","seed":7122},{"id":"K5","title":"After diving","prompt":"Take me underwater. I want translucent jellyfish pulsing above branching coral, with glowing plankton in the current.","check":"Compare a bell, the hanging tentacles and a rooted coral branch.","fail":"All three move together or the tentacles detach.","seed":7369},{"id":"K6","title":"Flight study","prompt":"Fold the painting into a flock of vermilion origami cranes. Let their wings flex at different times and cast shadows.","check":"Look for individual folds, hinge points, staggered beats and moving cast shadows.","fail":"The birds are flat stamps sliding together.","seed":7616},{"id":"K7","title":"Stage left","prompt":"Hang heavy indigo silk with gold pleats across the frame. Let a gust arrive from the side and travel through the folds.","check":"Track a highlight along the fabric while a neighboring fold stays in shadow.","fail":"The weave slides independently of the cloth.","seed":7863},{"id":"K8","title":"Reclaimed stone","prompt":"Build a ruined chapel in the mist and grow ivy over its stonework. Leave the lit windows visible.","check":"Look for separate masonry and flexible foreground stems with visible openings between them.","fail":"Foliage replaces the chapel or hides every window.","seed":8110},{"id":"K9","title":"Sunken instrument","prompt":"Imagine a broken astronomical dial colonized by coral. Keep the mechanism turning behind the reef.","check":"Check the moving dial against stationary coral and watch where the two overlap.","fail":"The gears and reef are fused into a single rotating object.","seed":8357},{"id":"K10","title":"Gilded eclipse","prompt":"Suspend a single folded gold bird in front of a giant model of the moon. I want to see the craters behind its wings.","check":"Count one bird, then watch the wings cross the lunar surface.","fail":"A whole flock appears, or the moon looks like a featureless circle.","seed":8604}],edit="Keep the same composition and colors. Make it 20% slower.";
+const $=id=>document.getElementById(id),q=x=>document.querySelector(x);
+function el(parent,type,text='',name=''){
+ const n=document.createElement(type);n.className=name;n.textContent=text;parent.append(n);return n
+}
+const {blank,packed,unpack,points,summary,dimensions}=book(tests,edit);
+let selected=0, runs=[blank(),blank()],storageOK=true;
+const key='framespace.construction.1', untouched=r=>JSON.stringify(r)===JSON.stringify(blank());
+function status(str){
+ $('status').textContent=(str?str+'  ':'')+(storageOK?'Saved in this browser. Export each run to keep it.':'Browser storage unavailable. Export both runs before leaving.')
+}
+function save(str){
+ if(storageOK)try{localStorage.setItem(key,JSON.stringify({runs:runs.map(packed),selected}))}catch{storageOK=false}
+ status(str)
+}
+try{
+ const previous=JSON.parse(localStorage.getItem(key)||'null');
+ if(previous){
+  if(!Array.isArray(previous.runs)||previous.runs.length!==2)throw Error();
+  runs=previous.runs.map(unpack);
+  selected=Number.isInteger(previous.selected)&&tests[previous.selected]?previous.selected:0
+ }
+}catch{storageOK=false}
+$('edit').textContent=edit;
+$('guide').onclick=()=>q('dialog').showModal();
+$('close').onclick=()=>q('dialog').close();
+async function copy(node){
+ try{await navigator.clipboard.writeText(node.textContent);status('Copied.')}
+ catch{
+   const r=document.createRange();r.selectNodeContents(node);const selection=getSelection();selection.removeAllRanges();selection.addRange(r);
+   try{if(!document.execCommand('copy'))throw Error();status('Copied.')}
+   catch{status('Selected. Press ⌘C or Ctrl+C to copy.')}
+ }
+}
+$('copy').onclick=()=>copy($('prompt'));
+$('copyEdit').onclick=()=>copy($('edit'));
+const prompts=tests.map((t,i)=>{
+ const item=el(q('nav'),'button');item.onclick=()=>choose(i,true);
+ el(item,'span',t.id);el(item,'span',t.title);
+ el($('lineup'),'option',t.id+'   '+t.title).value=String(i);
+ return {item,marks:[el(item,'span','','a'),el(item,'span','','b')]}
+});
+$('lineup').onchange=()=>choose(+$('lineup').value,true);
+$('prev').onclick=()=>choose(selected-1,true);
+$('next').onclick=()=>choose(selected+1,true);
+function download(j){
+ const url=URL.createObjectURL(new Blob([JSON.stringify(packed(runs[j]),null,2)],{type:'application/json'}));
+ const anchor=el(document.body,'a');
+ anchor.href=url;
+ anchor.download='FrameSpace-Construction-'+(j?'B':'A')+'-'+(runs[j].name.trim().replace(/[^\w.-]+/g,'-')||'Run')+'.json';
+ anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+const panels=['A','B'].map((letter,j)=>{
+ const color=letter.toLowerCase(),p=el($('headings'),'div','',color),title=el(p,'div','','line');
+ el(title,'div',letter,'badge');
+ const field=(parent,prop,label,limit,tag='input')=>{
+   const f=el(parent,tag);
+   if(tag==='input')f.type='text';
+   f.placeholder=label;f.setAttribute('aria-label','Run '+letter+' '+label);f.maxLength=limit;
+   f.oninput=()=>{const scope=tag==='input'?runs[j]:runs[j].cases[selected];scope[prop]=f.value;save()};
+   return f
+ };
+ const name=field(title,'name','Version / date',60),value=el(title,'output'),setup=field(p,'setup','Painting · Mac · Provider · Review',140);
+ const actions=el(p,'div','','buttons'),exp=el(actions,'button','Export'),imp=el(actions,'button','Import'),reset=el(actions,'button','Clear'),done=el(actions,'span','','sub');
+ for(const btn of [exp,imp,reset])btn.setAttribute('aria-label',btn.textContent+' run '+letter);
+ const input=el(p,'input');input.type='file';input.accept='application/json,.json';input.hidden=true;
+ exp.onclick=()=>download(j);
+ imp.onclick=()=>input.click();
+ const replace=(run,verb)=>{
+   if(!untouched(runs[j])&&!confirm(verb+' all scores and notes in run '+letter+'? Export first to keep this run.'))return;
+   runs[j]=run;choose(selected,true)
+ };
+ reset.onclick=()=>replace(blank(),'Clear');
+ input.onchange=async()=>{
+   const f=input.files[0];if(!f)return;input.value='';
+   try{
+    if(f.size>150000)throw Error('That file is too large to be a scorecard.');
+    replace(unpack(JSON.parse(await f.text())),'Replace')
+   }catch(e){status(e instanceof SyntaxError?'Invalid JSON. Choose a scorecard export.':e.message)}
+ };
+ const n=el($('notes'),'div','','note '+color),row=el(n,'label'),miss=el(row,'input');miss.type='checkbox';el(row,'span','Hard miss');
+ miss.onchange=()=>{runs[j].cases[selected].miss=miss.checked;refresh();save()};
+ const note=field(n,'note','What changed?',600,'textarea');
+ return {name,setup,value,done,note,miss}
+});
+const grid=dimensions.map((dim,i)=>{
+ el($('ratings'),'div',dim,'key');
+ return panels.map((p,j)=>{
+   const group=el($('ratings'),'div','','score '+(j?'b':'a'));
+   const title='Run '+(j?'B':'A')+' · '+dim;
+   group.setAttribute('role','group');group.setAttribute('aria-label',title);
+   return Array.from({length:5},(_,k)=>{
+     const b=el(group,'button',String(k));b.title=title+' · '+k+' '+['Absent','Broken','Partial','Convincing','Show-ready'][k];
+     b.setAttribute('aria-label',b.title);
+     b.onclick=()=>{const s=runs[j].cases[selected].scores;s[i]=s[i]===k?null:k;refresh();save()};
+     return b
+   })
+ })
+});
+function refresh(){
+ const {completed,total,misses,paired}=summary(runs);
+ $('pairs').textContent=paired+' / '+tests.length+' paired';
+ const delta=total[1]-total[0];
+ $('delta').textContent=paired?(delta===0?'Equal totals':'B is '+Math.abs(delta)+' point'+(Math.abs(delta)===1?'':'s')+(delta>0?' ahead.':' behind.')):'Finish both columns to compare.';
+ panels.forEach((p,j)=>{
+   const c=runs[j].cases[selected],pointsNow=points(c);
+   p.value.textContent=pointsNow===null?'— / 20':pointsNow+' / 20';
+   p.done.textContent=completed[j]+'/'+tests.length;
+   $('sum'+j).textContent=paired?total[j]+' / '+(20*paired):'—';
+   $('miss'+j).textContent=paired?misses[j]+(misses[j]===1?' miss':' misses'):'';
+   grid.forEach((pair,i)=>pair[j].forEach((b,k)=>b.setAttribute('aria-pressed',String(c.scores[i]===k))));
+   prompts.forEach(({marks},i)=>{
+     const cc=runs[j].cases[i],score=points(cc),m=marks[j];
+     m.textContent=score===null?cc.scores.some(s=>s!==null)?'◐':'·':String(score);
+     m.title='Run '+(j?'B':'A')+' · '+(score===null?'unfinished':score+' / 20')+(cc.miss?' · hard miss':'');
+   })
+ })
+}
+function choose(i,persist){
+ if(!tests[i])return;
+ selected=i;const t=tests[i];
+ $('lineup').value=String(i);q('h1').textContent=t.title;
+ $('number').textContent='Study '+t.id+'  /  Variation '+t.seed;
+ for(const k of ['prompt','check','fail'])$(k).textContent=t[k];
+ $('prev').disabled=i===0;$('next').disabled=i===tests.length-1;
+ prompts.forEach(({item},j)=>item.setAttribute('aria-current',String(i===j)));
+ panels.forEach((p,j)=>{
+   const r=runs[j],c=r.cases[i];p.name.value=r.name;p.setup.value=r.setup;p.note.value=c.note;p.miss.checked=c.miss;
+ });
+ refresh();if(persist)save();else status('');
+}
+choose(selected,false);
+</script>
+</html>

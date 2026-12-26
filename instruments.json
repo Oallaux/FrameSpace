@@ -1,5 +1,5 @@
 {
-  "studio": "3.13",
+  "studio": "3.14",
   "look": "gpt-foundry",
   "maxSteps": 16,
   "graph": [
@@ -359,21 +359,21 @@
       "group": "Simulation",
       "op": "rigid",
       "inputs": 0,
-      "about": "Up to eight solid 3D balls with gravity, hard collisions and reflected light. Scale sets size, amount gravity, angle tilts gravity."
+      "about": "Up to eight solid 3D balls with gravity, hard collisions and reflected light. Scale sets size, amount gravity, angle tilts gravity. Optional A can project an earlier image branch onto the stage or material. Zero uses the surface input."
     },
     {
       "id": 48,
       "group": "Simulation",
       "op": "elastic",
       "inputs": 0,
-      "about": "Up to eight soft 3D balls with spring deformation on collision. Scale sets size, amount gravity, angle tilts gravity."
+      "about": "Up to eight soft 3D balls with spring deformation on collision. Scale sets size, amount gravity, angle tilts gravity. Optional A can project an earlier image branch onto the stage or material. Zero uses the surface input."
     },
     {
       "id": 49,
       "group": "Simulation",
       "op": "mixed",
       "inputs": 0,
-      "about": "Up to eight rigid and springy 3D balls in one collision space. Same controls as rigid."
+      "about": "Up to eight rigid and springy 3D balls in one collision space. Same controls as rigid. Optional A can project an earlier image branch onto the stage or material. Zero uses the surface input."
     },
     {
       "id": 50,
@@ -478,7 +478,7 @@
       "group": "Simulation",
       "op": "swarm",
       "inputs": 0,
-      "about": "1 to 32768 colliding spheres. Classic up to 8192. GPU local contacts are approximate in crowded cells. Set sphereCount. Confined to the painting and its model. Scale sizes, amount stirs. Already shaded and composited."
+      "about": "1 to 32768 colliding spheres. Classic up to 8192. GPU local contacts are approximate in crowded cells. Set sphereCount. Confined to the painting and its model. Scale sizes, amount stirs. Already shaded and composited. Optional A can project an earlier image branch onto the stage or material. Zero uses the surface input."
     },
     {
       "id": 65,
@@ -499,7 +499,7 @@
       "group": "Source",
       "op": "seeds",
       "inputs": 0,
-      "about": "XYZ particle anchors. Choose formSeed, formCount, formSpread. Connect only to sculpture A."
+      "about": "XYZ particle anchors. Choose formSeed, formCount, formSpread. Connect only to sculpture A. Optional A can project an earlier image branch onto the stage or material. Zero uses the surface input."
     },
     {
       "id": 68,
@@ -520,7 +520,7 @@
       "group": "Simulation",
       "op": "liquid3",
       "inputs": 0,
-      "about": "Free surface. Use liquidOptics 2 for overhead Tidal FLIP surf with tension, sheet retention, foam, spray and mapped relief. Use 1 for Cinematic with 256 to 32768 liquid samples. Both allow 1 to 8 moving rigid or elastic shells. Classic CPU up to 6144. Finish with subtle bloom."
+      "about": "Free surface. Use liquidOptics 2 for overhead Tidal FLIP surf with tension, sheet retention, foam, spray and mapped relief. Use 1 for Cinematic with 256 to 32768 liquid samples. Both allow 1 to 8 moving rigid or elastic shells. Classic CPU up to 6144. Finish with subtle bloom. Optional A can project an earlier image branch onto the stage or material. Zero uses the surface input."
     },
     {
       "id": 71,
@@ -717,6 +717,48 @@
       "op": "wash2",
       "inputs": 1,
       "about": "Build pale watercolor from A with brush diffusion, a darker drying edge and paper tooth. Amount controls bleed."
+    },
+    {
+      "id": 99,
+      "group": "Rendering",
+      "op": "kit",
+      "inputs": 0,
+      "about": "Build real rigged 3D parts with kitFamily, optional kitSecond, lights, materials, weather and growth. Optional A can project an earlier image branch onto the stage or material. Zero uses the surface input."
+    },
+    {
+      "id": 100,
+      "group": "Field",
+      "op": "falling",
+      "inputs": 0,
+      "about": "Individual drifting flecks. Match scale, angle and rate to deposit for synchronized impact points. Amount sets brightness."
+    },
+    {
+      "id": 101,
+      "group": "Field",
+      "op": "deposit",
+      "inputs": 0,
+      "about": "Expanding spots left by falling. Amount 1 for wet rings, 0 for filled erasures. Use as a mask or emitter."
+    },
+    {
+      "id": 102,
+      "group": "Material",
+      "op": "overprint",
+      "inputs": 2,
+      "about": "Two offset ink plates A and B on paper D. Overlap reveals pigment A. Angle and rate drift the registration. Scale sets dot pitch."
+    },
+    {
+      "id": 103,
+      "group": "Material",
+      "op": "paperRelief",
+      "inputs": 1,
+      "about": "Cut A into pigmented paper levels with parallax, occlusion and fibers. Angle controls light. Amount sets thickness."
+    },
+    {
+      "id": 104,
+      "group": "Mix",
+      "op": "weave",
+      "inputs": 2,
+      "about": "Alternate which strand passes above at crossings of bright lines in A and B. Four ink colors, edge shadows and bevels."
     }
   ],
   "settings": [
@@ -1157,14 +1199,15 @@
       "type": "float",
       "step": 1,
       "min": 0,
-      "max": 5,
+      "max": 6,
       "options": [
         "Pigment",
         "Speed",
         "Distance",
         "Painting",
         "Trail age",
-        "Density"
+        "Density",
+        "Live underlayer"
       ]
     },
     {
@@ -1191,11 +1234,12 @@
       "type": "float",
       "step": 1,
       "min": 0,
-      "max": 2,
+      "max": 3,
       "options": [
         "Studio",
         "Night",
-        "Painting"
+        "Painting",
+        "Live underlayer"
       ]
     },
     {
@@ -1418,14 +1462,15 @@
       "type": "float",
       "step": 1,
       "min": 0,
-      "max": 5,
+      "max": 6,
       "options": [
         "Pigment",
         "Speed",
         "Distance",
         "Painting",
         "Trail age",
-        "Density"
+        "Density",
+        "Live underlayer"
       ]
     },
     {
@@ -1654,14 +1699,15 @@
       "type": "float",
       "step": 1,
       "min": 0,
-      "max": 5,
+      "max": 6,
       "options": [
         "Pigment",
         "Speed",
         "Distance",
         "Painting",
         "Trail age",
-        "Density"
+        "Density",
+        "Live underlayer"
       ]
     },
     {
@@ -2201,6 +2247,318 @@
       "min": 0,
       "max": 1,
       "step": 0.01
+    },
+    {
+      "key": "kitFamily",
+      "label": "Structure",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "options": [
+        "Custom parts",
+        "Florist",
+        "Green tracery",
+        "Wild meadow",
+        "Gothic manor",
+        "Hillside port",
+        "Horology",
+        "Spectral glass",
+        "Mineralogy",
+        "Pelagic life",
+        "Folded flock",
+        "Celestial mechanics",
+        "Suspended textile"
+      ]
+    },
+    {
+      "key": "kitVariant",
+      "label": "Part selection",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "key": "kitSecond",
+      "label": "Second assembly",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "options": [
+        "None",
+        "Florist",
+        "Green tracery",
+        "Wild meadow",
+        "Gothic manor",
+        "Hillside port",
+        "Horology",
+        "Spectral glass",
+        "Mineralogy",
+        "Pelagic life",
+        "Folded flock",
+        "Celestial mechanics",
+        "Suspended textile"
+      ]
+    },
+    {
+      "key": "kitDetail",
+      "label": "Second selection",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "key": "kitCover",
+      "label": "Layout",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "options": [
+        "Composed",
+        "Full coverage"
+      ]
+    },
+    {
+      "key": "kitDensity",
+      "label": "Density",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0.2,
+      "max": 1.6,
+      "step": 0.01
+    },
+    {
+      "key": "kitScale",
+      "label": "Part size",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0.5,
+      "max": 1.6,
+      "step": 0.01
+    },
+    {
+      "key": "kitGrowth",
+      "label": "Growth",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitUnfold",
+      "label": "Reveal over time",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "options": [
+        "Off",
+        "Grow"
+      ]
+    },
+    {
+      "key": "kitWind",
+      "label": "Wind force",
+      "value": 0.65,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "key": "kitSpring",
+      "label": "Spring tension",
+      "value": 0.55,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitRig",
+      "label": "Joint motion",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "key": "kitDepth",
+      "label": "Relief fit",
+      "value": 0.5,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitFinish",
+      "label": "Material",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 7,
+      "step": 1,
+      "options": [
+        "Original",
+        "Porcelain",
+        "Brushed gold",
+        "Glass",
+        "Stone",
+        "Pearl",
+        "Wood",
+        "Satin"
+      ]
+    },
+    {
+      "key": "kitTint",
+      "label": "Palette transfer",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitArt",
+      "label": "Color from painting",
+      "value": 0.08,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitLight",
+      "label": "Key light",
+      "value": 1,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0.15,
+      "max": 2,
+      "step": 0.01
+    },
+    {
+      "key": "kitAngle",
+      "label": "Light angle",
+      "value": 130,
+      "group": "3D construction",
+      "type": "float",
+      "min": -180,
+      "max": 180,
+      "step": 1
+    },
+    {
+      "key": "kitShadow",
+      "label": "Shadows",
+      "value": 0.75,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitWeather",
+      "label": "Weather",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 7,
+      "step": 1,
+      "options": [
+        "Clear",
+        "Rain",
+        "Snow",
+        "Mist",
+        "Pollen",
+        "Plankton",
+        "Stars",
+        "Storm"
+      ]
+    },
+    {
+      "key": "kitAir",
+      "label": "Atmosphere",
+      "value": 0.55,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitBackdrop",
+      "label": "Painting visibility",
+      "value": 0.18,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "kitYaw",
+      "label": "Turn",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": -40,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "key": "kitWobble",
+      "label": "Precession",
+      "value": 0,
+      "group": "3D construction",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "artFeed",
+      "label": "Surface input",
+      "value": 0,
+      "group": "Projection",
+      "type": "float",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "options": [
+        "Painting",
+        "Live underlayer"
+      ]
     }
   ]
 }

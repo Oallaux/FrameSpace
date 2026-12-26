@@ -1,7 +1,7 @@
 {
   "catalog": {
     "format": "framespace.library.1",
-    "edition": 9,
+    "edition": 10,
     "studies": [
       {
         "id": "lantern-drift",
@@ -6392,8 +6392,805 @@
           "plate7": 2365.2,
           "plate8": 9242.2
         }
+      },
+      {
+        "id": "kit-01-garden",
+        "name": "Pressed summer",
+        "about": "Peonies, dahlias, poppies and coiling stems reconstruct the painting in relief.",
+        "tags": [
+          "3d",
+          "garden",
+          "mixed bouquet",
+          "peonies",
+          "dahlias",
+          "poppies",
+          "lilies",
+          "roses"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 26,
+        "colors": [
+          "#120e1b",
+          "#595f38",
+          "#f77a60",
+          "#fff0c9"
+        ],
+        "controls": {
+          "variation": 2449,
+          "paper": 0,
+          "kitFamily": 1,
+          "kitVariant": 0,
+          "kitBackdrop": 0.32,
+          "kitWeather": 4,
+          "kitDepth": 0.45,
+          "kitCover": 1,
+          "kitArt": 0.31,
+          "kitDensity": 1.12
+        }
+      },
+      {
+        "id": "kit-02-ivy",
+        "name": "Verdant script",
+        "about": "Climbing ivy takes its route from the drawing. Turn the wind up to test attachment.",
+        "tags": [
+          "3d",
+          "ivy",
+          "ferns",
+          "fronds",
+          "tendrils",
+          "vines"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 33,
+        "colors": [
+          "#071d1b",
+          "#3b6532",
+          "#a0b75a",
+          "#ffedd0"
+        ],
+        "controls": {
+          "variation": 2566,
+          "paper": 0,
+          "kitFamily": 2,
+          "kitVariant": 7,
+          "kitBackdrop": 0.61,
+          "kitWeather": 0,
+          "kitDepth": 0.45
+        }
+      },
+      {
+        "id": "kit-03-meadow",
+        "name": "Wind atlas",
+        "about": "A poppy meadow grows upright in a field of suspended pollen.",
+        "tags": [
+          "3d",
+          "meadow",
+          "poppy",
+          "wildflowers",
+          "grass",
+          "stalks",
+          "prairie"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 28,
+        "colors": [
+          "#122529",
+          "#496542",
+          "#f88149",
+          "#ffe5a6"
+        ],
+        "controls": {
+          "variation": 2683,
+          "paper": 0,
+          "kitFamily": 3,
+          "kitVariant": 3,
+          "kitBackdrop": 0.24,
+          "kitWeather": 4,
+          "kitDepth": 0.45,
+          "kitWind": 1.14
+        }
+      },
+      {
+        "id": "kit-04-manor",
+        "name": "Widow’s walk",
+        "about": "A crooked manor, bare trees and glowing lancets sit in drifting mist.",
+        "tags": [
+          "3d",
+          "manor",
+          "haunted",
+          "spooky",
+          "halloween",
+          "house",
+          "castle"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 35,
+        "colors": [
+          "#070a19",
+          "#193044",
+          "#557584",
+          "#ffc179"
+        ],
+        "controls": {
+          "variation": 2800,
+          "paper": 0,
+          "kitFamily": 4,
+          "kitVariant": 0,
+          "kitBackdrop": 0.1,
+          "kitWeather": 3,
+          "kitDepth": 0
+        }
+      },
+      {
+        "id": "kit-05-coast",
+        "name": "Salt terraces",
+        "about": "Aegean domes, shutters and parapets climb above the waterline.",
+        "tags": [
+          "3d",
+          "coast",
+          "domes",
+          "village",
+          "city",
+          "town",
+          "seaside"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 30,
+        "colors": [
+          "#10495f",
+          "#3290b7",
+          "#e49057",
+          "#fff4da"
+        ],
+        "controls": {
+          "variation": 2917,
+          "paper": 0,
+          "kitFamily": 5,
+          "kitVariant": 1,
+          "kitBackdrop": 0.22,
+          "kitWeather": 0,
+          "kitDepth": 0
+        }
+      },
+      {
+        "id": "kit-06-clockwork",
+        "name": "The regulator",
+        "about": "A geared brass movement drives a hanging pendulum below an enamel face.",
+        "tags": [
+          "3d",
+          "clockwork",
+          "pendulum",
+          "clock",
+          "gears",
+          "cogs",
+          "wheels"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 37,
+        "colors": [
+          "#120d17",
+          "#5c3122",
+          "#c78e48",
+          "#ffeac1"
+        ],
+        "controls": {
+          "variation": 3034,
+          "paper": 0,
+          "kitFamily": 6,
+          "kitVariant": 3,
+          "kitBackdrop": 0.13,
+          "kitWeather": 0,
+          "kitDepth": 0
+        }
+      },
+      {
+        "id": "kit-07-rainbow",
+        "name": "Light bent twice",
+        "about": "A full field of folded spectral glass winds through a twisted loop.",
+        "tags": [
+          "3d",
+          "rainbow",
+          "twisted ribbons",
+          "rainbows",
+          "spectrum",
+          "prisms",
+          "arches",
+          "pleats"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 32,
+        "colors": [
+          "#100e2c",
+          "#3e6efe",
+          "#ec4e60",
+          "#ffe58a"
+        ],
+        "controls": {
+          "variation": 3151,
+          "paper": 0,
+          "kitFamily": 7,
+          "kitVariant": 0,
+          "kitBackdrop": 0.15,
+          "kitWeather": 0,
+          "kitDepth": 0.45,
+          "kitCover": 1
+        }
+      },
+      {
+        "id": "kit-08-crystal",
+        "name": "Amethyst vault",
+        "about": "A banded geode wraps a cavity in a wreath of individually cut facets.",
+        "tags": [
+          "3d",
+          "crystal",
+          "amethyst",
+          "geode",
+          "quartz",
+          "cavern"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 27,
+        "colors": [
+          "#100925",
+          "#542588",
+          "#ba82ed",
+          "#fff6e8"
+        ],
+        "controls": {
+          "variation": 3268,
+          "paper": 0,
+          "kitFamily": 8,
+          "kitVariant": 0,
+          "kitBackdrop": 0.12,
+          "kitWeather": 0,
+          "kitDepth": 0.45
+        }
+      },
+      {
+        "id": "kit-09-reef",
+        "name": "Pelagic garden",
+        "about": "Jellyfish pulse above an antler reef. Follow the tentacles as the current turns.",
+        "tags": [
+          "3d",
+          "reef",
+          "coral and jellies",
+          "underwater",
+          "coral",
+          "jellyfish",
+          "jelly"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 34,
+        "colors": [
+          "#020c21",
+          "#063552",
+          "#31c5b2",
+          "#f7a38c"
+        ],
+        "controls": {
+          "variation": 3385,
+          "paper": 0,
+          "kitFamily": 9,
+          "kitVariant": 0,
+          "kitBackdrop": 0.15,
+          "kitWeather": 5,
+          "kitDepth": 0.45
+        }
+      },
+      {
+        "id": "kit-10-cranes",
+        "name": "Flight paths",
+        "about": "Separate folded paper birds flap along a curved score of gold threads.",
+        "tags": [
+          "3d",
+          "cranes",
+          "ivory flock",
+          "origami",
+          "paper",
+          "birds",
+          "flock"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 29,
+        "colors": [
+          "#240f1a",
+          "#863126",
+          "#e64429",
+          "#fff6d7"
+        ],
+        "controls": {
+          "variation": 3502,
+          "paper": 0,
+          "kitFamily": 10,
+          "kitVariant": 0,
+          "kitBackdrop": 0.23,
+          "kitWeather": 0,
+          "kitDepth": 0.45
+        }
+      },
+      {
+        "id": "kit-11-orrery",
+        "name": "The long year",
+        "about": "A brass armillary surrounds small planets turning at different rates.",
+        "tags": [
+          "3d",
+          "orrery",
+          "armillary",
+          "cosmos",
+          "universe",
+          "astronomy",
+          "astrolabe"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 36,
+        "colors": [
+          "#03081a",
+          "#1f355a",
+          "#cc9056",
+          "#ffe5ae"
+        ],
+        "controls": {
+          "variation": 3619,
+          "paper": 0,
+          "kitFamily": 11,
+          "kitVariant": 0,
+          "kitBackdrop": 0.07,
+          "kitWeather": 6,
+          "kitDepth": 0
+        }
+      },
+      {
+        "id": "kit-12-fabric",
+        "name": "Proscenium",
+        "about": "Satin hangs in large folds. A gust works its way through the fabric.",
+        "tags": [
+          "3d",
+          "fabric",
+          "suspended silk",
+          "textile",
+          "silk",
+          "folds",
+          "cloth"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 31,
+        "colors": [
+          "#170e2e",
+          "#543856",
+          "#d68364",
+          "#f7dc97"
+        ],
+        "controls": {
+          "variation": 3736,
+          "paper": 0,
+          "kitFamily": 12,
+          "kitVariant": 0,
+          "kitBackdrop": 0.15,
+          "kitWeather": 0,
+          "kitDepth": 0.45,
+          "kitWind": 1.42
+        }
+      },
+      {
+        "id": "kit-13-garden",
+        "name": "Late peonies",
+        "about": "Ruffled flowers open in stages, picking up the original painting colors.",
+        "tags": [
+          "3d",
+          "garden",
+          "peony",
+          "peonies",
+          "dahlias",
+          "poppies",
+          "lilies",
+          "roses"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 26,
+        "colors": [
+          "#120e1b",
+          "#595f38",
+          "#f77a60",
+          "#fff0c9"
+        ],
+        "controls": {
+          "variation": 3853,
+          "paper": 0,
+          "kitFamily": 1,
+          "kitVariant": 1,
+          "kitBackdrop": 0.32,
+          "kitWeather": 4,
+          "kitDepth": 0.45,
+          "kitUnfold": 1,
+          "kitArt": 0.39
+        }
+      },
+      {
+        "id": "kit-14-ivy",
+        "name": "Fern study",
+        "about": "Divided fronds spread along the image edges after a rain shower.",
+        "tags": [
+          "3d",
+          "ivy",
+          "fern",
+          "ferns",
+          "fronds",
+          "tendrils",
+          "vines"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 33,
+        "colors": [
+          "#071d1b",
+          "#3b6532",
+          "#a0b75a",
+          "#ffedd0"
+        ],
+        "controls": {
+          "variation": 3970,
+          "paper": 0,
+          "kitFamily": 2,
+          "kitVariant": 8,
+          "kitBackdrop": 0.51,
+          "kitWeather": 1,
+          "kitDepth": 0.45
+        }
+      },
+      {
+        "id": "kit-15-meadow",
+        "name": "Porcelain field",
+        "about": "Glazed daisies nod on flexible stems in a slow flurry of snow.",
+        "tags": [
+          "3d",
+          "meadow",
+          "daisy",
+          "wildflowers",
+          "grass",
+          "stalks",
+          "prairie"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 28,
+        "colors": [
+          "#122529",
+          "#496542",
+          "#f88149",
+          "#ffe5a6"
+        ],
+        "controls": {
+          "variation": 4087,
+          "paper": 0,
+          "kitFamily": 3,
+          "kitVariant": 6,
+          "kitBackdrop": 0.24,
+          "kitWeather": 2,
+          "kitDepth": 0.45,
+          "kitFinish": 1
+        }
+      },
+      {
+        "id": "kit-16-manor",
+        "name": "Bell and briar",
+        "about": "A chapel rises in fog. Articulated ivy climbs across it in a second layer.",
+        "tags": [
+          "3d",
+          "manor",
+          "chapel",
+          "ivy",
+          "haunted",
+          "spooky",
+          "halloween",
+          "house",
+          "castle"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 35,
+        "colors": [
+          "#070a19",
+          "#193044",
+          "#557584",
+          "#ffc179"
+        ],
+        "controls": {
+          "variation": 4204,
+          "paper": 0,
+          "kitFamily": 4,
+          "kitVariant": 3,
+          "kitBackdrop": 0.1,
+          "kitWeather": 3,
+          "kitDepth": 0,
+          "kitSecond": 2,
+          "kitDetail": 7,
+          "kitDensity": 0.71
+        }
+      },
+      {
+        "id": "kit-17-coast",
+        "name": "The headland",
+        "about": "A lighthouse above a small harbor with roofs and rocking boats.",
+        "tags": [
+          "3d",
+          "coast",
+          "lighthouse and boats",
+          "village",
+          "city",
+          "town",
+          "seaside"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 30,
+        "colors": [
+          "#10495f",
+          "#3290b7",
+          "#e49057",
+          "#fff4da"
+        ],
+        "controls": {
+          "variation": 4321,
+          "paper": 0,
+          "kitFamily": 5,
+          "kitVariant": 2,
+          "kitBackdrop": 0.22,
+          "kitWeather": 0,
+          "kitDepth": 0,
+          "kitWind": 0.92
+        }
+      },
+      {
+        "id": "kit-18-clockwork",
+        "name": "Reef time",
+        "about": "An astronomical dial turns behind coral and polyp shelves under moving plankton.",
+        "tags": [
+          "3d",
+          "clockwork",
+          "astronomical dial",
+          "reef",
+          "clock",
+          "gears",
+          "cogs",
+          "wheels"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 37,
+        "colors": [
+          "#120d17",
+          "#5c3122",
+          "#c78e48",
+          "#ffeac1"
+        ],
+        "controls": {
+          "variation": 4438,
+          "paper": 0,
+          "kitFamily": 6,
+          "kitVariant": 2,
+          "kitBackdrop": 0.13,
+          "kitWeather": 5,
+          "kitDepth": 0,
+          "kitSecond": 9,
+          "kitDetail": 2
+        }
+      },
+      {
+        "id": "kit-19-rainbow",
+        "name": "Aperture",
+        "about": "A pleated fan divides white light into overlapping bands of color.",
+        "tags": [
+          "3d",
+          "rainbow",
+          "folded fans",
+          "rainbows",
+          "spectrum",
+          "prisms",
+          "arches",
+          "pleats"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 32,
+        "colors": [
+          "#100e2c",
+          "#3e6efe",
+          "#ec4e60",
+          "#ffe58a"
+        ],
+        "controls": {
+          "variation": 4555,
+          "paper": 0,
+          "kitFamily": 7,
+          "kitVariant": 2,
+          "kitBackdrop": 0.15,
+          "kitWeather": 0,
+          "kitDepth": 0.45,
+          "kitCover": 1
+        }
+      },
+      {
+        "id": "kit-20-crystal",
+        "name": "North face",
+        "about": "Ice quartz spires rise under a cold right-hand key light and falling snow.",
+        "tags": [
+          "3d",
+          "crystal",
+          "ice quartz",
+          "geode",
+          "amethyst",
+          "quartz",
+          "cavern"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 27,
+        "colors": [
+          "#100925",
+          "#542588",
+          "#ba82ed",
+          "#fff6e8"
+        ],
+        "controls": {
+          "variation": 4672,
+          "paper": 0,
+          "kitFamily": 8,
+          "kitVariant": 2,
+          "kitBackdrop": 0.12,
+          "kitWeather": 2,
+          "kitDepth": 0.45,
+          "kitAngle": 34,
+          "kitUnfold": 1
+        }
+      },
+      {
+        "id": "kit-21-reef",
+        "name": "In suspension",
+        "about": "Translucent bells and coiled tentacles hang in a deep underwater current.",
+        "tags": [
+          "3d",
+          "reef",
+          "jellyfish",
+          "underwater",
+          "coral",
+          "jelly"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 34,
+        "colors": [
+          "#020c21",
+          "#063552",
+          "#31c5b2",
+          "#f7a38c"
+        ],
+        "controls": {
+          "variation": 4789,
+          "paper": 0,
+          "kitFamily": 9,
+          "kitVariant": 1,
+          "kitBackdrop": 0.15,
+          "kitWeather": 5,
+          "kitDepth": 0.45,
+          "kitDensity": 0.84
+        }
+      },
+      {
+        "id": "kit-22-cranes",
+        "name": "Vermilion paper",
+        "about": "A red paper flock unfolds on separate hinges above cast shadows.",
+        "tags": [
+          "3d",
+          "cranes",
+          "vermilion flock",
+          "origami",
+          "paper",
+          "birds",
+          "flock"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 29,
+        "colors": [
+          "#240f1a",
+          "#863126",
+          "#e64429",
+          "#fff6d7"
+        ],
+        "controls": {
+          "variation": 4906,
+          "paper": 0,
+          "kitFamily": 10,
+          "kitVariant": 1,
+          "kitBackdrop": 0.23,
+          "kitWeather": 0,
+          "kitDepth": 0.45,
+          "kitShadow": 0.95,
+          "kitRig": 1.18
+        }
+      },
+      {
+        "id": "kit-23-orrery",
+        "name": "Moon crossing",
+        "about": "A gilded origami crane crosses a rotating cratered moon.",
+        "tags": [
+          "3d",
+          "orrery",
+          "lunar phases",
+          "cranes",
+          "cosmos",
+          "universe",
+          "astronomy",
+          "astrolabe"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 36,
+        "colors": [
+          "#03081a",
+          "#1f355a",
+          "#cc9056",
+          "#ffe5ae"
+        ],
+        "controls": {
+          "variation": 5023,
+          "paper": 0,
+          "kitFamily": 11,
+          "kitVariant": 1,
+          "kitBackdrop": 0.07,
+          "kitWeather": 6,
+          "kitDepth": 0,
+          "kitSecond": 10,
+          "kitDetail": 2
+        }
+      },
+      {
+        "id": "kit-24-fabric",
+        "name": "Gold selvedge",
+        "about": "Gold seams travel across a heavy indigo textile in a passing gust.",
+        "tags": [
+          "3d",
+          "fabric",
+          "gold and indigo",
+          "textile",
+          "silk",
+          "folds",
+          "cloth"
+        ],
+        "look": "gpt-foundry",
+        "base": "still",
+        "speed": 31,
+        "colors": [
+          "#170e2e",
+          "#543856",
+          "#d68364",
+          "#f7dc97"
+        ],
+        "controls": {
+          "variation": 5140,
+          "paper": 0,
+          "kitFamily": 12,
+          "kitVariant": 1,
+          "kitBackdrop": 0.15,
+          "kitWeather": 0,
+          "kitDepth": 0.45,
+          "kitWind": 1.32
+        }
       }
     ]
   },
-  "signature": "zmw7EdSIZt22bKf2YU5RqVyOTgssKmwioyEYx0RbTdI9pEjeL4yU18uy7QGPmNQq4J3ssPLbG0nOWRg4JCgqCA=="
+  "signature": "lEHjcLK9v3ADYWTIWMYMhi5t5YqgMpoTxDMuFTb6ZuScrLdbrslV0mXP0R4hjWZaXjlOdobjssCarpFGZFtiBA=="
 }

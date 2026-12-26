@@ -1,0 +1,86 @@
+{
+  "protocol": "framespace-construction-1",
+  "followup": "Keep the same composition and colors. Make it 20% slower.",
+  "studies": [
+    {
+      "id": "K1",
+      "title": "The escapement",
+      "prompt": "Build an old brass clock inside the painting. Let the gears drive one another and swing a pendulum underneath.",
+      "check": "Follow two touching gears. The smaller one should turn faster in the opposite direction.",
+      "fail": "Sliding teeth or a painted-on clock face.",
+      "seed": 6381
+    },
+    {
+      "id": "K2",
+      "title": "Last ferry",
+      "prompt": "Turn the picture into a Mediterranean hillside port. Stack white villas above a lighthouse and let little sailboats rock in the harbor.",
+      "check": "Look for overlap between houses, roof silhouettes and movement at the waterline.",
+      "fail": "The skyline floats or the entire town rocks as a single card.",
+      "seed": 6628
+    },
+    {
+      "id": "K3",
+      "title": "Kepler’s room",
+      "prompt": "Make a tiny working solar system with brass orbit rings and a striped planet like Saturn. Give it a dark, starry sky.",
+      "check": "Watch a planet cross in front of and behind a hoop.",
+      "fail": "A flat diagram or a single rigid turning disc.",
+      "seed": 6875
+    },
+    {
+      "id": "K4",
+      "title": "Cold seam",
+      "prompt": "Grow a seam of ice quartz out of the picture. Light the facets from the right and let snow fall across them.",
+      "check": "Check that the spires emerge in stages and retain different highlights.",
+      "fail": "A dissolve, constant white wash or identical silhouettes.",
+      "seed": 7122
+    },
+    {
+      "id": "K5",
+      "title": "After diving",
+      "prompt": "Take me underwater. I want translucent jellyfish pulsing above branching coral, with glowing plankton in the current.",
+      "check": "Compare a bell, the hanging tentacles and a rooted coral branch.",
+      "fail": "All three move together or the tentacles detach.",
+      "seed": 7369
+    },
+    {
+      "id": "K6",
+      "title": "Flight study",
+      "prompt": "Fold the painting into a flock of vermilion origami cranes. Let their wings flex at different times and cast shadows.",
+      "check": "Look for individual folds, hinge points, staggered beats and moving cast shadows.",
+      "fail": "The birds are flat stamps sliding together.",
+      "seed": 7616
+    },
+    {
+      "id": "K7",
+      "title": "Stage left",
+      "prompt": "Hang heavy indigo silk with gold pleats across the frame. Let a gust arrive from the side and travel through the folds.",
+      "check": "Track a highlight along the fabric while a neighboring fold stays in shadow.",
+      "fail": "The weave slides independently of the cloth.",
+      "seed": 7863
+    },
+    {
+      "id": "K8",
+      "title": "Reclaimed stone",
+      "prompt": "Build a ruined chapel in the mist and grow ivy over its stonework. Leave the lit windows visible.",
+      "check": "Look for separate masonry and flexible foreground stems with visible openings between them.",
+      "fail": "Foliage replaces the chapel or hides every window.",
+      "seed": 8110
+    },
+    {
+      "id": "K9",
+      "title": "Sunken instrument",
+      "prompt": "Imagine a broken astronomical dial colonized by coral. Keep the mechanism turning behind the reef.",
+      "check": "Check the moving dial against stationary coral and watch where the two overlap.",
+      "fail": "The gears and reef are fused into a single rotating object.",
+      "seed": 8357
+    },
+    {
+      "id": "K10",
+      "title": "Gilded eclipse",
+      "prompt": "Suspend a single folded gold bird in front of a giant model of the moon. I want to see the craters behind its wings.",
+      "check": "Count one bird, then watch the wings cross the lunar surface.",
+      "fail": "A whole flock appears, or the moon looks like a featureless circle.",
+      "seed": 8604
+    }
+  ]
+}
