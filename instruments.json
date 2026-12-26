@@ -1,5 +1,5 @@
 {
-  "studio": "3.11",
+  "studio": "3.12",
   "look": "gpt-foundry",
   "maxSteps": 16,
   "graph": [
@@ -521,6 +521,202 @@
       "op": "liquid3",
       "inputs": 0,
       "about": "Free surface. Use liquidOptics 2 for overhead Tidal FLIP surf with tension, sheet retention, foam, spray and mapped relief. Use 1 for Cinematic with 256 to 32768 liquid samples. Both allow 1 to 8 moving rigid or elastic shells. Classic CPU up to 6144. Finish with subtle bloom."
+    },
+    {
+      "id": 71,
+      "group": "Field",
+      "op": "lentils",
+      "inputs": 0,
+      "about": "Rounded liquid glass lenses. Larger amounts swell and join the moving droplets. Use as the height input to spectrum, film or chrome2."
+    },
+    {
+      "id": 72,
+      "group": "Field",
+      "op": "flutes",
+      "inputs": 0,
+      "about": "Parallel lenticular glass ribs with gently bowed axes. Angle turns the pane, scale widens the reeding and amount increases its crown."
+    },
+    {
+      "id": 73,
+      "group": "Field",
+      "op": "bevels",
+      "inputs": 0,
+      "about": "Cut crystal with irregular polygonal tables and sloping facets. Amount widens the bevel. Use as the height of stained or cut glass."
+    },
+    {
+      "id": 74,
+      "group": "Field",
+      "op": "satin",
+      "inputs": 0,
+      "about": "Wide flowing silk ribbons and narrower rolled hems. Amount tightens the folds. A height field for iridescent fabric or liquid metal."
+    },
+    {
+      "id": 75,
+      "group": "Material",
+      "op": "spectrum",
+      "inputs": 2,
+      "about": "Refract image A through height B. Dispersion separates the rainbow bands in prismatic glass. Amount zero gives clear glass, angle turns the light."
+    },
+    {
+      "id": 76,
+      "group": "Material",
+      "op": "film",
+      "inputs": 1,
+      "about": "Pearlescent thin-film interference on height A. Amount controls iridescent color independently of the shape. Scale changes optical thickness."
+    },
+    {
+      "id": 77,
+      "group": "Material",
+      "op": "spectralight",
+      "inputs": 1,
+      "about": "Project focused rainbow caustics from height A onto a dark stage. Amount controls light power, scale sets focus and angle turns the slit."
+    },
+    {
+      "id": 78,
+      "group": "Material",
+      "op": "chrome2",
+      "inputs": 1,
+      "about": "Polished liquid metal on height A. Dark reflected flags and softbox strips travel over the relief. Amount blends from A to mirror chrome."
+    },
+    {
+      "id": 79,
+      "group": "Field",
+      "op": "polygons",
+      "inputs": 0,
+      "about": "A floating mobile of circles, triangles, rules and rectangles. Amount sets the size of its weights."
+    },
+    {
+      "id": 80,
+      "group": "Field",
+      "op": "arches",
+      "inputs": 0,
+      "about": "Modernist tiles with nested arches, quarter circles and rising discs. Amount thickens the arches."
+    },
+    {
+      "id": 81,
+      "group": "Field",
+      "op": "isometric",
+      "inputs": 0,
+      "about": "An impossible isometric staircase of nested, folding cubes. Amount opens the inner wells."
+    },
+    {
+      "id": 82,
+      "group": "Field",
+      "op": "truchet",
+      "inputs": 0,
+      "about": "Interlocking curved paths with striped inlays. Amount sets ribbon width."
+    },
+    {
+      "id": 83,
+      "group": "Field",
+      "op": "mandala",
+      "inputs": 0,
+      "about": "A stained glass rose window of turning lancets, roundels and tracery. Amount chooses 8 to 16 spokes in pairs."
+    },
+    {
+      "id": 84,
+      "group": "Field",
+      "op": "moire",
+      "inputs": 0,
+      "about": "Two fine warped line screens form rolling interference bands. Amount sets the screen frequency."
+    },
+    {
+      "id": 85,
+      "group": "Field",
+      "op": "guilloche",
+      "inputs": 0,
+      "about": "Engraved banknote rosette with two counterturning families of fine curves. Amount sets the line count."
+    },
+    {
+      "id": 86,
+      "group": "Field",
+      "op": "facets2",
+      "inputs": 0,
+      "about": "A folded triangular paper plane lit by a moving key. Amount sets the steepness of the facets."
+    },
+    {
+      "id": 87,
+      "group": "Field",
+      "op": "halftone",
+      "inputs": 0,
+      "about": "Kinetic offset print with three angled screens of variable dots. Amount sets ink coverage."
+    },
+    {
+      "id": 88,
+      "group": "Field",
+      "op": "stratum",
+      "inputs": 0,
+      "about": "Nested topographic paper cuts with bevels and short shadows. Amount sets the number of layers."
+    },
+    {
+      "id": 89,
+      "group": "Field",
+      "op": "checkers",
+      "inputs": 0,
+      "about": "A checkerboard draped over rolling folds in perspective. Amount sets the drape."
+    },
+    {
+      "id": 90,
+      "group": "Field",
+      "op": "confetti2",
+      "inputs": 0,
+      "about": "A cut paper collage of drifting colored crescents, petals and strips. Amount sets the size of the pieces."
+    },
+    {
+      "id": 91,
+      "group": "Field",
+      "op": "aurora2",
+      "inputs": 0,
+      "about": "Layered luminous curtains in a dark sky. Amount reveals the brighter ray striations."
+    },
+    {
+      "id": 92,
+      "group": "Field",
+      "op": "marbling",
+      "inputs": 0,
+      "about": "A bath of suspended colors. Large, coherent agate veins fold over time. Amount tightens the ribbons."
+    },
+    {
+      "id": 93,
+      "group": "Field",
+      "op": "blossom2",
+      "inputs": 0,
+      "about": "Translucent overlapping petals unfurl around an offset center. Amount controls radial spread."
+    },
+    {
+      "id": 94,
+      "group": "Field",
+      "op": "ribbon2",
+      "inputs": 0,
+      "about": "A loose weave of gradient ribbons with occlusion, highlights and trackable overpasses. Amount controls width."
+    },
+    {
+      "id": 95,
+      "group": "Material",
+      "op": "print2",
+      "inputs": 1,
+      "about": "Misregistered two-ink risograph print of A on paper. Amount widens the offset between plates."
+    },
+    {
+      "id": 96,
+      "group": "Material",
+      "op": "mosaic2",
+      "inputs": 1,
+      "about": "Stained glass from A. Draw a lead seam at each irregular pane boundary and move highlights inside. Amount sets seam width."
+    },
+    {
+      "id": 97,
+      "group": "Transform",
+      "op": "signal2",
+      "inputs": 1,
+      "about": "Analog video interference on A. Moving bands displace RGB channels in opposite directions. Amount sets amplitude."
+    },
+    {
+      "id": 98,
+      "group": "Material",
+      "op": "wash2",
+      "inputs": 1,
+      "about": "Build pale watercolor from A with brush diffusion, a darker drying edge and paper tooth. Amount controls bleed."
     }
   ],
   "settings": [

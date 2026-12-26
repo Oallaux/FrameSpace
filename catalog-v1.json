@@ -1,7 +1,7 @@
 {
   "catalog": {
     "format": "framespace.library.1",
-    "edition": 8,
+    "edition": 9,
     "studies": [
       {
         "id": "lantern-drift",
@@ -5255,8 +5255,1145 @@
           "fieldDrag": 0.51,
           "fieldDiffusion": 0.03
         }
+      },
+      {
+        "id": "plane-opal",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Opal Current",
+        "about": "Rounded lenses separate a moving pool of light into bands of spectral color. Watch a bright rim cross a dark hollow.",
+        "tags": [
+          "glass",
+          "rainbow",
+          "dispersion",
+          "liquid",
+          "lens",
+          "refract",
+          "caustic"
+        ],
+        "colors": [
+          "#060818",
+          "#203b95",
+          "#6ee8db",
+          "#fff4da"
+        ],
+        "speed": 36,
+        "controls": {
+          "paper": 0,
+          "variation": 147,
+          "surfaceGrain": 0.19,
+          "plate0": 1.1,
+          "plate1": 35853,
+          "plate2": 9243.4,
+          "plate3": 26221.5,
+          "plate4": 41482.5,
+          "plate5": 9244.2,
+          "plate6": 27885.9,
+          "plate7": 49674.8,
+          "plate8": 7656,
+          "plate9": 23.4,
+          "plate10": 4362,
+          "plate11": 9242.2
+        }
+      },
+      {
+        "id": "plane-reeds",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Reeded Sun",
+        "about": "Upright flutes shear a field of warm color. Long ribbons pass behind the ribs.",
+        "tags": [
+          "fluted",
+          "glass",
+          "ribs",
+          "refract",
+          "prism",
+          "silk"
+        ],
+        "colors": [
+          "#191123",
+          "#b63143",
+          "#f49b22",
+          "#ffe7b5"
+        ],
+        "speed": 29,
+        "controls": {
+          "paper": 0,
+          "variation": 832,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.8,
+          "plate1": 41486,
+          "plate2": 10828.4,
+          "plate3": 26221.6,
+          "plate4": 42507.2,
+          "plate5": 9549.5,
+          "plate6": 27885.9,
+          "plate7": 39434.8,
+          "plate8": 11547.2,
+          "plate9": 23.4,
+          "plate10": 1187.6,
+          "plate11": 9242.2
+        }
+      },
+      {
+        "id": "plane-pools",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Petrol Pools",
+        "about": "An oil film rolls over dark rounded pools. Follow the hue as it leaves the brightest edge.",
+        "tags": [
+          "bubble",
+          "thin",
+          "film",
+          "iridescence",
+          "soap",
+          "rainbow"
+        ],
+        "colors": [
+          "#0d0628",
+          "#662197",
+          "#f25d9c",
+          "#fff4cb"
+        ],
+        "speed": 28,
+        "controls": {
+          "paper": 0,
+          "variation": 78,
+          "surfaceGrain": 0.19,
+          "plate0": 26221.5,
+          "plate1": 46088.9,
+          "plate2": 9243.4,
+          "plate3": 26247.6,
+          "plate4": 46604.1,
+          "plate5": 10983.5,
+          "plate6": 17,
+          "plate7": 2365.2,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-lapidary",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Lapidary",
+        "about": "A cut crystal breaks the night sky into small windows, each catching a different color.",
+        "tags": [
+          "jewel",
+          "faceted",
+          "gemstone",
+          "glass",
+          "crystal",
+          "prisms"
+        ],
+        "colors": [
+          "#080d27",
+          "#1c4cba",
+          "#76cafa",
+          "#fffae0"
+        ],
+        "speed": 37,
+        "controls": {
+          "paper": 0,
+          "variation": 123,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.5,
+          "plate1": 46092,
+          "plate2": 9806,
+          "plate3": 26221.7,
+          "plate4": 38926.6,
+          "plate5": 8014,
+          "plate6": 27885.9,
+          "plate7": 47626.8,
+          "plate8": 7041.6,
+          "plate9": 23.4,
+          "plate10": 2365.2,
+          "plate11": 9242.2
+        }
+      },
+      {
+        "id": "plane-noil",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Mother of Pearl",
+        "about": "A fine interference color travels along broad folds of nacre.",
+        "tags": [
+          "silk",
+          "satin",
+          "iridescent",
+          "film",
+          "nacre",
+          "pearl",
+          "fabric"
+        ],
+        "colors": [
+          "#02171b",
+          "#006862",
+          "#83e8b6",
+          "#f9ebc1"
+        ],
+        "speed": 33,
+        "controls": {
+          "paper": 0,
+          "variation": 92,
+          "surfaceGrain": 0.19,
+          "plate0": 26221.8,
+          "plate1": 38922,
+          "plate2": 7808.1,
+          "plate3": 26247.6,
+          "plate4": 47627.4,
+          "plate5": 10370,
+          "plate6": 17,
+          "plate7": 2365.2,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-slit",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Spectral Slit",
+        "about": "A single slit of light breaks into colored caustics on a black ground.",
+        "tags": [
+          "rainbow",
+          "dark",
+          "caustic",
+          "light",
+          "spectrum",
+          "glass"
+        ],
+        "colors": [
+          "#050611",
+          "#212133",
+          "#c7c2bd",
+          "#fffdf0"
+        ],
+        "speed": 31,
+        "controls": {
+          "paper": 0,
+          "variation": 133,
+          "surfaceGrain": 0.19,
+          "plate0": 26221.8,
+          "plate1": 47113.5,
+          "plate2": 10932.7,
+          "plate3": 26247.7,
+          "plate4": 48652.1,
+          "plate5": 10984.1,
+          "plate6": 17,
+          "plate7": 5642,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-chrome",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Mercury Bend",
+        "about": "Soft white studio lights move over polished dark metal.",
+        "tags": [
+          "metal",
+          "chrome",
+          "mirror",
+          "silver",
+          "liquid",
+          "mercury"
+        ],
+        "colors": [
+          "#050611",
+          "#212133",
+          "#c7c2bd",
+          "#fffdf0"
+        ],
+        "speed": 29,
+        "controls": {
+          "paper": 0,
+          "variation": 677,
+          "surfaceGrain": 0.19,
+          "plate0": 26221.5,
+          "plate1": 37901.2,
+          "plate2": 9243.4,
+          "plate3": 26247.8,
+          "plate4": 51210.8,
+          "plate5": 7552.7,
+          "plate6": 17,
+          "plate7": 2365.2,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-glacier",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Blue Vitreous",
+        "about": "A prismatic window faces a moving bank of fine blue linework.",
+        "tags": [
+          "glass",
+          "geometry",
+          "facets",
+          "line",
+          "prism",
+          "moire"
+        ],
+        "colors": [
+          "#060818",
+          "#203b95",
+          "#6ee8db",
+          "#fff4da"
+        ],
+        "speed": 32,
+        "controls": {
+          "paper": 0,
+          "variation": 63,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.8,
+          "plate1": 26125.2,
+          "plate2": 8318.5,
+          "plate3": 26221.6,
+          "plate4": 44048.3,
+          "plate5": 10878.9,
+          "plate6": 27885.9,
+          "plate7": 44554.8,
+          "plate8": 11188.8,
+          "plate9": 23.4,
+          "plate10": 1187.6,
+          "plate11": 9242.2
+        }
+      },
+      {
+        "id": "plane-balance",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Counterweight",
+        "about": "A circle and a triangle balance on a moving axis. Accents of ochre punctuate the quiet.",
+        "tags": [
+          "geometric",
+          "shapes",
+          "circles",
+          "triangles",
+          "mobile",
+          "abstract",
+          "bauhaus"
+        ],
+        "colors": [
+          "#191820",
+          "#b63e32",
+          "#e5a638",
+          "#fff0ce"
+        ],
+        "speed": 35,
+        "controls": {
+          "paper": 0,
+          "variation": 578,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.3,
+          "plate1": 34314,
+          "plate2": 8886.3,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-portico",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Portico",
+        "about": "Modernist tiles of ochre, lacquer red and indigo. Discs climb through nested arches.",
+        "tags": [
+          "geometric",
+          "modernist",
+          "bauhaus",
+          "circles",
+          "arches",
+          "tiles"
+        ],
+        "colors": [
+          "#122236",
+          "#db4037",
+          "#ebab39",
+          "#fff1da"
+        ],
+        "speed": 33,
+        "controls": {
+          "paper": 0,
+          "variation": 478,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.4,
+          "plate1": 39947.8,
+          "plate2": 9244.1,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-stairs",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Impossible Steps",
+        "about": "Folding steps open onto colored wells. Follow a single edge from one cube to the next.",
+        "tags": [
+          "geometric",
+          "isometric",
+          "impossible",
+          "architecture",
+          "cubes",
+          "optical"
+        ],
+        "colors": [
+          "#0b112b",
+          "#235dae",
+          "#e8814e",
+          "#f5e0a8"
+        ],
+        "speed": 40,
+        "controls": {
+          "paper": 0,
+          "variation": 84,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.5,
+          "plate1": 41484.5,
+          "plate2": 9242.4,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-junction",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Switchback",
+        "about": "An unbroken painted braid changes course as curved sections of tile turn.",
+        "tags": [
+          "tiles",
+          "paths",
+          "truchet",
+          "patterns",
+          "maze",
+          "paths",
+          "graphic"
+        ],
+        "colors": [
+          "#12272a",
+          "#00746d",
+          "#e05935",
+          "#f9e5bb"
+        ],
+        "speed": 34,
+        "controls": {
+          "paper": 0,
+          "variation": 591,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.6,
+          "plate1": 38410,
+          "plate2": 9753.8,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-rosette",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Rose Window",
+        "about": "A turning glass medallion with warm lancets and a narrow band of cool light.",
+        "tags": [
+          "mandala",
+          "geometry",
+          "symmetry",
+          "radial",
+          "stained",
+          "glass",
+          "window"
+        ],
+        "colors": [
+          "#070924",
+          "#17519b",
+          "#e04e29",
+          "#ffc366"
+        ],
+        "speed": 29,
+        "controls": {
+          "paper": 0,
+          "variation": 216,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.7,
+          "plate1": 36874,
+          "plate2": 9243.2,
+          "plate3": 10.6,
+          "plate4": 4259.6,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-creased",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Creased Light",
+        "about": "A key moves across folded planes of peach and cobalt.",
+        "tags": [
+          "geometric",
+          "facets",
+          "low",
+          "poly",
+          "origami",
+          "triangular",
+          "paper"
+        ],
+        "colors": [
+          "#130f36",
+          "#3443ae",
+          "#f08365",
+          "#fff8ce"
+        ],
+        "speed": 34,
+        "controls": {
+          "paper": 0,
+          "variation": 61,
+          "surfaceGrain": 0.19,
+          "plate0": 26223,
+          "plate1": 42508.7,
+          "plate2": 9807,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-aqueous",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Pool Tiles",
+        "about": "A dark checkerboard drapes itself over a slow swell.",
+        "tags": [
+          "perspective",
+          "checkers",
+          "checkerboard",
+          "pattern",
+          "distort",
+          "optical"
+        ],
+        "colors": [
+          "#050611",
+          "#212133",
+          "#c7c2bd",
+          "#fffdf0"
+        ],
+        "speed": 37,
+        "controls": {
+          "paper": 0,
+          "variation": 14,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.3,
+          "plate1": 47115.4,
+          "plate2": 9857.9,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-snips",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Paper Parade",
+        "about": "Drifting crescents and pieces of colored paper cross at different speeds.",
+        "tags": [
+          "paper",
+          "collage",
+          "geometric",
+          "cutout",
+          "confetti",
+          "shapes"
+        ],
+        "colors": [
+          "#103742",
+          "#ea4220",
+          "#ffa712",
+          "#eef1dd"
+        ],
+        "speed": 32,
+        "controls": {
+          "paper": 0,
+          "variation": 601,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.4,
+          "plate1": 38410,
+          "plate2": 9244.8,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-latitude",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Latitude Lines",
+        "about": "Two screens of fine linework pull apart into wavering bands.",
+        "tags": [
+          "moire",
+          "interference",
+          "op",
+          "art",
+          "lines",
+          "pattern"
+        ],
+        "colors": [
+          "#09062c",
+          "#2a40a0",
+          "#65e1bc",
+          "#f8efd1"
+        ],
+        "speed": 32,
+        "controls": {
+          "paper": 0,
+          "variation": 45,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.8,
+          "plate1": 36362,
+          "plate2": 8014.4,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-note",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Treasury",
+        "about": "Two families of fine loops turn against one another in a copper and jade engraving.",
+        "tags": [
+          "guilloche",
+          "spirograph",
+          "ornamental",
+          "engraving",
+          "fine",
+          "lines"
+        ],
+        "colors": [
+          "#071d24",
+          "#18b5ac",
+          "#e29045",
+          "#fff5cf"
+        ],
+        "speed": 29,
+        "controls": {
+          "paper": 0,
+          "variation": 121,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.9,
+          "plate1": 35337.8,
+          "plate2": 9242.3,
+          "plate3": 10.6,
+          "plate4": 1290,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-pop",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Dot Matrix",
+        "about": "A moving newsprint screen breaks patches of color into overlapping dots.",
+        "tags": [
+          "pop",
+          "print",
+          "halftone",
+          "dots",
+          "op",
+          "art"
+        ],
+        "colors": [
+          "#131032",
+          "#e23850",
+          "#14a5ab",
+          "#ffeabe"
+        ],
+        "speed": 39,
+        "controls": {
+          "paper": 0,
+          "variation": 317,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.1,
+          "plate1": 33802,
+          "plate2": 8630.2,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-overprint",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Two Impressions",
+        "about": "A two-ink print slips out of register along the edges of the moving shapes.",
+        "tags": [
+          "print",
+          "risograph",
+          "riso",
+          "geometric",
+          "ink",
+          "paper",
+          "shapes"
+        ],
+        "colors": [
+          "#161538",
+          "#d83845",
+          "#1d65bb",
+          "#ffecc4"
+        ],
+        "speed": 34,
+        "controls": {
+          "paper": 0,
+          "variation": 592,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.3,
+          "plate1": 41994,
+          "plate2": 10113.7,
+          "plate3": 26249.5,
+          "plate4": 47119.4,
+          "plate5": 8221.1,
+          "plate6": 17,
+          "plate7": 10,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-drift",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Channel Drift",
+        "about": "A tiled broadcast slides out of sync. A thin fringe of color follows the torn edges.",
+        "tags": [
+          "glitch",
+          "analog",
+          "tv",
+          "vhs",
+          "rgb",
+          "signal",
+          "scanlines"
+        ],
+        "colors": [
+          "#131635",
+          "#3253cc",
+          "#f05847",
+          "#fff1c5"
+        ],
+        "speed": 34,
+        "controls": {
+          "paper": 0,
+          "variation": 34,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.4,
+          "plate1": 44046.2,
+          "plate2": 9242.6,
+          "plate3": 26249.7,
+          "plate4": 43021.8,
+          "plate5": 9244.6,
+          "plate6": 17,
+          "plate7": 1034,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-marquetry",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Marquetry",
+        "about": "Soft light moves between irregular panes of leaded glass. The underlying silk twists slowly.",
+        "tags": [
+          "mosaic",
+          "stained",
+          "glass",
+          "tessellation",
+          "cells",
+          "leaded"
+        ],
+        "colors": [
+          "#050f25",
+          "#b31c41",
+          "#e6852f",
+          "#fffadc"
+        ],
+        "speed": 33,
+        "controls": {
+          "paper": 0,
+          "variation": 314,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.8,
+          "plate1": 49675,
+          "plate2": 11496.2,
+          "plate3": 26249.6,
+          "plate4": 26123,
+          "plate5": 8833.8,
+          "plate6": 17,
+          "plate7": 2365.2,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-waves",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Frequency Weave",
+        "about": "A curved grating meets a swirling second field. Their intersections open into dark pockets.",
+        "tags": [
+          "moire",
+          "lines",
+          "textile",
+          "optical",
+          "interference",
+          "mesh"
+        ],
+        "colors": [
+          "#14112e",
+          "#5649aa",
+          "#f25f98",
+          "#fbf1db"
+        ],
+        "speed": 31,
+        "controls": {
+          "paper": 0,
+          "variation": 222,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.8,
+          "plate1": 19472.4,
+          "plate2": 8576.6,
+          "plate3": 0.8,
+          "plate4": 44551.3,
+          "plate5": 13901.8,
+          "plate6": 418.9,
+          "plate7": 37386,
+          "plate8": 9246,
+          "plate9": 22.8,
+          "plate10": 27146,
+          "plate11": 9246,
+          "plate12": 29.8,
+          "plate13": 2365.2,
+          "plate14": 9242.2
+        }
+      },
+      {
+        "id": "plane-reedprint",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Glasshouse Print",
+        "about": "Glassy ridges run across a flat architectural grid. Colored arches stay visible behind the refraction.",
+        "tags": [
+          "geometric",
+          "architecture",
+          "rainbow",
+          "glass",
+          "pattern",
+          "tiles"
+        ],
+        "colors": [
+          "#0f1b37",
+          "#3460bf",
+          "#f65f24",
+          "#fcd979"
+        ],
+        "speed": 28,
+        "controls": {
+          "paper": 0,
+          "variation": 97,
+          "surfaceGrain": 0.19,
+          "plate0": 26222.4,
+          "plate1": 35853.5,
+          "plate2": 9243.4,
+          "plate3": 26221.6,
+          "plate4": 49165,
+          "plate5": 7552.9,
+          "plate6": 27885.9,
+          "plate7": 41994.8,
+          "plate8": 10625.6,
+          "plate9": 23.4,
+          "plate10": 2365.2,
+          "plate11": 9242.2
+        }
+      },
+      {
+        "id": "plane-sky",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Polar Curtains",
+        "about": "Fine vertical rays collect into broad green curtains above a dark horizon.",
+        "tags": [
+          "aurora",
+          "northern",
+          "lights",
+          "rays",
+          "sky",
+          "night"
+        ],
+        "colors": [
+          "#020916",
+          "#4c29a2",
+          "#21ffb3",
+          "#d6fff4"
+        ],
+        "speed": 35,
+        "controls": {
+          "paper": 0,
+          "variation": 61,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.5,
+          "plate1": 44042.2,
+          "plate2": 8577.8,
+          "plate3": 10.6,
+          "plate4": 8202,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-agate",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Floating Agate",
+        "about": "Narrow mineral veins twist through a colored bath.",
+        "tags": [
+          "marble",
+          "ink",
+          "suminagashi",
+          "marbling",
+          "agate",
+          "pigment"
+        ],
+        "colors": [
+          "#110a34",
+          "#314295",
+          "#e47552",
+          "#fff1b8"
+        ],
+        "speed": 26,
+        "controls": {
+          "paper": 0,
+          "variation": 377,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.6,
+          "plate1": 32268.7,
+          "plate2": 10523.2,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-corolla",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Corolla",
+        "about": "Warm petals expand from an eccentric heart. A narrow rim picks up the light between layers.",
+        "tags": [
+          "flower",
+          "petals",
+          "organic",
+          "botanical",
+          "bloom",
+          "rosette"
+        ],
+        "colors": [
+          "#170d22",
+          "#ac2148",
+          "#f78e6f",
+          "#ffe4af"
+        ],
+        "speed": 34,
+        "controls": {
+          "paper": 0,
+          "variation": 116,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.7,
+          "plate1": 42504.6,
+          "plate2": 9243.9,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-sash",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Interwoven",
+        "about": "Satin bands overlap in deep violet and coral. Their hems catch the light.",
+        "tags": [
+          "ribbon",
+          "weave",
+          "textile",
+          "silk",
+          "crossing",
+          "bands"
+        ],
+        "colors": [
+          "#090328",
+          "#6328bc",
+          "#f65846",
+          "#ffe8c4"
+        ],
+        "speed": 36,
+        "controls": {
+          "paper": 0,
+          "variation": 72,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.8,
+          "plate1": 46601.7,
+          "plate2": 10573.5,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-dunes",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Strata",
+        "about": "An archipelago of cut paper catches the side light. Fine shadows separate the layers.",
+        "tags": [
+          "topographic",
+          "contours",
+          "paper",
+          "strata",
+          "islands",
+          "layer"
+        ],
+        "colors": [
+          "#121027",
+          "#006986",
+          "#63ce9f",
+          "#fff4ce"
+        ],
+        "speed": 29,
+        "controls": {
+          "paper": 0,
+          "variation": 268,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.2,
+          "plate1": 44554,
+          "plate2": 9243.5,
+          "plate3": 10.6,
+          "plate4": 2365.2,
+          "plate5": 9242.2
+        }
+      },
+      {
+        "id": "plane-orchid",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Orchid Paper",
+        "about": "An iris of pigment spreads across rag paper. Look for dry edges within the wash.",
+        "tags": [
+          "watercolor",
+          "watercolour",
+          "bloom",
+          "ink",
+          "wash",
+          "flower",
+          "paper"
+        ],
+        "colors": [
+          "#170e30",
+          "#544696",
+          "#db6897",
+          "#fde8cb"
+        ],
+        "speed": 31,
+        "controls": {
+          "paper": 0,
+          "variation": 17,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.7,
+          "plate1": 43529.5,
+          "plate2": 9243.4,
+          "plate3": 26249.8,
+          "plate4": 48652.3,
+          "plate5": 9243.7,
+          "plate6": 17,
+          "plate7": 10,
+          "plate8": 9242.2
+        }
+      },
+      {
+        "id": "plane-porcelain",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Celadon Skin",
+        "about": "A narrow contour divides layers of translucent sea green. The light changes as the sheets fold.",
+        "tags": [
+          "porcelain",
+          "pearl",
+          "film",
+          "iridescent",
+          "contours",
+          "topographic"
+        ],
+        "colors": [
+          "#02171b",
+          "#006862",
+          "#83e8b6",
+          "#f9ebc1"
+        ],
+        "speed": 26,
+        "controls": {
+          "paper": 0,
+          "variation": 736,
+          "surfaceGrain": 0.19,
+          "plate0": 26223.2,
+          "plate1": 32781.4,
+          "plate2": 9242.1,
+          "plate3": 26247.6,
+          "plate4": 31752.3,
+          "plate5": 7758.1,
+          "plate6": 418.7,
+          "plate7": 33802,
+          "plate8": 9246,
+          "plate9": 23.4,
+          "plate10": 2365.2,
+          "plate11": 9242.2
+        }
+      },
+      {
+        "id": "plane-shantung",
+        "look": "gpt-foundry",
+        "base": "still",
+        "name": "Liquid Shantung",
+        "about": "A broad brushed ribbon of liquid copper moves through the darkness.",
+        "tags": [
+          "metallic",
+          "copper",
+          "chrome",
+          "textile",
+          "fabric",
+          "satin"
+        ],
+        "colors": [
+          "#150e1e",
+          "#69293b",
+          "#ef7444",
+          "#fff4d2"
+        ],
+        "speed": 34,
+        "controls": {
+          "paper": 0,
+          "variation": 176,
+          "surfaceGrain": 0.19,
+          "plate0": 26221.8,
+          "plate1": 46091.5,
+          "plate2": 10061.7,
+          "plate3": 26247.8,
+          "plate4": 49674,
+          "plate5": 10829.6,
+          "plate6": 17,
+          "plate7": 2365.2,
+          "plate8": 9242.2
+        }
       }
     ]
   },
-  "signature": "G+uQLdhINOa52mnm5xTTXiOlXKNSk59plWxSewWsuWhfh49ZsmvUMWK0STz1jRtr4GGN/BO2bJX0OxQz7CjFDA=="
+  "signature": "zmw7EdSIZt22bKf2YU5RqVyOTgssKmwioyEYx0RbTdI9pEjeL4yU18uy7QGPmNQq4J3ssPLbG0nOWRg4JCgqCA=="
 }

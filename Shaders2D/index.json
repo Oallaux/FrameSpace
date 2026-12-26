@@ -1,0 +1,3037 @@
+{
+  "edition": 9,
+  "studio": "3.12",
+  "materials": [
+    {
+      "id": 71,
+      "group": "Field",
+      "op": "lentils",
+      "inputs": 0,
+      "about": "Rounded liquid glass lenses. Larger amounts swell and join the moving droplets. Use as the height input to spectrum, film or chrome2.",
+      "aliases": [
+        "lenses",
+        "droplets",
+        "blobs",
+        "liquid glass",
+        "bubbles",
+        "lens",
+        "droplet",
+        "round glass",
+        "bubble"
+      ],
+      "glsl": "GLSL/lentils.frag",
+      "isf": "ISF/lentils.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 72,
+      "group": "Field",
+      "op": "flutes",
+      "inputs": 0,
+      "about": "Parallel lenticular glass ribs with gently bowed axes. Angle turns the pane, scale widens the reeding and amount increases its crown.",
+      "aliases": [
+        "ribbed",
+        "fluted",
+        "reeded",
+        "lenticular",
+        "flutes",
+        "ribs",
+        "ribbing",
+        "fluting"
+      ],
+      "glsl": "GLSL/flutes.frag",
+      "isf": "ISF/flutes.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 73,
+      "group": "Field",
+      "op": "bevels",
+      "inputs": 0,
+      "about": "Cut crystal with irregular polygonal tables and sloping facets. Amount widens the bevel. Use as the height of stained or cut glass.",
+      "aliases": [
+        "gem",
+        "cut glass",
+        "crystal",
+        "beveled",
+        "bevelled",
+        "bevels",
+        "faceted glass",
+        "cut crystal"
+      ],
+      "glsl": "GLSL/bevels.frag",
+      "isf": "ISF/bevels.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "group": "Field",
+      "op": "satin",
+      "inputs": 0,
+      "about": "Wide flowing silk ribbons and narrower rolled hems. Amount tightens the folds. A height field for iridescent fabric or liquid metal.",
+      "aliases": [
+        "silky glass",
+        "flowing glass",
+        "folds",
+        "satin",
+        "silk glass"
+      ],
+      "glsl": "GLSL/satin.frag",
+      "isf": "ISF/satin.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 75,
+      "group": "Material",
+      "op": "spectrum",
+      "inputs": 2,
+      "about": "Refract image A through height B. Dispersion separates the rainbow bands in prismatic glass. Amount zero gives clear glass, angle turns the light.",
+      "aliases": [
+        "rainbow",
+        "rainbows",
+        "dispersion",
+        "refract",
+        "refractive",
+        "refraction",
+        "prismatic",
+        "prism",
+        "prisms",
+        "dichroic",
+        "spectral glass"
+      ],
+      "glsl": "GLSL/spectrum.frag",
+      "isf": "ISF/spectrum.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsHeight": 1,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 76,
+      "group": "Material",
+      "op": "film",
+      "inputs": 1,
+      "about": "Pearlescent thin-film interference on height A. Amount controls iridescent color independently of the shape. Scale changes optical thickness.",
+      "aliases": [
+        "iridescent",
+        "iridescence",
+        "pearl",
+        "pearlescent",
+        "oil slick",
+        "thin film",
+        "soap film",
+        "nacre",
+        "opalescent",
+        "holographic"
+      ],
+      "glsl": "GLSL/film.frag",
+      "isf": "ISF/film.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsHeight": 1,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 77,
+      "group": "Material",
+      "op": "spectralight",
+      "inputs": 1,
+      "about": "Project focused rainbow caustics from height A onto a dark stage. Amount controls light power, scale sets focus and angle turns the slit.",
+      "aliases": [
+        "caustic",
+        "caustics",
+        "spectral light",
+        "light through a prism"
+      ],
+      "glsl": "GLSL/spectralight.frag",
+      "isf": "ISF/spectralight.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsHeight": 1,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 78,
+      "group": "Material",
+      "op": "chrome2",
+      "inputs": 1,
+      "about": "Polished liquid metal on height A. Dark reflected flags and softbox strips travel over the relief. Amount blends from A to mirror chrome.",
+      "aliases": [
+        "chrome",
+        "liquid metal",
+        "mirror finish",
+        "metallic",
+        "mercury",
+        "chrome2"
+      ],
+      "glsl": "GLSL/chrome2.frag",
+      "isf": "ISF/chrome2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsHeight": 1,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "group": "Field",
+      "op": "polygons",
+      "inputs": 0,
+      "about": "A floating mobile of circles, triangles, rules and rectangles. Amount sets the size of its weights.",
+      "aliases": [
+        "bauhaus",
+        "mobile",
+        "polygons",
+        "triangle",
+        "triangles",
+        "circles",
+        "rectangles",
+        "geometric shapes",
+        "abstract shapes",
+        "suprematist"
+      ],
+      "glsl": "GLSL/polygons.frag",
+      "isf": "ISF/polygons.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 80,
+      "group": "Field",
+      "op": "arches",
+      "inputs": 0,
+      "about": "Modernist tiles with nested arches, quarter circles and rising discs. Amount thickens the arches.",
+      "aliases": [
+        "arches",
+        "arcade",
+        "mid century",
+        "scallops",
+        "archways",
+        "architectural tiles"
+      ],
+      "glsl": "GLSL/arches.frag",
+      "isf": "ISF/arches.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 81,
+      "group": "Field",
+      "op": "isometric",
+      "inputs": 0,
+      "about": "An impossible isometric staircase of nested, folding cubes. Amount opens the inner wells.",
+      "aliases": [
+        "isometric",
+        "iso cubes",
+        "impossible staircase",
+        "cube tiles"
+      ],
+      "glsl": "GLSL/isometric.frag",
+      "isf": "ISF/isometric.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 82,
+      "group": "Field",
+      "op": "truchet",
+      "inputs": 0,
+      "about": "Interlocking curved paths with striped inlays. Amount sets ribbon width.",
+      "aliases": [
+        "truchet",
+        "interlocking",
+        "maze",
+        "labyrinth",
+        "connected tiles"
+      ],
+      "glsl": "GLSL/truchet.frag",
+      "isf": "ISF/truchet.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "group": "Field",
+      "op": "mandala",
+      "inputs": 0,
+      "about": "A stained glass rose window of turning lancets, roundels and tracery. Amount chooses 8 to 16 spokes in pairs.",
+      "aliases": [
+        "mandala",
+        "rosette",
+        "kaleidoscope",
+        "kaleidoscopic",
+        "radial symmetry",
+        "rose window"
+      ],
+      "glsl": "GLSL/mandala.frag",
+      "isf": "ISF/mandala.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "group": "Field",
+      "op": "moire",
+      "inputs": 0,
+      "about": "Two fine warped line screens form rolling interference bands. Amount sets the screen frequency.",
+      "aliases": [
+        "moire",
+        "interference",
+        "op art",
+        "grating",
+        "optical waves",
+        "interference lines"
+      ],
+      "glsl": "GLSL/moire.frag",
+      "isf": "ISF/moire.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 85,
+      "group": "Field",
+      "op": "guilloche",
+      "inputs": 0,
+      "about": "Engraved banknote rosette with two counterturning families of fine curves. Amount sets the line count.",
+      "aliases": [
+        "guilloche",
+        "engraved lines",
+        "banknote",
+        "spirograph",
+        "filigree",
+        "harmonograph"
+      ],
+      "glsl": "GLSL/guilloche.frag",
+      "isf": "ISF/guilloche.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 86,
+      "group": "Field",
+      "op": "facets2",
+      "inputs": 0,
+      "about": "A folded triangular paper plane lit by a moving key. Amount sets the steepness of the facets.",
+      "aliases": [
+        "low poly",
+        "facets",
+        "triangulated",
+        "tessellated triangles",
+        "crystalline planes"
+      ],
+      "glsl": "GLSL/facets2.frag",
+      "isf": "ISF/facets2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 87,
+      "group": "Field",
+      "op": "halftone",
+      "inputs": 0,
+      "about": "Kinetic offset print with three angled screens of variable dots. Amount sets ink coverage.",
+      "aliases": [
+        "halftone",
+        "halftones",
+        "half tone",
+        "dots",
+        "dot screen",
+        "pop art",
+        "newsprint"
+      ],
+      "glsl": "GLSL/halftone.frag",
+      "isf": "ISF/halftone.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 88,
+      "group": "Field",
+      "op": "stratum",
+      "inputs": 0,
+      "about": "Nested topographic paper cuts with bevels and short shadows. Amount sets the number of layers.",
+      "aliases": [
+        "contours",
+        "cut paper",
+        "topography",
+        "topographic",
+        "strata",
+        "contour map",
+        "paper cut"
+      ],
+      "glsl": "GLSL/stratum.frag",
+      "isf": "ISF/stratum.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 89,
+      "group": "Field",
+      "op": "checkers",
+      "inputs": 0,
+      "about": "A checkerboard draped over rolling folds in perspective. Amount sets the drape.",
+      "aliases": [
+        "checkered",
+        "checkerboard",
+        "checker",
+        "chessboard",
+        "chequered",
+        "checks",
+        "checkers"
+      ],
+      "glsl": "GLSL/checkers.frag",
+      "isf": "ISF/checkers.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 90,
+      "group": "Field",
+      "op": "confetti2",
+      "inputs": 0,
+      "about": "A cut paper collage of drifting colored crescents, petals and strips. Amount sets the size of the pieces.",
+      "aliases": [
+        "confetti",
+        "memphis",
+        "sprinkles",
+        "paper scraps"
+      ],
+      "glsl": "GLSL/confetti2.frag",
+      "isf": "ISF/confetti2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 91,
+      "group": "Field",
+      "op": "aurora2",
+      "inputs": 0,
+      "about": "Layered luminous curtains in a dark sky. Amount reveals the brighter ray striations.",
+      "aliases": [
+        "aurora",
+        "aurora borealis",
+        "northern lights",
+        "polar lights"
+      ],
+      "glsl": "GLSL/aurora2.frag",
+      "isf": "ISF/aurora2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 92,
+      "group": "Field",
+      "op": "marbling",
+      "inputs": 0,
+      "about": "A bath of suspended colors. Large, coherent agate veins fold over time. Amount tightens the ribbons.",
+      "aliases": [
+        "marbling",
+        "marbled",
+        "suminagashi",
+        "agate",
+        "marble ink",
+        "marble veins"
+      ],
+      "glsl": "GLSL/marbling.frag",
+      "isf": "ISF/marbling.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 93,
+      "group": "Field",
+      "op": "blossom2",
+      "inputs": 0,
+      "about": "Translucent overlapping petals unfurl around an offset center. Amount controls radial spread.",
+      "aliases": [
+        "blossom",
+        "botanical",
+        "flower",
+        "flowers",
+        "petals",
+        "petal"
+      ],
+      "glsl": "GLSL/blossom2.frag",
+      "isf": "ISF/blossom2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 94,
+      "group": "Field",
+      "op": "ribbon2",
+      "inputs": 0,
+      "about": "A loose weave of gradient ribbons with occlusion, highlights and trackable overpasses. Amount controls width.",
+      "aliases": [
+        "woven",
+        "textile",
+        "fabric",
+        "interwoven",
+        "ribbon weave",
+        "woven ribbons",
+        "woven silk"
+      ],
+      "glsl": "GLSL/ribbon2.frag",
+      "isf": "ISF/ribbon2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 95,
+      "group": "Material",
+      "op": "print2",
+      "inputs": 1,
+      "about": "Misregistered two-ink risograph print of A on paper. Amount widens the offset between plates.",
+      "aliases": [
+        "riso",
+        "risograph",
+        "overprint",
+        "screen print",
+        "screenprint",
+        "misregistration",
+        "two ink",
+        "duotone"
+      ],
+      "glsl": "GLSL/print2.frag",
+      "isf": "ISF/print2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 96,
+      "group": "Material",
+      "op": "mosaic2",
+      "inputs": 1,
+      "about": "Stained glass from A. Draw a lead seam at each irregular pane boundary and move highlights inside. Amount sets seam width.",
+      "aliases": [
+        "stained glass",
+        "mosaic",
+        "vitrail",
+        "leaded glass",
+        "mosaics",
+        "tesserae"
+      ],
+      "glsl": "GLSL/mosaic2.frag",
+      "isf": "ISF/mosaic2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 97,
+      "group": "Transform",
+      "op": "signal2",
+      "inputs": 1,
+      "about": "Analog video interference on A. Moving bands displace RGB channels in opposite directions. Amount sets amplitude.",
+      "aliases": [
+        "vhs",
+        "glitch",
+        "datamosh",
+        "scanlines",
+        "analog tv",
+        "rgb split",
+        "broadcast"
+      ],
+      "glsl": "GLSL/signal2.frag",
+      "isf": "ISF/signal2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "id": 98,
+      "group": "Material",
+      "op": "wash2",
+      "inputs": 1,
+      "about": "Build pale watercolor from A with brush diffusion, a darker drying edge and paper tooth. Amount controls bleed.",
+      "aliases": [
+        "watercolor",
+        "watercolour",
+        "water color",
+        "water colour",
+        "ink wash",
+        "pigment wash"
+      ],
+      "glsl": "GLSL/wash2.frag",
+      "isf": "ISF/wash2.fs",
+      "defaults": {
+        "fsScale": 1,
+        "fsAmount": 0.84,
+        "fsRate": 0.69,
+        "fsAngle": 0,
+        "fsVariation": 71,
+        "fsShadow": [
+          0.03529,
+          0.07451,
+          0.18431,
+          1
+        ],
+        "fsMid": [
+          0.14118,
+          0.27059,
+          0.67451,
+          1
+        ],
+        "fsLight": [
+          1,
+          0.45098,
+          0.32549,
+          1
+        ],
+        "fsPaper": [
+          1,
+          0.92941,
+          0.8,
+          1
+        ]
+      }
+    }
+  ],
+  "studies": [
+    {
+      "id": "plane-opal",
+      "name": "Opal Current",
+      "tags": [
+        "glass",
+        "rainbow",
+        "dispersion",
+        "liquid",
+        "lens",
+        "refract",
+        "caustic"
+      ],
+      "about": "Rounded lenses separate a moving pool of light into bands of spectral color. Watch a bright rim cross a dark hollow.",
+      "colors": [
+        "#060818",
+        "#203b95",
+        "#6ee8db",
+        "#fff4da"
+      ],
+      "speed": 36,
+      "variation": 147,
+      "steps": [
+        {
+          "op": "orbit",
+          "a": 0,
+          "b": 0,
+          "scale": 1.3,
+          "amount": 0.7,
+          "rate": 0.74,
+          "angle": 0
+        },
+        {
+          "op": "lentils",
+          "a": 0,
+          "b": 0,
+          "scale": 1.05,
+          "amount": 0.81,
+          "rate": 0.82,
+          "angle": 0
+        },
+        {
+          "op": "spectrum",
+          "a": 1,
+          "b": 2,
+          "scale": 1.08,
+          "amount": 0.97,
+          "rate": 0.72,
+          "angle": -31
+        },
+        {
+          "op": "bloom",
+          "a": 3,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.085,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "plane-reeds",
+      "name": "Reeded Sun",
+      "tags": [
+        "fluted",
+        "glass",
+        "ribs",
+        "refract",
+        "prism",
+        "silk"
+      ],
+      "about": "Upright flutes shear a field of warm color. Long ribbons pass behind the ribs.",
+      "colors": [
+        "#191123",
+        "#b63143",
+        "#f49b22",
+        "#ffe7b5"
+      ],
+      "speed": 29,
+      "variation": 832,
+      "steps": [
+        {
+          "op": "ribbon2",
+          "a": 0,
+          "b": 0,
+          "scale": 1.4,
+          "amount": 0.81,
+          "rate": 0.52,
+          "angle": 31
+        },
+        {
+          "op": "flutes",
+          "a": 0,
+          "b": 0,
+          "scale": 1.12,
+          "amount": 0.83,
+          "rate": 0.63,
+          "angle": 6
+        },
+        {
+          "op": "spectrum",
+          "a": 1,
+          "b": 2,
+          "scale": 1.08,
+          "amount": 0.77,
+          "rate": 0.72,
+          "angle": 45
+        },
+        {
+          "op": "bloom",
+          "a": 3,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.023,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "plane-pools",
+      "name": "Petrol Pools",
+      "tags": [
+        "bubble",
+        "thin",
+        "film",
+        "iridescence",
+        "soap",
+        "rainbow"
+      ],
+      "about": "An oil film rolls over dark rounded pools. Follow the hue as it leaves the brightest edge.",
+      "colors": [
+        "#0d0628",
+        "#662197",
+        "#f25d9c",
+        "#fff4cb"
+      ],
+      "speed": 28,
+      "variation": 78,
+      "steps": [
+        {
+          "op": "lentils",
+          "a": 0,
+          "b": 0,
+          "scale": 0.89,
+          "amount": 0.9,
+          "rate": 0.74,
+          "angle": 0
+        },
+        {
+          "op": "film",
+          "a": 1,
+          "b": 0,
+          "scale": 1.21,
+          "amount": 0.91,
+          "rate": 0.67,
+          "angle": 34
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "plane-lapidary",
+      "name": "Lapidary",
+      "tags": [
+        "jewel",
+        "faceted",
+        "gemstone",
+        "glass",
+        "crystal",
+        "prisms"
+      ],
+      "about": "A cut crystal breaks the night sky into small windows, each catching a different color.",
+      "colors": [
+        "#080d27",
+        "#1c4cba",
+        "#76cafa",
+        "#fffae0"
+      ],
+      "speed": 37,
+      "variation": 123,
+      "steps": [
+        {
+          "op": "aurora2",
+          "a": 0,
+          "b": 0,
+          "scale": 1.2,
+          "amount": 0.9,
+          "rate": 0.68,
+          "angle": 11
+        },
+        {
+          "op": "bevels",
+          "a": 0,
+          "b": 0,
+          "scale": 1.46,
+          "amount": 0.76,
+          "rate": 0.68,
+          "angle": -24
+        },
+        {
+          "op": "spectrum",
+          "a": 1,
+          "b": 2,
+          "scale": 1.08,
+          "amount": 0.93,
+          "rate": 0.72,
+          "angle": -43
+        },
+        {
+          "op": "bloom",
+          "a": 3,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        3,
+        0
+      ]
+    },
+    {
+      "id": "plane-noil",
+      "name": "Mother of Pearl",
+      "tags": [
+        "silk",
+        "satin",
+        "iridescent",
+        "film",
+        "nacre",
+        "pearl",
+        "fabric"
+      ],
+      "about": "A fine interference color travels along broad folds of nacre.",
+      "colors": [
+        "#02171b",
+        "#006862",
+        "#83e8b6",
+        "#f9ebc1"
+      ],
+      "speed": 33,
+      "variation": 92,
+      "steps": [
+        {
+          "op": "satin",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.76,
+          "rate": 0.57,
+          "angle": -28
+        },
+        {
+          "op": "film",
+          "a": 1,
+          "b": 0,
+          "scale": 1.14,
+          "amount": 0.93,
+          "rate": 0.76,
+          "angle": 22
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "plane-slit",
+      "name": "Spectral Slit",
+      "tags": [
+        "rainbow",
+        "dark",
+        "caustic",
+        "light",
+        "spectrum",
+        "glass"
+      ],
+      "about": "A single slit of light breaks into colored caustics on a black ground.",
+      "colors": [
+        "#050611",
+        "#212133",
+        "#c7c2bd",
+        "#fffdf0"
+      ],
+      "speed": 31,
+      "variation": 133,
+      "steps": [
+        {
+          "op": "satin",
+          "a": 0,
+          "b": 0,
+          "scale": 0.95,
+          "amount": 0.92,
+          "rate": 0.71,
+          "angle": 33
+        },
+        {
+          "op": "spectralight",
+          "a": 1,
+          "b": 0,
+          "scale": 1.21,
+          "amount": 0.95,
+          "rate": 0.73,
+          "angle": 34
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.11,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        5,
+        0
+      ]
+    },
+    {
+      "id": "plane-chrome",
+      "name": "Mercury Bend",
+      "tags": [
+        "metal",
+        "chrome",
+        "mirror",
+        "silver",
+        "liquid",
+        "mercury"
+      ],
+      "about": "Soft white studio lights move over polished dark metal.",
+      "colors": [
+        "#050611",
+        "#212133",
+        "#c7c2bd",
+        "#fffdf0"
+      ],
+      "speed": 29,
+      "variation": 677,
+      "steps": [
+        {
+          "op": "lentils",
+          "a": 0,
+          "b": 0,
+          "scale": 1.32,
+          "amount": 0.74,
+          "rate": 0.74,
+          "angle": 0
+        },
+        {
+          "op": "chrome2",
+          "a": 1,
+          "b": 0,
+          "scale": 1.08,
+          "amount": 1,
+          "rate": 0.63,
+          "angle": -33
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        6,
+        0
+      ]
+    },
+    {
+      "id": "plane-glacier",
+      "name": "Blue Vitreous",
+      "tags": [
+        "glass",
+        "geometry",
+        "facets",
+        "line",
+        "prism",
+        "moire"
+      ],
+      "about": "A prismatic window faces a moving bank of fine blue linework.",
+      "colors": [
+        "#060818",
+        "#203b95",
+        "#6ee8db",
+        "#fff4da"
+      ],
+      "speed": 32,
+      "variation": 63,
+      "steps": [
+        {
+          "op": "moire",
+          "a": 0,
+          "b": 0,
+          "scale": 1.32,
+          "amount": 0.51,
+          "rate": 0.41,
+          "angle": -18
+        },
+        {
+          "op": "flutes",
+          "a": 0,
+          "b": 0,
+          "scale": 1.63,
+          "amount": 0.86,
+          "rate": 0.45,
+          "angle": 32
+        },
+        {
+          "op": "spectrum",
+          "a": 1,
+          "b": 2,
+          "scale": 1.08,
+          "amount": 0.87,
+          "rate": 0.72,
+          "angle": 38
+        },
+        {
+          "op": "bloom",
+          "a": 3,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.023,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        7,
+        0
+      ]
+    },
+    {
+      "id": "plane-balance",
+      "name": "Counterweight",
+      "tags": [
+        "geometric",
+        "shapes",
+        "circles",
+        "triangles",
+        "mobile",
+        "abstract",
+        "bauhaus"
+      ],
+      "about": "A circle and a triangle balance on a moving axis. Accents of ochre punctuate the quiet.",
+      "colors": [
+        "#191820",
+        "#b63e32",
+        "#e5a638",
+        "#fff0ce"
+      ],
+      "speed": 35,
+      "variation": 578,
+      "steps": [
+        {
+          "op": "polygons",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.67,
+          "rate": 0.87,
+          "angle": -7
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "plane-portico",
+      "name": "Portico",
+      "tags": [
+        "geometric",
+        "modernist",
+        "bauhaus",
+        "circles",
+        "arches",
+        "tiles"
+      ],
+      "about": "Modernist tiles of ochre, lacquer red and indigo. Discs climb through nested arches.",
+      "colors": [
+        "#122236",
+        "#db4037",
+        "#ebab39",
+        "#fff1da"
+      ],
+      "speed": 33,
+      "variation": 478,
+      "steps": [
+        {
+          "op": "arches",
+          "a": 0,
+          "b": 0,
+          "scale": 1.18,
+          "amount": 0.78,
+          "rate": 0.81,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "plane-stairs",
+      "name": "Impossible Steps",
+      "tags": [
+        "geometric",
+        "isometric",
+        "impossible",
+        "architecture",
+        "cubes",
+        "optical"
+      ],
+      "about": "Folding steps open onto colored wells. Follow a single edge from one cube to the next.",
+      "colors": [
+        "#0b112b",
+        "#235dae",
+        "#e8814e",
+        "#f5e0a8"
+      ],
+      "speed": 40,
+      "variation": 84,
+      "steps": [
+        {
+          "op": "isometric",
+          "a": 0,
+          "b": 0,
+          "scale": 1.25,
+          "amount": 0.81,
+          "rate": 0.64,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "plane-junction",
+      "name": "Switchback",
+      "tags": [
+        "tiles",
+        "paths",
+        "truchet",
+        "patterns",
+        "maze",
+        "paths",
+        "graphic"
+      ],
+      "about": "An unbroken painted braid changes course as curved sections of tile turn.",
+      "colors": [
+        "#12272a",
+        "#00746d",
+        "#e05935",
+        "#f9e5bb"
+      ],
+      "speed": 34,
+      "variation": 591,
+      "steps": [
+        {
+          "op": "truchet",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.75,
+          "rate": 0.58,
+          "angle": 10
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "plane-rosette",
+      "name": "Rose Window",
+      "tags": [
+        "mandala",
+        "geometry",
+        "symmetry",
+        "radial",
+        "stained",
+        "glass",
+        "window"
+      ],
+      "about": "A turning glass medallion with warm lancets and a narrow band of cool light.",
+      "colors": [
+        "#070924",
+        "#17519b",
+        "#e04e29",
+        "#ffc366"
+      ],
+      "speed": 29,
+      "variation": 216,
+      "steps": [
+        {
+          "op": "mandala",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.72,
+          "rate": 0.72,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.083,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "plane-creased",
+      "name": "Creased Light",
+      "tags": [
+        "geometric",
+        "facets",
+        "low",
+        "poly",
+        "origami",
+        "triangular",
+        "paper"
+      ],
+      "about": "A key moves across folded planes of peach and cobalt.",
+      "colors": [
+        "#130f36",
+        "#3443ae",
+        "#f08365",
+        "#fff8ce"
+      ],
+      "speed": 34,
+      "variation": 61,
+      "steps": [
+        {
+          "op": "facets2",
+          "a": 0,
+          "b": 0,
+          "scale": 1.27,
+          "amount": 0.83,
+          "rate": 0.78,
+          "angle": 11
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "plane-aqueous",
+      "name": "Pool Tiles",
+      "tags": [
+        "perspective",
+        "checkers",
+        "checkerboard",
+        "pattern",
+        "distort",
+        "optical"
+      ],
+      "about": "A dark checkerboard drapes itself over a slow swell.",
+      "colors": [
+        "#050611",
+        "#212133",
+        "#c7c2bd",
+        "#fffdf0"
+      ],
+      "speed": 37,
+      "variation": 14,
+      "steps": [
+        {
+          "op": "checkers",
+          "a": 0,
+          "b": 0,
+          "scale": 1.14,
+          "amount": 0.92,
+          "rate": 0.75,
+          "angle": 12
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        6,
+        1
+      ]
+    },
+    {
+      "id": "plane-snips",
+      "name": "Paper Parade",
+      "tags": [
+        "paper",
+        "collage",
+        "geometric",
+        "cutout",
+        "confetti",
+        "shapes"
+      ],
+      "about": "Drifting crescents and pieces of colored paper cross at different speeds.",
+      "colors": [
+        "#103742",
+        "#ea4220",
+        "#ffa712",
+        "#eef1dd"
+      ],
+      "speed": 32,
+      "variation": 601,
+      "steps": [
+        {
+          "op": "confetti2",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.75,
+          "rate": 0.88,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        7,
+        1
+      ]
+    },
+    {
+      "id": "plane-latitude",
+      "name": "Latitude Lines",
+      "tags": [
+        "moire",
+        "interference",
+        "op",
+        "art",
+        "lines",
+        "pattern"
+      ],
+      "about": "Two screens of fine linework pull apart into wavering bands.",
+      "colors": [
+        "#09062c",
+        "#2a40a0",
+        "#65e1bc",
+        "#f8efd1"
+      ],
+      "speed": 32,
+      "variation": 45,
+      "steps": [
+        {
+          "op": "moire",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.71,
+          "rate": 0.72,
+          "angle": -24
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "plane-note",
+      "name": "Treasury",
+      "tags": [
+        "guilloche",
+        "spirograph",
+        "ornamental",
+        "engraving",
+        "fine",
+        "lines"
+      ],
+      "about": "Two families of fine loops turn against one another in a copper and jade engraving.",
+      "colors": [
+        "#071d24",
+        "#18b5ac",
+        "#e29045",
+        "#fff5cf"
+      ],
+      "speed": 29,
+      "variation": 121,
+      "steps": [
+        {
+          "op": "guilloche",
+          "a": 0,
+          "b": 0,
+          "scale": 0.98,
+          "amount": 0.69,
+          "rate": 0.63,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.025,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "plane-pop",
+      "name": "Dot Matrix",
+      "tags": [
+        "pop",
+        "print",
+        "halftone",
+        "dots",
+        "op",
+        "art"
+      ],
+      "about": "A moving newsprint screen breaks patches of color into overlapping dots.",
+      "colors": [
+        "#131032",
+        "#e23850",
+        "#14a5ab",
+        "#ffeabe"
+      ],
+      "speed": 39,
+      "variation": 317,
+      "steps": [
+        {
+          "op": "halftone",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.66,
+          "rate": 0.86,
+          "angle": -12
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "plane-overprint",
+      "name": "Two Impressions",
+      "tags": [
+        "print",
+        "risograph",
+        "riso",
+        "geometric",
+        "ink",
+        "paper",
+        "shapes"
+      ],
+      "about": "A two-ink print slips out of register along the edges of the moving shapes.",
+      "colors": [
+        "#161538",
+        "#d83845",
+        "#1d65bb",
+        "#ffecc4"
+      ],
+      "speed": 34,
+      "variation": 592,
+      "steps": [
+        {
+          "op": "polygons",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.82,
+          "rate": 0.73,
+          "angle": 17
+        },
+        {
+          "op": "print2",
+          "a": 1,
+          "b": 0,
+          "scale": 1.54,
+          "amount": 0.92,
+          "rate": 0.91,
+          "angle": -20
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "plane-drift",
+      "name": "Channel Drift",
+      "tags": [
+        "glitch",
+        "analog",
+        "tv",
+        "vhs",
+        "rgb",
+        "signal",
+        "scanlines"
+      ],
+      "about": "A tiled broadcast slides out of sync. A thin fringe of color follows the torn edges.",
+      "colors": [
+        "#131635",
+        "#3253cc",
+        "#f05847",
+        "#fff1c5"
+      ],
+      "speed": 34,
+      "variation": 34,
+      "steps": [
+        {
+          "op": "arches",
+          "a": 0,
+          "b": 0,
+          "scale": 1.42,
+          "amount": 0.86,
+          "rate": 0.66,
+          "angle": 0
+        },
+        {
+          "op": "signal2",
+          "a": 1,
+          "b": 0,
+          "scale": 1.38,
+          "amount": 0.84,
+          "rate": 0.86,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.02,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "plane-marquetry",
+      "name": "Marquetry",
+      "tags": [
+        "mosaic",
+        "stained",
+        "glass",
+        "tessellation",
+        "cells",
+        "leaded"
+      ],
+      "about": "Soft light moves between irregular panes of leaded glass. The underlying silk twists slowly.",
+      "colors": [
+        "#050f25",
+        "#b31c41",
+        "#e6852f",
+        "#fffadc"
+      ],
+      "speed": 33,
+      "variation": 314,
+      "steps": [
+        {
+          "op": "ribbon2",
+          "a": 0,
+          "b": 0,
+          "scale": 1.1,
+          "amount": 0.97,
+          "rate": 0.74,
+          "angle": 44
+        },
+        {
+          "op": "mosaic2",
+          "a": 1,
+          "b": 0,
+          "scale": 1.1,
+          "amount": 0.51,
+          "rate": 0.74,
+          "angle": -8
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "plane-waves",
+      "name": "Frequency Weave",
+      "tags": [
+        "moire",
+        "lines",
+        "textile",
+        "optical",
+        "interference",
+        "mesh"
+      ],
+      "about": "A curved grating meets a swirling second field. Their intersections open into dark pockets.",
+      "colors": [
+        "#14112e",
+        "#5649aa",
+        "#f25f98",
+        "#fbf1db"
+      ],
+      "speed": 31,
+      "variation": 222,
+      "steps": [
+        {
+          "op": "moire",
+          "a": 0,
+          "b": 0,
+          "scale": 1.64,
+          "amount": 0.38,
+          "rate": 0.62,
+          "angle": -13
+        },
+        {
+          "op": "swells",
+          "a": 0,
+          "b": 0,
+          "scale": 0.73,
+          "amount": 0.87,
+          "rate": 0.66,
+          "angle": 91
+        },
+        {
+          "op": "difference",
+          "a": 1,
+          "b": 2,
+          "scale": 1,
+          "amount": 0.73,
+          "rate": 1,
+          "angle": 0
+        },
+        {
+          "op": "dye",
+          "a": 3,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.53,
+          "rate": 1,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 4,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        6,
+        2
+      ]
+    },
+    {
+      "id": "plane-reedprint",
+      "name": "Glasshouse Print",
+      "tags": [
+        "geometric",
+        "architecture",
+        "rainbow",
+        "glass",
+        "pattern",
+        "tiles"
+      ],
+      "about": "Glassy ridges run across a flat architectural grid. Colored arches stay visible behind the refraction.",
+      "colors": [
+        "#0f1b37",
+        "#3460bf",
+        "#f65f24",
+        "#fcd979"
+      ],
+      "speed": 28,
+      "variation": 97,
+      "steps": [
+        {
+          "op": "arches",
+          "a": 0,
+          "b": 0,
+          "scale": 1.35,
+          "amount": 0.7,
+          "rate": 0.74,
+          "angle": 0
+        },
+        {
+          "op": "flutes",
+          "a": 0,
+          "b": 0,
+          "scale": 1.3,
+          "amount": 0.96,
+          "rate": 0.65,
+          "angle": -33
+        },
+        {
+          "op": "spectrum",
+          "a": 1,
+          "b": 2,
+          "scale": 1.08,
+          "amount": 0.82,
+          "rate": 0.72,
+          "angle": 27
+        },
+        {
+          "op": "bloom",
+          "a": 3,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        7,
+        2
+      ]
+    },
+    {
+      "id": "plane-sky",
+      "name": "Polar Curtains",
+      "tags": [
+        "aurora",
+        "northern",
+        "lights",
+        "rays",
+        "sky",
+        "night"
+      ],
+      "about": "Fine vertical rays collect into broad green curtains above a dark horizon.",
+      "colors": [
+        "#020916",
+        "#4c29a2",
+        "#21ffb3",
+        "#d6fff4"
+      ],
+      "speed": 35,
+      "variation": 61,
+      "steps": [
+        {
+          "op": "aurora2",
+          "a": 0,
+          "b": 0,
+          "scale": 1.02,
+          "amount": 0.86,
+          "rate": 0.74,
+          "angle": -13
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.16,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "plane-agate",
+      "name": "Floating Agate",
+      "tags": [
+        "marble",
+        "ink",
+        "suminagashi",
+        "marbling",
+        "agate",
+        "pigment"
+      ],
+      "about": "Narrow mineral veins twist through a colored bath.",
+      "colors": [
+        "#110a34",
+        "#314295",
+        "#e47552",
+        "#fff1b8"
+      ],
+      "speed": 26,
+      "variation": 377,
+      "steps": [
+        {
+          "op": "marbling",
+          "a": 0,
+          "b": 0,
+          "scale": 1.27,
+          "amount": 0.63,
+          "rate": 0.72,
+          "angle": 25
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "plane-corolla",
+      "name": "Corolla",
+      "tags": [
+        "flower",
+        "petals",
+        "organic",
+        "botanical",
+        "bloom",
+        "rosette"
+      ],
+      "about": "Warm petals expand from an eccentric heart. A narrow rim picks up the light between layers.",
+      "colors": [
+        "#170d22",
+        "#ac2148",
+        "#f78e6f",
+        "#ffe4af"
+      ],
+      "speed": 34,
+      "variation": 116,
+      "steps": [
+        {
+          "op": "blossom2",
+          "a": 0,
+          "b": 0,
+          "scale": 0.86,
+          "amount": 0.83,
+          "rate": 0.79,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "plane-sash",
+      "name": "Interwoven",
+      "tags": [
+        "ribbon",
+        "weave",
+        "textile",
+        "silk",
+        "crossing",
+        "bands"
+      ],
+      "about": "Satin bands overlap in deep violet and coral. Their hems catch the light.",
+      "colors": [
+        "#090328",
+        "#6328bc",
+        "#f65846",
+        "#ffe8c4"
+      ],
+      "speed": 36,
+      "variation": 72,
+      "steps": [
+        {
+          "op": "ribbon2",
+          "a": 0,
+          "b": 0,
+          "scale": 0.97,
+          "amount": 0.91,
+          "rate": 0.63,
+          "angle": 26
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "plane-dunes",
+      "name": "Strata",
+      "tags": [
+        "topographic",
+        "contours",
+        "paper",
+        "strata",
+        "islands",
+        "layer"
+      ],
+      "about": "An archipelago of cut paper catches the side light. Fine shadows separate the layers.",
+      "colors": [
+        "#121027",
+        "#006986",
+        "#63ce9f",
+        "#fff4ce"
+      ],
+      "speed": 29,
+      "variation": 268,
+      "steps": [
+        {
+          "op": "stratum",
+          "a": 0,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.87,
+          "rate": 0.75,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "plane-orchid",
+      "name": "Orchid Paper",
+      "tags": [
+        "watercolor",
+        "watercolour",
+        "bloom",
+        "ink",
+        "wash",
+        "flower",
+        "paper"
+      ],
+      "about": "An iris of pigment spreads across rag paper. Look for dry edges within the wash.",
+      "colors": [
+        "#170e30",
+        "#544696",
+        "#db6897",
+        "#fde8cb"
+      ],
+      "speed": 31,
+      "variation": 17,
+      "steps": [
+        {
+          "op": "blossom2",
+          "a": 0,
+          "b": 0,
+          "scale": 0.95,
+          "amount": 0.85,
+          "rate": 0.74,
+          "angle": 0
+        },
+        {
+          "op": "wash2",
+          "a": 1,
+          "b": 0,
+          "scale": 1.23,
+          "amount": 0.95,
+          "rate": 0.77,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        5,
+        3
+      ]
+    },
+    {
+      "id": "plane-porcelain",
+      "name": "Celadon Skin",
+      "tags": [
+        "porcelain",
+        "pearl",
+        "film",
+        "iridescent",
+        "contours",
+        "topographic"
+      ],
+      "about": "A narrow contour divides layers of translucent sea green. The light changes as the sheets fold.",
+      "colors": [
+        "#02171b",
+        "#006862",
+        "#83e8b6",
+        "#f9ebc1"
+      ],
+      "speed": 26,
+      "variation": 736,
+      "steps": [
+        {
+          "op": "stratum",
+          "a": 0,
+          "b": 0,
+          "scale": 1.34,
+          "amount": 0.64,
+          "rate": 0.61,
+          "angle": 0
+        },
+        {
+          "op": "film",
+          "a": 1,
+          "b": 0,
+          "scale": 0.83,
+          "amount": 0.62,
+          "rate": 0.69,
+          "angle": -29
+        },
+        {
+          "op": "cross",
+          "a": 1,
+          "b": 2,
+          "scale": 1,
+          "amount": 0.66,
+          "rate": 1,
+          "angle": 0
+        },
+        {
+          "op": "bloom",
+          "a": 3,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        6,
+        3
+      ]
+    },
+    {
+      "id": "plane-shantung",
+      "name": "Liquid Shantung",
+      "tags": [
+        "metallic",
+        "copper",
+        "chrome",
+        "textile",
+        "fabric",
+        "satin"
+      ],
+      "about": "A broad brushed ribbon of liquid copper moves through the darkness.",
+      "colors": [
+        "#150e1e",
+        "#69293b",
+        "#ef7444",
+        "#fff4d2"
+      ],
+      "speed": 34,
+      "variation": 176,
+      "steps": [
+        {
+          "op": "satin",
+          "a": 0,
+          "b": 0,
+          "scale": 1.15,
+          "amount": 0.9,
+          "rate": 0.65,
+          "angle": 16
+        },
+        {
+          "op": "chrome2",
+          "a": 1,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.97,
+          "rate": 0.64,
+          "angle": 31
+        },
+        {
+          "op": "bloom",
+          "a": 2,
+          "b": 0,
+          "scale": 1,
+          "amount": 0.046,
+          "rate": 0.62,
+          "angle": 0
+        }
+      ],
+      "tile": [
+        7,
+        3
+      ]
+    }
+  ]
+}

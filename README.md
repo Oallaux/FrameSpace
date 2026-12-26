@@ -1,6 +1,16 @@
 # Framespace Creative Library
 
-**Edition 8**　·　Studio 3.11　·　118 studies　·　[8 atmosphere studies](Air.md)　·　[8 wake studies](Wakes.md)　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+**Edition 9**　·　Studio 3.12　·　150 studies　·　[32 glass and graphic studies](Shaders2D/)　·　[8 atmosphere studies](Air.md)　·　[8 wake studies](Wakes.md)　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+
+[![Glass, geometric images, print and pigment rendered in Studio](Shaders2D/plane-studies.jpg)](Shaders2D/)
+
+## Studio 3.12　/　Glass & geometry
+
+In **Ask → Library → 2D**, start with **Counterweight**. Ask for a pane of fluted glass, then widen the ribs. You can change the optical effect while the original shapes continue to move. Leave **Invent** off for a revision. **Resume draft** restores the pending Mac design after a restart on the same painting.
+
+[Visual directory](Shaders2D/)　·　[Glass and caustics](Shaders2D/Optics.md)　·　[Graphics](Shaders2D/Graphics.md)　·　[Pigment](Shaders2D/Pigment.md)　·　[Editing a draft](Shaders2D/Continuity.md)　·　[28 shader pairs](Shaders2D/Adapters.md)　·　[Search index](Shaders2D/index.json)
+
+The [catalog](catalog-v1.json) supplies signed recipes. Studio ranks compatible programs on this Mac and can supply the planner with their actual wiring, timing and palettes. The 28 new operators require Studio 3.12. The [ISF](Shaders2D/ISF/) and [GLSL](Shaders2D/GLSL/) exports are available for independent development.
 
 [![Eight Framespace renders of smoke, particle mist, fire, clouds and suspended color](air-studies.jpg)](Air.md)
 
@@ -96,7 +106,7 @@ In Studio 3.7, open **Ask** and try **Show me Brass Tide**. Watch the reflection
 | [What Studio can run](Atlas.md#reference-map) | Separate supported behaviors, useful approximations and open research. |
 | [Instrument list](instruments.json) | Inspect the Foundry operator IDs, connections, menu indices and numeric ranges. |
 
-Install Studio 3.11 for Deep gas and moving forms in Tidal. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
+Install Studio 3.12 for the new image tools and all prior simulation families. On the Mac, **Ask → Library → Check for updates** checks for a later signed edition. The installed library stays available offline. A paired iPhone sees the studies whose controls are shared.
 
 Explore [playlist prompts](Studies.md#playlist-prompts), [14 experiments](Experiments.md) or the [244-entry research index](techniques-v1.json).
 
@@ -140,8 +150,8 @@ What should move first, where does the light go, and what should stay pinned to 
 
 ## How the library works
 
-- [catalog-v1.json](catalog-v1.json) contains 118 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
-- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.11. Ask can combine these with relevant examples from the installed catalog.
+- [catalog-v1.json](catalog-v1.json) contains 150 signed, editable studies for installed renderers. Studio checks the signature before installation and keeps saved work separate.
+- [particle-guide.json](particle-guide.json) contains the 71 reviewed descriptions, visual directions and implementation limits bundled with Studio 3.12. Ask can combine these with relevant examples from the installed catalog.
 - [techniques-v1.json](techniques-v1.json) connects the earlier research to studies by stable ID. Read the [index conventions](Index.md) before extending it.
 
 The catalog is the only file Studio downloads from this repository. New operators and reviewed reference notes ship in app updates. Checking the catalog sends no artwork, calibration, private keys or prompts to this repository. External research and example images remain at their original sources.

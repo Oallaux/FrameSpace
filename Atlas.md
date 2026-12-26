@@ -1,6 +1,8 @@
 # Particle sculpture
 
-**Framespace Studio 3.11**　/　[Edition 8](Air.md)　/　[Edition 7](Wakes.md)　/　[Edition 6](Water.md)　/　[Edition 5](GPU.md)　/　[Edition 4](Physics.md)　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
+**Framespace Studio 3.12**　/　[Edition 9 · 2D](Shaders2D/)　/　[Edition 8](Air.md)　/　[Edition 7](Wakes.md)　/　[Edition 6](Water.md)　/　[Edition 5](GPU.md)　/　[Edition 4](Physics.md)　/　[Where particles begin](Emitters.md)　·　[How forces act](Forces.md)　·　[How motion becomes visible](Rendering.md)
+
+For a flat graphic, glass lens or print, start in the [2D directory](Shaders2D/). The [operator list](instruments.json) covers all 98 Foundry tools.
 
 Try **Show me Kaolin** in Ask. Watch the shadow on the floor, then follow a single pale strand as it crosses another. Now try **Show me Switchyard**. Both draw the same kind of solid tube. The first folds like a skein of soft clay. The second leaves corners in the air.
 
