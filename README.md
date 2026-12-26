@@ -1,6 +1,12 @@
 # Framespace Creative Library
 
-**Edition 9**　·　Studio 3.12　·　150 studies　·　[32 glass and graphic studies](Shaders2D/)　·　[8 atmosphere studies](Air.md)　·　[8 wake studies](Wakes.md)　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+**Edition 9**　·　Studio 3.13　·　150 studies　·　[32 glass and graphic studies](Shaders2D/)　·　[8 atmosphere studies](Air.md)　·　[8 wake studies](Wakes.md)　·　[8 water studies](Water.md)　·　[8 GPU studies](GPU.md)　·　[16 physics studies](Physics.md)　·　[16 particle sculptures](Atlas.md)　·　[54 earlier studies](Studies.md)　·　[71 particle techniques](Atlas.md#reference-map)
+
+## Studio 3.13　/　Ten studies
+
+[Ten benchmark prompts](Benchmark/)　·　[Offline scorecard](Benchmark/Framespace-Benchmark.html)　·　[Render review](Review.md)　·　[Benchmark data](Benchmark/baseline.json)
+
+In **Ask → Benchmark**, choose **Breathing relief**. Watch smoke lift from an actual ridge on the model, then ask for the same design 20% slower. Check the result against the [failure criteria](Benchmark/#prompts). Studio reviews new Foundry compositions before showing them. It can make up to two adjustments and retain an earlier pass. Frame sharing with Codex is optional.
 
 [![Glass, geometric images, print and pigment rendered in Studio](Shaders2D/plane-studies.jpg)](Shaders2D/)
 

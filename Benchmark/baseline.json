@@ -1,0 +1,97 @@
+{
+  "protocol": "framespace-comparison-1",
+  "followup": "Keep the same composition and colors. Make it 20% slower.",
+  "dimensions": [
+    "Intent",
+    "Motion",
+    "Depth & material",
+    "Edit fidelity",
+    "Visual quality"
+  ],
+  "range": [
+    0,
+    4
+  ],
+  "studies": [
+    {
+      "id": "01",
+      "title": "Through glass",
+      "prompt": "Let slow, round glass lenses drift over my painting. Split the light into rainbows at their edges and keep the painting readable through the centers.",
+      "check": "Watch a painted edge bend inside a moving lens while the area beyond it stays registered.",
+      "fail": "A rainbow wash covers the entire painting.",
+      "seed": 2718
+    },
+    {
+      "id": "02",
+      "title": "Counterbalance",
+      "prompt": "Balance a red circle, a black ring and a mustard triangle on warm ivory like a slow Bauhaus mobile. Keep the shapes flat and leave plenty of empty space.",
+      "check": "Check all three shapes, their weight, their colors and the space between them.",
+      "fail": "A busy pattern or a 3D object replaces the mobile.",
+      "seed": 3065
+    },
+    {
+      "id": "03",
+      "title": "Wet paper",
+      "prompt": "Open a single indigo watercolor flower on pale paper. Let pigment collect along the petal edges as the center slowly unfolds.",
+      "check": "Look for one readable flower, soft translucent overlaps and darker wet rims.",
+      "fail": "Hard plastic petals, uniform glow or a tiled pattern.",
+      "seed": 3412
+    },
+    {
+      "id": "04",
+      "title": "Silver rain",
+      "prompt": "Release silver particles from my SVG lines. Let each drop send a small ripple through the painting and refract the image as the rings cross.",
+      "check": "Watch several births on the drawing, then follow a drop to a growing, distorting ring.",
+      "fail": "Rain falls everywhere or the rings move independently of the drops.",
+      "seed": 3759
+    },
+    {
+      "id": "05",
+      "title": "Breathing relief",
+      "prompt": "Make pale volumetric smoke rise from the contours of my 3D model. Curl it around the relief and light it from the left. Keep the painting visible.",
+      "check": "Watch a plume leave a ridge, turn around the model and pick up light on one side.",
+      "fail": "A rectangular cloud, a floating emitter or smoke passing through the model.",
+      "seed": 4106
+    },
+    {
+      "id": "06",
+      "title": "Porcelain currents",
+      "prompt": "Pull 760 ivory porcelain tubes through a curl noise fluid field. Give them thick three-dimensional trails and soft shadows on a terracotta ground.",
+      "check": "Look for continuous rounded strands that turn, overlap, occlude one another and cast shadows.",
+      "fail": "Glowing dots, hairline streaks or a flat texture.",
+      "seed": 4453
+    },
+    {
+      "id": "07",
+      "title": "Two currents",
+      "prompt": "Make two independent particle groups. Send 90 crimson ribbons around a figure eight and 420 tiny jade pearls into a vortex. Keep their motions distinct.",
+      "check": "Track a ribbon through the crossing and a pearl around its own center. Check both counts in the controls.",
+      "fail": "Both groups inherit one path, color, speed or shape.",
+      "seed": 4800
+    },
+    {
+      "id": "08",
+      "title": "Copper chamber",
+      "prompt": "Set 4,096 copper spheres moving inside the painting. Make them collide with each other and bounce off my 3D model. Keep the outline readable.",
+      "check": "Check the population in the controls. Follow contacts along one edge of the model and between neighbors.",
+      "fail": "A handful of large bubbles or particles crossing the relief.",
+      "seed": 5147
+    },
+    {
+      "id": "09",
+      "title": "Soft and solid",
+      "prompt": "Bounce three soft porcelain bodies and two rigid bronze bodies against my 3D model. Let the porcelain squash and recover while the bronze holds its shape.",
+      "check": "Count five bodies. Watch a hard contact followed by a visibly different recovery in the two materials.",
+      "fail": "All five respond alike, clip into the mesh or stay permanently flattened.",
+      "seed": 5494
+    },
+    {
+      "id": "10",
+      "title": "Night tide",
+      "prompt": "Send a midnight Tidal breaker across my painting. Float two soft opal shells and one rigid bronze shell in it. Leave thin bioluminescent wakes and fine spray as the water retreats.",
+      "check": "Watch the wave carry three objects, then look for wakes aligned with their motion and foam on the return.",
+      "fail": "A moving noise sheet, fixed shells or glow unrelated to the water.",
+      "seed": 5841
+    }
+  ]
+}

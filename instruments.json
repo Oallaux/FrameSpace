@@ -1,5 +1,5 @@
 {
-  "studio": "3.12",
+  "studio": "3.13",
   "look": "gpt-foundry",
   "maxSteps": 16,
   "graph": [
@@ -1890,13 +1890,14 @@
       "group": "Contact bodies",
       "type": "float",
       "min": 0,
-      "max": 3,
+      "max": 4,
       "step": 1,
       "options": [
         "Porcelain",
         "Alloy",
         "Opal",
-        "Porcelain & alloy"
+        "Porcelain & alloy",
+        "Opal & alloy"
       ]
     },
     {
